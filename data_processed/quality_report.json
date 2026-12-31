@@ -1,0 +1,26 @@
+{
+  "raw_rows": 1835,
+  "clean_rows": 1800,
+  "duplicates_removed": 35,
+  "invalid_dates_count": 24,
+  "status_values_standardized": 1379,
+  "raw_status_variants": [
+    " Concluido ",
+    " cancelado ",
+    "CANCELADO",
+    "CONCLUIDO",
+    "Cancelado",
+    "Concluido",
+    "cancelado",
+    "concluido"
+  ],
+  "clean_status_values": [
+    "cancelado",
+    "concluido"
+  ],
+  "date_min": "2025-01-01",
+  "date_max": "2025-12-31",
+  "categories_count": 5,
+  "cities_count": 10,
+  "channels_count": 4
+}

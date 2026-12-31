@@ -1,0 +1,1836 @@
+pedido_id,data,produto,categoria,cliente_id,cidade,canal,quantidade,preco_unitario,status
+PED-0001,2025-10-29,Teclado Mecânico Compacto,Acessórios,CLI-114,Curitiba,site,1,375.00,CONCLUIDO
+PED-0002,2025-04-19,Caixa de Som Bluetooth,Eletrônicos,CLI-042,Recife,aplicativo,1,193.00, Concluido 
+PED-0003,2025-02-28,Fechadura Digital Biométrica,Casa Inteligente,CLI-056,Rio de Janeiro,site,2,604.90, cancelado 
+PED-0004,2025-08-23,SSD NVMe 1TB,Eletrônicos,CLI-008,Brasília,aplicativo,4,393.90,concluido
+PED-0005,2025-03-12,Mochila Urban Impermeável,Utilidades,CLI-028,Rio de Janeiro,loja física,3,211.90,concluido
+PED-0006,2025-05-30,Mouse Ergonômico sem Fio,Acessórios,CLI-148,Curitiba,aplicativo,4,173.00, cancelado 
+PED-0007,2025-04-19,Mesa para Home Office 140cm,Móveis,CLI-254,Rio de Janeiro,aplicativo,1,928.90,CONCLUIDO
+PED-0008,2025-10-14,Organizador de Cabos Mesa,Utilidades,CLI-265,Rio de Janeiro,site,5,57.00,concluido
+PED-0009,2025-11-14,Teclado Mecânico Compacto,Acessórios,CLI-132,Rio de Janeiro,marketplace,2,378.00,Cancelado
+PED-0010,2025-10-18,Assistente de Voz Mini,Casa Inteligente,CLI-194,Salvador,marketplace,1,361.00,CONCLUIDO
+PED-0011,2025-07-04,"Monitor Ultrawide 29""",Eletrônicos,CLI-251,Rio de Janeiro,aplicativo,2,1581.99,Concluido
+PED-0012,2025-07-04,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-281,Recife,aplicativo,1,1314.99,concluido
+PED-0013,2025-12-18,Caixa de Som Bluetooth,Eletrônicos,CLI-201,São Paulo,marketplace,2,322.00,CONCLUIDO
+PED-0014,2025-10-13,Assistente de Voz Mini,Casa Inteligente,CLI-318,Brasília,marketplace,2,304.00,Concluido
+PED-0015,2025-08-01,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-008,Brasília,site,3,1124.00,Concluido
+PED-0016,2025-08-24,Mochila Urban Impermeável,Utilidades,CLI-285,Curitiba,marketplace,4,226.90,Concluido
+PED-0017,2025-06-28,Suporte para Notebook Alumínio,Utilidades,CLI-185,Brasília,loja física,1,96.99, Concluido 
+PED-0018,2025-08-05,Fechadura Digital Biométrica,Casa Inteligente,CLI-077,Rio de Janeiro,site,5,830.00,Concluido
+PED-0019,2025-12-30,Carregador GaN 65W,Acessórios,CLI-195,São Paulo,marketplace,2,147.99,CONCLUIDO
+PED-0020,2025-12-26,Mochila Urban Impermeável,Utilidades,CLI-086,Belo Horizonte,loja física,5,188.00,concluido
+PED-0021,data-invalida,Hub USB-C 7 em 1,Acessórios,CLI-007,Rio de Janeiro,site,2,165.90,CONCLUIDO
+PED-0022,2025-02-03,Kit Limpeza Eletrônicos,Utilidades,CLI-162,São Paulo,site,4,45.41,Cancelado
+PED-0023,2025-12-07,Assistente de Voz Mini,Casa Inteligente,CLI-160,Rio de Janeiro,site,1,255.00,concluido
+PED-0024,2025-02-07,Hub USB-C 7 em 1,Acessórios,CLI-101,São Paulo,marketplace,1,181.00,cancelado
+PED-0025,2025-09-18,Fechadura Digital Biométrica,Casa Inteligente,CLI-046,Brasília,loja física,1,605.99,CONCLUIDO
+PED-0026,2025-10-07,"Monitor Ultrawide 29""",Eletrônicos,CLI-167,Porto Alegre,marketplace,1,1496.00,Concluido
+PED-0027,2025-01-25,Mochila Urban Impermeável,Utilidades,CLI-016,Campinas,site,2,180.90,CONCLUIDO
+PED-0028,2025-11-19,Cadeira Ergonômica Mesh,Móveis,CLI-117,Belo Horizonte,site,1,867.99,CONCLUIDO
+PED-0029,2025-06-18,Mochila Urban Impermeável,Utilidades,CLI-258,Rio de Janeiro,marketplace,1,268.00,CONCLUIDO
+PED-0030,2025-03-30,Suporte para Notebook Alumínio,Utilidades,CLI-054,Fortaleza,aplicativo,4,158.00,CONCLUIDO
+PED-0031,2025-11-08,Garrafa Térmica Inox 750ml,Utilidades,CLI-027,Fortaleza,marketplace,4,89.99,cancelado
+PED-0032,2025-11-25,Suporte para Notebook Alumínio,Utilidades,CLI-042,Brasília,marketplace,5,91.00,concluido
+PED-0033,2025-01-20,Teclado Mecânico Compacto,Acessórios,CLI-080,Salvador,site,3,269.90,CANCELADO
+PED-0034,2025-01-30,Hub USB-C 7 em 1,Acessórios,CLI-219,Brasília,loja física,3,239.00, Concluido 
+PED-0035,2025-09-04,SSD NVMe 1TB,Eletrônicos,CLI-181,Rio de Janeiro,site,1,391.99,concluido
+PED-0036,2025-10-29,Fechadura Digital Biométrica,Casa Inteligente,CLI-022,Curitiba,marketplace,4,743.00, Concluido 
+PED-0037,2025-07-15,Tomada Inteligente,Casa Inteligente,CLI-162,Belo Horizonte,aplicativo,5,91.99,concluido
+PED-0038,2025-02-25,Cadeira Ergonômica Mesh,Móveis,CLI-033,Rio de Janeiro,aplicativo,1,970.99,concluido
+PED-0039,2025-10-13,SSD NVMe 1TB,Eletrônicos,CLI-098,São Paulo,aplicativo,1,483.00,Concluido
+PED-0040,2025-01-08,Cadeira Ergonômica Mesh,Móveis,CLI-275,São Paulo,site,1,1266.00, cancelado 
+PED-0041,2025-11-18,Carregador GaN 65W,Acessórios,CLI-083,São Paulo,loja física,2,187.90, Concluido 
+PED-0042,2025-05-03,Estante Modular 4 Prateleiras,Móveis,CLI-178,São Paulo,site,2,533.99,Concluido
+PED-0043,2025-01-14,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-053,Belo Horizonte,site,3,1191.99,Cancelado
+PED-0044,2025-07-31,Assistente de Voz Mini,Casa Inteligente,CLI-058,Salvador,aplicativo,5,372.00, Concluido 
+PED-0045,2025-07-01,Assistente de Voz Mini,Casa Inteligente,CLI-068,Brasília,aplicativo,3,353.00,concluido
+PED-0046,2025-09-22,Suporte para Notebook Alumínio,Utilidades,CLI-003,Brasília,site,2,158.99, cancelado 
+PED-0047,2025-05-31,SSD NVMe 1TB,Eletrônicos,CLI-232,São Paulo,site,1,435.90, Concluido 
+PED-0048,2025-10-31,Webcam Full HD 1080p,Acessórios,CLI-035,Porto Alegre,marketplace,1,194.00,CONCLUIDO
+PED-0049,data-invalida,Teclado Mecânico Compacto,Acessórios,CLI-136,Campinas,aplicativo,3,345.00,concluido
+PED-0050,2025-06-23,Headset Wireless Pro,Eletrônicos,CLI-026,Curitiba,aplicativo,1,369.00, Concluido 
+PED-0051,2025-05-14,Estante Modular 4 Prateleiras,Móveis,CLI-157,São Paulo,aplicativo,1,553.99,CONCLUIDO
+PED-0052,2025-10-14,Câmera Interna Full HD,Casa Inteligente,CLI-023,Belo Horizonte,aplicativo,3,201.90, Concluido 
+PED-0053,2025-11-27,Organizador de Cabos Mesa,Utilidades,CLI-284,Rio de Janeiro,marketplace,3,73.99,concluido
+PED-0054,2025-07-12,Hub USB-C 7 em 1,Acessórios,CLI-215,Rio de Janeiro,loja física,3,183.90,Concluido
+PED-0055,2025-07-25,Luminária Smart Wi-Fi,Casa Inteligente,CLI-034,Belo Horizonte,aplicativo,2,181.00, cancelado 
+PED-0056,2025-07-17,Headset Wireless Pro,Eletrônicos,CLI-056,Campinas,marketplace,1,389.99,concluido
+PED-0057,2025-02-18,Webcam Full HD 1080p,Acessórios,CLI-293,Brasília,site,3,197.00,concluido
+PED-0058,2025-11-10,Assistente de Voz Mini,Casa Inteligente,CLI-032,São Paulo,site,2,376.99,CONCLUIDO
+PED-0059,2025-02-01,Luminária Smart Wi-Fi,Casa Inteligente,CLI-124,Belo Horizonte,marketplace,1,185.99, Concluido 
+PED-0060,2025-08-22,SSD NVMe 1TB,Eletrônicos,CLI-006,São Paulo,marketplace,1,399.00,CONCLUIDO
+PED-0061,2025-11-13,Mochila Urban Impermeável,Utilidades,CLI-085,Belo Horizonte,loja física,5,231.90,Concluido
+PED-0062,2025-09-09,Assistente de Voz Mini,Casa Inteligente,CLI-156,São Paulo,site,1,257.99,Cancelado
+PED-0063,2025-05-10,SSD NVMe 1TB,Eletrônicos,CLI-174,Belo Horizonte,aplicativo,3,497.90,Concluido
+PED-0064,2025-12-27,Mesa para Home Office 140cm,Móveis,CLI-017,São Paulo,aplicativo,1,769.99,Concluido
+PED-0065,2025-12-17,Garrafa Térmica Inox 750ml,Utilidades,CLI-113,Belo Horizonte,marketplace,4,106.90, Concluido 
+PED-0066,2025-12-22,Estante Modular 4 Prateleiras,Móveis,CLI-227,Curitiba,aplicativo,1,356.00,CONCLUIDO
+PED-0067,2025-09-16,Hub USB-C 7 em 1,Acessórios,CLI-303,Belo Horizonte,marketplace,2,241.00, Concluido 
+PED-0068,2025-11-18,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-004,São Paulo,site,1,1230.99, Concluido 
+PED-0069,2025-03-12,Cadeira Ergonômica Mesh,Móveis,CLI-142,Belo Horizonte,marketplace,1,1194.99,CONCLUIDO
+PED-0070,2025-02-21,Tomada Inteligente,Casa Inteligente,CLI-137,São Paulo,site,2,116.90, Concluido 
+PED-0071,2025-09-05,Teclado Mecânico Compacto,Acessórios,CLI-099,Brasília,marketplace,1,288.00,CONCLUIDO
+PED-0072,2025-12-17,Organizador de Cabos Mesa,Utilidades,CLI-192,São Paulo,site,3,62.99,Cancelado
+PED-0073,2025-05-10,Garrafa Térmica Inox 750ml,Utilidades,CLI-234,Curitiba,aplicativo,4,135.99,CONCLUIDO
+PED-0074,2025-07-11,Hub USB-C 7 em 1,Acessórios,CLI-250,Campinas,site,2,184.99, Concluido 
+PED-0075,2025-06-22,Organizador de Cabos Mesa,Utilidades,CLI-213,Brasília,site,5,52.99, Concluido 
+PED-0076,2025-02-15,Caixa de Som Bluetooth,Eletrônicos,CLI-002,São Paulo,loja física,4,236.00, Concluido 
+PED-0077,2025-11-28,Headset Wireless Pro,Eletrônicos,CLI-162,Curitiba,loja física,2,410.99,CONCLUIDO
+PED-0078,2025-09-30,Organizador de Cabos Mesa,Utilidades,CLI-044,São Paulo,site,5,93.00,Concluido
+PED-0079,2025-01-26,Cadeira Ergonômica Mesh,Móveis,CLI-006,Rio de Janeiro,marketplace,1,1066.99,CONCLUIDO
+PED-0080,2025-09-08,Tomada Inteligente,Casa Inteligente,CLI-099,Curitiba,site,3,78.00, Concluido 
+PED-0081,2025-02-12,Teclado Mecânico Compacto,Acessórios,CLI-313,Rio de Janeiro,loja física,3,402.90,Concluido
+PED-0082,2025-04-19,Webcam Full HD 1080p,Acessórios,CLI-060,Rio de Janeiro,aplicativo,1,191.90,CONCLUIDO
+PED-0083,2025-12-24,Organizador de Cabos Mesa,Utilidades,CLI-099,Recife,site,4,63.99,CONCLUIDO
+PED-0084,2025-09-29,Webcam Full HD 1080p,Acessórios,CLI-144,São Paulo,aplicativo,1,193.00,Concluido
+PED-0085,2025-03-05,Tomada Inteligente,Casa Inteligente,CLI-210,Recife,marketplace,2,74.90, Concluido 
+PED-0086,2025-10-11,Tomada Inteligente,Casa Inteligente,CLI-218,Belo Horizonte,site,3,82.90,concluido
+PED-0087,2025-01-18,SSD NVMe 1TB,Eletrônicos,CLI-015,Rio de Janeiro,aplicativo,1,544.99, Concluido 
+PED-0088,2025-12-08,Fechadura Digital Biométrica,Casa Inteligente,CLI-151,Brasília,marketplace,3,587.00,concluido
+PED-0089,2025-02-08,Teclado Mecânico Compacto,Acessórios,CLI-259,São Paulo,marketplace,3,273.00, Concluido 
+PED-0090,2025-09-27,Suporte Articulado para Monitor,Móveis,CLI-096,Rio de Janeiro,loja física,1,250.99, cancelado 
+PED-0091,2025-12-12,Câmera Interna Full HD,Casa Inteligente,CLI-114,Campinas,marketplace,2,238.00,CONCLUIDO
+PED-0092,2025-09-20,"Monitor Ultrawide 29""",Eletrônicos,CLI-304,São Paulo,site,4,1579.90,Cancelado
+PED-0093,2025-11-08,Mesa para Home Office 140cm,Móveis,CLI-053,São Paulo,loja física,1,627.99,Concluido
+PED-0094,2025-02-28,Suporte para Notebook Alumínio,Utilidades,CLI-003,São Paulo,aplicativo,1,159.99,Concluido
+PED-0095,2025-10-16,Tomada Inteligente,Casa Inteligente,CLI-084,Rio de Janeiro,marketplace,2,83.00,CONCLUIDO
+PED-0096,2025-09-01,Caixa de Som Bluetooth,Eletrônicos,CLI-007,Belo Horizonte,marketplace,2,195.99, Concluido 
+PED-0097,2025-01-09,Hub USB-C 7 em 1,Acessórios,CLI-142,Curitiba,aplicativo,2,157.00,Concluido
+PED-0098,2025-11-21,Webcam Full HD 1080p,Acessórios,CLI-254,Curitiba,loja física,2,219.99,CONCLUIDO
+PED-0099,2025-05-11,Organizador de Cabos Mesa,Utilidades,CLI-158,Rio de Janeiro,site,5,66.90,CONCLUIDO
+PED-0100,2025-11-18,"Monitor Ultrawide 29""",Eletrônicos,CLI-007,Fortaleza,marketplace,2,1237.00,concluido
+PED-0101,2025-09-12,Câmera Interna Full HD,Casa Inteligente,CLI-012,Belo Horizonte,site,2,285.99,CANCELADO
+PED-0102,2025-08-26,Garrafa Térmica Inox 750ml,Utilidades,CLI-079,Curitiba,aplicativo,3,130.90,CANCELADO
+PED-0103,2025-01-09,Cadeira Ergonômica Mesh,Móveis,CLI-174,Rio de Janeiro,site,1,1165.99,concluido
+PED-0104,2025-02-17,Kit Limpeza Eletrônicos,Utilidades,CLI-029,Belo Horizonte,marketplace,2,62.00,cancelado
+PED-0105,2025-10-09,Cadeira Ergonômica Mesh,Móveis,CLI-083,Belo Horizonte,marketplace,1,1329.00,cancelado
+PED-0106,2025-08-10,Caixa de Som Bluetooth,Eletrônicos,CLI-005,Rio de Janeiro,marketplace,1,205.90, cancelado 
+PED-0107,2025-01-24,Tomada Inteligente,Casa Inteligente,CLI-079,São Paulo,marketplace,1,108.90,CONCLUIDO
+PED-0108,2025-07-03,Webcam Full HD 1080p,Acessórios,CLI-246,Curitiba,marketplace,3,177.99,cancelado
+PED-0109,2025-11-30,Luminária Smart Wi-Fi,Casa Inteligente,CLI-061,Belo Horizonte,site,2,170.90, cancelado 
+PED-0110,2025-05-06,Luminária Smart Wi-Fi,Casa Inteligente,CLI-009,Brasília,marketplace,1,169.90,Concluido
+PED-0111,2025-02-09,Estante Modular 4 Prateleiras,Móveis,CLI-026,Curitiba,aplicativo,2,524.99,Concluido
+PED-0112,2025-10-29,SSD NVMe 1TB,Eletrônicos,CLI-121,Brasília,marketplace,3,458.99, Concluido 
+PED-0113,2025-11-19,Mouse Ergonômico sem Fio,Acessórios,CLI-006,Belo Horizonte,site,2,163.90,concluido
+PED-0114,2025-07-18,Headset Wireless Pro,Eletrônicos,CLI-295,Salvador,site,3,363.00, Concluido 
+PED-0115,2025-07-26,Mouse Ergonômico sem Fio,Acessórios,CLI-265,Rio de Janeiro,aplicativo,2,152.90,CONCLUIDO
+PED-0116,2025-06-30,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-043,Rio de Janeiro,site,2,1382.90,Concluido
+PED-0117,2025-05-24,Estante Modular 4 Prateleiras,Móveis,CLI-241,Campinas,marketplace,1,365.00, Concluido 
+PED-0118,2025-03-23,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-286,Rio de Janeiro,marketplace,2,1465.90, Concluido 
+PED-0119,2025-01-10,Kit Limpeza Eletrônicos,Utilidades,CLI-023,São Paulo,loja física,2,43.17,concluido
+PED-0120,2025-07-18,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-233,Recife,site,1,1160.90,CONCLUIDO
+PED-0121,2025-10-02,Mesa para Home Office 140cm,Móveis,CLI-074,Brasília,site,1,838.00,Cancelado
+PED-0122,2025-12-07,Câmera Interna Full HD,Casa Inteligente,CLI-062,Fortaleza,loja física,2,215.00, Concluido 
+PED-0123,2025-11-05,Câmera Interna Full HD,Casa Inteligente,CLI-252,São Paulo,marketplace,2,245.90,Concluido
+PED-0124,2025-05-29,Kit Limpeza Eletrônicos,Utilidades,CLI-104,Porto Alegre,site,5,69.90,Cancelado
+PED-0125,2025-04-03,Garrafa Térmica Inox 750ml,Utilidades,CLI-064,São Paulo,loja física,4,135.90,CANCELADO
+PED-0126,2025-10-05,Mouse Ergonômico sem Fio,Acessórios,CLI-198,Belo Horizonte,marketplace,4,133.90, Concluido 
+PED-0127,2025-02-10,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-034,São Paulo,site,2,1432.99, Concluido 
+PED-0128,2025-09-19,Teclado Mecânico Compacto,Acessórios,CLI-034,São Paulo,marketplace,3,268.90,CONCLUIDO
+PED-0129,2025-01-17,Câmera Interna Full HD,Casa Inteligente,CLI-114,Salvador,marketplace,1,210.99,CANCELADO
+PED-0130,2025-06-03,Mochila Urban Impermeável,Utilidades,CLI-057,Salvador,marketplace,3,239.90,CONCLUIDO
+PED-0131,2025-11-22,Estante Modular 4 Prateleiras,Móveis,CLI-089,Brasília,aplicativo,2,381.90,Concluido
+PED-0132,2025-12-11,SSD NVMe 1TB,Eletrônicos,CLI-283,Belo Horizonte,loja física,2,386.00,Cancelado
+PED-0133,2025-05-26,Tomada Inteligente,Casa Inteligente,CLI-062,Recife,aplicativo,4,84.00,concluido
+PED-0134,2025-11-24,Tomada Inteligente,Casa Inteligente,CLI-077,Belo Horizonte,loja física,1,94.90,concluido
+PED-0135,2025-09-14,Luminária Smart Wi-Fi,Casa Inteligente,CLI-021,Belo Horizonte,marketplace,3,137.99, Concluido 
+PED-0136,data-invalida,Kit Limpeza Eletrônicos,Utilidades,CLI-072,Belo Horizonte,aplicativo,1,74.90,CONCLUIDO
+PED-0137,2025-04-21,Caixa de Som Bluetooth,Eletrônicos,CLI-062,Rio de Janeiro,marketplace,2,284.90,cancelado
+PED-0138,2025-06-21,Estante Modular 4 Prateleiras,Móveis,CLI-042,Campinas,site,1,439.00,concluido
+PED-0139,2025-12-10,Carregador GaN 65W,Acessórios,CLI-170,Campinas,site,1,149.90,Concluido
+PED-0140,2025-09-23,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-007,Curitiba,loja física,3,1458.90,concluido
+PED-0141,2025-11-08,Mesa para Home Office 140cm,Móveis,CLI-212,São Paulo,marketplace,1,917.99,Concluido
+PED-0142,2025-12-24,Kit Limpeza Eletrônicos,Utilidades,CLI-093,Belo Horizonte,marketplace,2,44.44, cancelado 
+PED-0143,2025-03-27,Headset Wireless Pro,Eletrônicos,CLI-207,Brasília,site,4,465.90,concluido
+PED-0144,2025-03-30,Teclado Mecânico Compacto,Acessórios,CLI-176,Rio de Janeiro,loja física,4,391.99,Cancelado
+PED-0145,2025-09-03,Garrafa Térmica Inox 750ml,Utilidades,CLI-100,São Paulo,loja física,1,91.99,concluido
+PED-0146,2025-02-21,Estante Modular 4 Prateleiras,Móveis,CLI-203,Rio de Janeiro,site,1,552.99,cancelado
+PED-0147,2025-07-26,Teclado Mecânico Compacto,Acessórios,CLI-220,Rio de Janeiro,marketplace,3,334.99,concluido
+PED-0148,2025-05-23,SSD NVMe 1TB,Eletrônicos,CLI-051,Campinas,marketplace,1,462.00,Concluido
+PED-0149,2025-04-04,Cadeira Ergonômica Mesh,Móveis,CLI-006,Fortaleza,loja física,1,991.90, cancelado 
+PED-0150,2025-11-16,Suporte para Notebook Alumínio,Utilidades,CLI-318,Belo Horizonte,loja física,2,146.99,Concluido
+PED-0151,2025-01-10,SSD NVMe 1TB,Eletrônicos,CLI-098,Recife,aplicativo,1,465.00,concluido
+PED-0152,2025-06-13,Teclado Mecânico Compacto,Acessórios,CLI-006,Curitiba,marketplace,1,323.90, Concluido 
+PED-0153,2025-03-04,Câmera Interna Full HD,Casa Inteligente,CLI-069,Porto Alegre,site,5,273.90,CONCLUIDO
+PED-0154,2025-01-23,Mesa para Home Office 140cm,Móveis,CLI-054,Belo Horizonte,marketplace,1,840.90,CONCLUIDO
+PED-0155,2025-09-17,Webcam Full HD 1080p,Acessórios,CLI-230,Curitiba,aplicativo,1,272.90,CANCELADO
+PED-0156,2025-11-24,Garrafa Térmica Inox 750ml,Utilidades,CLI-251,Curitiba,marketplace,1,99.00,concluido
+PED-0157,2025-03-22,Mesa para Home Office 140cm,Móveis,CLI-035,Curitiba,aplicativo,1,888.99, Concluido 
+PED-0158,2025-11-24,Hub USB-C 7 em 1,Acessórios,CLI-184,Brasília,marketplace,2,165.99, Concluido 
+PED-0159,2025-12-11,Organizador de Cabos Mesa,Utilidades,CLI-115,Brasília,loja física,3,76.90, Concluido 
+PED-0160,2025-08-08,Garrafa Térmica Inox 750ml,Utilidades,CLI-288,Campinas,aplicativo,3,116.00,concluido
+PED-0161,2025-05-19,Suporte Articulado para Monitor,Móveis,CLI-163,Rio de Janeiro,loja física,2,217.90,concluido
+PED-0162,2025-05-15,Suporte para Notebook Alumínio,Utilidades,CLI-155,Salvador,site,4,110.90,CONCLUIDO
+PED-0163,2025-04-22,Assistente de Voz Mini,Casa Inteligente,CLI-268,São Paulo,site,1,340.00,Cancelado
+PED-0164,2025-06-30,Câmera Interna Full HD,Casa Inteligente,CLI-256,Belo Horizonte,aplicativo,3,200.00,Cancelado
+PED-0165,2025-08-24,Fechadura Digital Biométrica,Casa Inteligente,CLI-241,São Paulo,loja física,2,775.00,Concluido
+PED-0166,2025-12-31,Mochila Urban Impermeável,Utilidades,CLI-252,Rio de Janeiro,site,1,279.90,Concluido
+PED-0167,2025-12-05,Webcam Full HD 1080p,Acessórios,CLI-241,Belo Horizonte,site,1,201.99, Concluido 
+PED-0168,2025-11-19,SSD NVMe 1TB,Eletrônicos,CLI-162,São Paulo,marketplace,2,490.99,concluido
+PED-0169,2025-03-05,Câmera Interna Full HD,Casa Inteligente,CLI-093,Fortaleza,site,2,246.00,CONCLUIDO
+PED-0170,2025-04-12,Webcam Full HD 1080p,Acessórios,CLI-169,São Paulo,site,2,274.90,CONCLUIDO
+PED-0171,2025-09-10,Assistente de Voz Mini,Casa Inteligente,CLI-062,São Paulo,loja física,2,369.99,CONCLUIDO
+PED-0172,2025-10-26,Carregador GaN 65W,Acessórios,CLI-158,São Paulo,site,3,169.99, Concluido 
+PED-0173,2025-12-04,Mochila Urban Impermeável,Utilidades,CLI-007,Curitiba,marketplace,2,227.99,CONCLUIDO
+PED-0174,2025-10-16,Headset Wireless Pro,Eletrônicos,CLI-010,Belo Horizonte,aplicativo,1,503.90,Cancelado
+PED-0175,2025-10-13,Hub USB-C 7 em 1,Acessórios,CLI-037,São Paulo,site,1,206.99,concluido
+PED-0176,2025-12-16,Luminária Smart Wi-Fi,Casa Inteligente,CLI-004,Rio de Janeiro,aplicativo,3,184.00,CONCLUIDO
+PED-0177,2025-06-22,Organizador de Cabos Mesa,Utilidades,CLI-300,Recife,site,4,68.90, Concluido 
+PED-0178,2025-11-25,Caixa de Som Bluetooth,Eletrônicos,CLI-003,Rio de Janeiro,aplicativo,2,244.00,Concluido
+PED-0179,2025-12-24,Mouse Ergonômico sem Fio,Acessórios,CLI-201,São Paulo,aplicativo,3,144.90,Cancelado
+PED-0180,2025-07-22,Mochila Urban Impermeável,Utilidades,CLI-174,São Paulo,aplicativo,2,196.00,cancelado
+PED-0181,2025-04-30,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-186,Rio de Janeiro,marketplace,2,1400.00,CANCELADO
+PED-0182,2025-05-02,Fechadura Digital Biométrica,Casa Inteligente,CLI-118,Curitiba,aplicativo,1,856.99, Concluido 
+PED-0183,2025-11-11,Suporte Articulado para Monitor,Móveis,CLI-171,Rio de Janeiro,site,1,185.90, Concluido 
+PED-0184,2025-11-30,Mouse Ergonômico sem Fio,Acessórios,CLI-006,Belo Horizonte,marketplace,2,204.90,Concluido
+PED-0185,2025-11-03,Fechadura Digital Biométrica,Casa Inteligente,CLI-111,Porto Alegre,site,2,621.99, cancelado 
+PED-0186,2025-07-28,Teclado Mecânico Compacto,Acessórios,CLI-269,Rio de Janeiro,loja física,1,398.00,Concluido
+PED-0187,2025-06-08,"Monitor Ultrawide 29""",Eletrônicos,CLI-117,Salvador,marketplace,2,1498.90,Concluido
+PED-0188,2025-11-11,Fechadura Digital Biométrica,Casa Inteligente,CLI-273,Rio de Janeiro,marketplace,2,675.90, Concluido 
+PED-0189,2025-05-07,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-053,Rio de Janeiro,aplicativo,1,1105.99, Concluido 
+PED-0190,2025-07-24,Estante Modular 4 Prateleiras,Móveis,CLI-214,São Paulo,aplicativo,1,411.90, Concluido 
+PED-0191,2025-12-22,Kit Limpeza Eletrônicos,Utilidades,CLI-005,São Paulo,site,3,74.00,CONCLUIDO
+PED-0192,2025-09-22,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-284,Fortaleza,aplicativo,1,1102.99,CONCLUIDO
+PED-0193,2025-01-27,Hub USB-C 7 em 1,Acessórios,CLI-171,Belo Horizonte,loja física,1,151.99,concluido
+PED-0194,2025-11-09,Kit Limpeza Eletrônicos,Utilidades,CLI-214,São Paulo,loja física,2,45.11,concluido
+PED-0195,2025-02-13,Tomada Inteligente,Casa Inteligente,CLI-065,Belo Horizonte,aplicativo,3,84.00,CONCLUIDO
+PED-0196,2025-12-30,SSD NVMe 1TB,Eletrônicos,CLI-005,São Paulo,loja física,3,489.90,CONCLUIDO
+PED-0197,2025-03-28,Teclado Mecânico Compacto,Acessórios,CLI-050,Campinas,marketplace,3,407.99,CONCLUIDO
+PED-0198,2025-08-28,Suporte Articulado para Monitor,Móveis,CLI-068,Recife,site,2,291.90,Cancelado
+PED-0199,2025-04-03,"Monitor Ultrawide 29""",Eletrônicos,CLI-056,Salvador,loja física,1,1400.90, cancelado 
+PED-0200,2025-08-13,Cadeira Ergonômica Mesh,Móveis,CLI-079,Brasília,aplicativo,1,1180.90,concluido
+PED-0201,2025-10-21,Mouse Ergonômico sem Fio,Acessórios,CLI-019,Rio de Janeiro,marketplace,1,191.00, Concluido 
+PED-0202,2025-03-15,Organizador de Cabos Mesa,Utilidades,CLI-118,Belo Horizonte,site,1,67.90,cancelado
+PED-0203,2025-05-13,Carregador GaN 65W,Acessórios,CLI-207,Salvador,marketplace,5,187.90,CONCLUIDO
+PED-0204,2025-05-16,Assistente de Voz Mini,Casa Inteligente,CLI-018,São Paulo,site,1,271.90,CANCELADO
+PED-0205,2025-09-07,Estante Modular 4 Prateleiras,Móveis,CLI-087,São Paulo,site,1,410.00, Concluido 
+PED-0206,2025-11-28,Organizador de Cabos Mesa,Utilidades,CLI-153,Curitiba,site,3,90.90, Concluido 
+PED-0207,2025-10-21,Suporte Articulado para Monitor,Móveis,CLI-097,Curitiba,site,1,217.90,concluido
+PED-0208,2025-10-18,Organizador de Cabos Mesa,Utilidades,CLI-003,Salvador,loja física,1,68.99,Concluido
+PED-0209,2025-09-08,Mochila Urban Impermeável,Utilidades,CLI-037,São Paulo,marketplace,2,259.90,Concluido
+PED-0210,2025-08-26,Carregador GaN 65W,Acessórios,CLI-303,Brasília,aplicativo,3,178.90, Concluido 
+PED-0211,2025-09-02,Mochila Urban Impermeável,Utilidades,CLI-120,Brasília,aplicativo,5,254.99,Concluido
+PED-0212,2025-07-13,Câmera Interna Full HD,Casa Inteligente,CLI-088,Brasília,aplicativo,1,201.00,Concluido
+PED-0213,2025-02-24,Organizador de Cabos Mesa,Utilidades,CLI-017,Rio de Janeiro,marketplace,1,55.90,CONCLUIDO
+PED-0214,2025-01-02,Hub USB-C 7 em 1,Acessórios,CLI-221,São Paulo,aplicativo,3,159.99,concluido
+PED-0215,2025-08-11,Mesa para Home Office 140cm,Móveis,CLI-119,Fortaleza,site,1,971.99,Concluido
+PED-0216,2025-07-14,SSD NVMe 1TB,Eletrônicos,CLI-068,Brasília,site,2,447.99,Concluido
+PED-0217,2025-04-04,Mochila Urban Impermeável,Utilidades,CLI-038,Recife,marketplace,3,233.99,concluido
+PED-0218,2025-09-27,Carregador GaN 65W,Acessórios,CLI-162,Porto Alegre,loja física,3,171.00, Concluido 
+PED-0219,2025-10-17,Estante Modular 4 Prateleiras,Móveis,CLI-068,Curitiba,marketplace,1,378.90,CANCELADO
+PED-0220,2025-08-16,Carregador GaN 65W,Acessórios,CLI-044,São Paulo,aplicativo,3,195.99,Concluido
+PED-0221,2025-06-16,Mochila Urban Impermeável,Utilidades,CLI-075,Porto Alegre,marketplace,1,223.00, Concluido 
+PED-0222,2025-03-15,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-121,Salvador,marketplace,1,1215.90,concluido
+PED-0223,2025-10-15,Webcam Full HD 1080p,Acessórios,CLI-115,Campinas,site,4,255.90,CONCLUIDO
+PED-0224,2025-11-03,Estante Modular 4 Prateleiras,Móveis,CLI-081,Campinas,aplicativo,1,559.00,concluido
+PED-0225,2025-03-05,Kit Limpeza Eletrônicos,Utilidades,CLI-209,Porto Alegre,aplicativo,2,64.99, Concluido 
+PED-0226,2025-05-09,Carregador GaN 65W,Acessórios,CLI-294,Belo Horizonte,loja física,4,183.90,concluido
+PED-0227,2025-10-05,SSD NVMe 1TB,Eletrônicos,CLI-036,Brasília,aplicativo,2,536.90,Concluido
+PED-0228,2025-06-03,Suporte Articulado para Monitor,Móveis,CLI-146,Recife,site,1,196.99, Concluido 
+PED-0229,2025-11-28,Fechadura Digital Biométrica,Casa Inteligente,CLI-186,Salvador,marketplace,3,709.90,CONCLUIDO
+PED-0230,2025-11-16,Luminária Smart Wi-Fi,Casa Inteligente,CLI-040,Porto Alegre,site,2,209.90, Concluido 
+PED-0231,data-invalida,Hub USB-C 7 em 1,Acessórios,CLI-234,São Paulo,loja física,1,228.99,CONCLUIDO
+PED-0232,2025-03-30,Hub USB-C 7 em 1,Acessórios,CLI-254,São Paulo,marketplace,1,170.99,concluido
+PED-0233,2025-07-03,Mesa para Home Office 140cm,Móveis,CLI-174,São Paulo,marketplace,1,620.99,Concluido
+PED-0234,2025-12-14,SSD NVMe 1TB,Eletrônicos,CLI-170,Belo Horizonte,site,1,381.99,CONCLUIDO
+PED-0235,2025-09-22,Mochila Urban Impermeável,Utilidades,CLI-018,Curitiba,site,3,204.90,Cancelado
+PED-0236,2025-11-03,Mouse Ergonômico sem Fio,Acessórios,CLI-264,São Paulo,site,3,182.00, Concluido 
+PED-0237,2025-04-20,Câmera Interna Full HD,Casa Inteligente,CLI-133,Curitiba,aplicativo,3,224.00,CONCLUIDO
+PED-0238,2025-05-02,Garrafa Térmica Inox 750ml,Utilidades,CLI-209,Porto Alegre,site,2,92.99, Concluido 
+PED-0239,2025-03-28,Assistente de Voz Mini,Casa Inteligente,CLI-235,Belo Horizonte,marketplace,1,259.00,concluido
+PED-0240,2025-01-02,Teclado Mecânico Compacto,Acessórios,CLI-292,Rio de Janeiro,site,3,252.00,Cancelado
+PED-0241,2025-05-10,Suporte Articulado para Monitor,Móveis,CLI-009,Fortaleza,loja física,1,264.00,Concluido
+PED-0242,2025-05-14,Assistente de Voz Mini,Casa Inteligente,CLI-185,Porto Alegre,site,1,332.99,CONCLUIDO
+PED-0243,2025-02-23,Hub USB-C 7 em 1,Acessórios,CLI-017,São Paulo,marketplace,2,211.00,Concluido
+PED-0244,2025-10-04,Webcam Full HD 1080p,Acessórios,CLI-203,São Paulo,aplicativo,1,188.00,concluido
+PED-0245,2025-01-28,Caixa de Som Bluetooth,Eletrônicos,CLI-122,Rio de Janeiro,site,1,277.90,concluido
+PED-0246,2025-04-16,Teclado Mecânico Compacto,Acessórios,CLI-061,Fortaleza,site,5,288.99,cancelado
+PED-0247,2025-05-03,SSD NVMe 1TB,Eletrônicos,CLI-123,São Paulo,aplicativo,1,418.00,concluido
+PED-0248,2025-11-25,Caixa de Som Bluetooth,Eletrônicos,CLI-238,Rio de Janeiro,marketplace,1,327.90, cancelado 
+PED-0249,2025-06-16,Caixa de Som Bluetooth,Eletrônicos,CLI-319,Salvador,aplicativo,2,299.99, Concluido 
+PED-0250,2025-09-23,Suporte para Notebook Alumínio,Utilidades,CLI-254,Fortaleza,site,3,90.90,CANCELADO
+PED-0251,2025-07-02,Garrafa Térmica Inox 750ml,Utilidades,CLI-305,São Paulo,site,1,86.99, Concluido 
+PED-0252,2025-08-17,Caixa de Som Bluetooth,Eletrônicos,CLI-016,Porto Alegre,site,2,247.90,CONCLUIDO
+PED-0253,2025-10-24,Mouse Ergonômico sem Fio,Acessórios,CLI-052,Belo Horizonte,site,5,143.90, Concluido 
+PED-0254,2025-05-04,Caixa de Som Bluetooth,Eletrônicos,CLI-111,Campinas,site,1,205.00, cancelado 
+PED-0255,2025-04-28,Luminária Smart Wi-Fi,Casa Inteligente,CLI-053,São Paulo,site,2,138.99,CONCLUIDO
+PED-0256,2025-11-18,Webcam Full HD 1080p,Acessórios,CLI-193,São Paulo,marketplace,4,198.00, cancelado 
+PED-0257,2025-06-21,"Monitor Ultrawide 29""",Eletrônicos,CLI-286,São Paulo,marketplace,3,1224.00, cancelado 
+PED-0258,2025-02-28,"Monitor Ultrawide 29""",Eletrônicos,CLI-230,Rio de Janeiro,site,1,1279.99,Concluido
+PED-0259,2025-06-14,Caixa de Som Bluetooth,Eletrônicos,CLI-022,São Paulo,site,1,250.99,CONCLUIDO
+PED-0260,2025-07-29,Mochila Urban Impermeável,Utilidades,CLI-116,São Paulo,site,1,237.99,concluido
+PED-0261,2025-11-12,Caixa de Som Bluetooth,Eletrônicos,CLI-093,Salvador,marketplace,2,224.99, Concluido 
+PED-0262,2025-12-25,Fechadura Digital Biométrica,Casa Inteligente,CLI-042,Porto Alegre,marketplace,2,612.90,CONCLUIDO
+PED-0263,2025-04-27,Mouse Ergonômico sem Fio,Acessórios,CLI-212,Salvador,aplicativo,5,217.00,Concluido
+PED-0264,2025-11-23,Hub USB-C 7 em 1,Acessórios,CLI-060,Curitiba,aplicativo,2,185.00,CANCELADO
+PED-0265,2025-08-06,Mouse Ergonômico sem Fio,Acessórios,CLI-097,São Paulo,site,1,176.00, Concluido 
+PED-0266,2025-05-06,Teclado Mecânico Compacto,Acessórios,CLI-276,Porto Alegre,site,1,306.99,Concluido
+PED-0267,2025-06-22,Mouse Ergonômico sem Fio,Acessórios,CLI-069,São Paulo,site,1,197.99,CONCLUIDO
+PED-0268,2025-10-18,SSD NVMe 1TB,Eletrônicos,CLI-170,Fortaleza,aplicativo,1,514.90,Concluido
+PED-0269,2025-03-01,Mouse Ergonômico sem Fio,Acessórios,CLI-292,Fortaleza,marketplace,5,157.99,Concluido
+PED-0270,2025-09-04,Mochila Urban Impermeável,Utilidades,CLI-285,São Paulo,aplicativo,1,189.90,Concluido
+PED-0271,2025-07-09,Suporte para Notebook Alumínio,Utilidades,CLI-028,Brasília,marketplace,4,134.00,concluido
+PED-0272,2025-12-16,Cadeira Ergonômica Mesh,Móveis,CLI-256,Rio de Janeiro,marketplace,2,1031.99,Concluido
+PED-0273,2025-05-11,Mesa para Home Office 140cm,Móveis,CLI-038,São Paulo,marketplace,2,664.00,CONCLUIDO
+PED-0274,2025-10-14,"Monitor Ultrawide 29""",Eletrônicos,CLI-288,São Paulo,loja física,1,1418.00, Concluido 
+PED-0275,2025-09-10,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-034,São Paulo,marketplace,3,1488.90,concluido
+PED-0276,2025-04-01,Headset Wireless Pro,Eletrônicos,CLI-028,Brasília,loja física,1,350.00, Concluido 
+PED-0277,2025-03-29,SSD NVMe 1TB,Eletrônicos,CLI-066,São Paulo,site,1,459.99, Concluido 
+PED-0278,2025-02-12,Fechadura Digital Biométrica,Casa Inteligente,CLI-220,Belo Horizonte,aplicativo,1,747.00,CONCLUIDO
+PED-0279,2025-08-08,SSD NVMe 1TB,Eletrônicos,CLI-092,São Paulo,loja física,2,519.90, Concluido 
+PED-0280,2025-02-25,Carregador GaN 65W,Acessórios,CLI-084,Fortaleza,site,1,203.99,Concluido
+PED-0281,data-invalida,"Monitor Ultrawide 29""",Eletrônicos,CLI-051,Salvador,aplicativo,1,1369.99,Concluido
+PED-0282,2025-11-20,Carregador GaN 65W,Acessórios,CLI-129,Salvador,site,1,165.90,CONCLUIDO
+PED-0283,2025-11-28,Carregador GaN 65W,Acessórios,CLI-111,Rio de Janeiro,marketplace,2,200.00,CONCLUIDO
+PED-0284,2025-09-22,Carregador GaN 65W,Acessórios,CLI-170,São Paulo,loja física,2,177.00,Concluido
+PED-0285,2025-05-27,SSD NVMe 1TB,Eletrônicos,CLI-097,Brasília,site,3,536.90,CANCELADO
+PED-0286,2025-09-03,SSD NVMe 1TB,Eletrônicos,CLI-025,São Paulo,aplicativo,2,511.90, Concluido 
+PED-0287,2025-05-17,Estante Modular 4 Prateleiras,Móveis,CLI-072,Salvador,marketplace,1,546.99,CONCLUIDO
+PED-0288,2025-12-23,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-027,Rio de Janeiro,marketplace,1,1433.00,cancelado
+PED-0289,2025-12-16,Mochila Urban Impermeável,Utilidades,CLI-129,Rio de Janeiro,site,4,196.90,Concluido
+PED-0290,2025-11-21,Cadeira Ergonômica Mesh,Móveis,CLI-031,São Paulo,aplicativo,1,970.90,Cancelado
+PED-0291,2025-04-20,Mochila Urban Impermeável,Utilidades,CLI-219,Rio de Janeiro,loja física,3,222.00,CONCLUIDO
+PED-0292,2025-05-17,Câmera Interna Full HD,Casa Inteligente,CLI-228,Rio de Janeiro,site,2,283.90, Concluido 
+PED-0293,2025-10-16,Estante Modular 4 Prateleiras,Móveis,CLI-007,Campinas,aplicativo,2,484.99,concluido
+PED-0294,2025-11-26,Fechadura Digital Biométrica,Casa Inteligente,CLI-221,Rio de Janeiro,site,1,615.99,CONCLUIDO
+PED-0295,2025-06-02,SSD NVMe 1TB,Eletrônicos,CLI-127,Campinas,aplicativo,1,549.90, Concluido 
+PED-0296,2025-11-27,Suporte Articulado para Monitor,Móveis,CLI-155,Curitiba,site,1,288.99,concluido
+PED-0297,2025-06-24,Mesa para Home Office 140cm,Móveis,CLI-251,Belo Horizonte,loja física,1,978.90,Concluido
+PED-0298,2025-07-07,Hub USB-C 7 em 1,Acessórios,CLI-100,Recife,marketplace,1,235.90,cancelado
+PED-0299,2025-03-28,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-179,Salvador,marketplace,2,1153.00, Concluido 
+PED-0300,2025-08-06,"Monitor Ultrawide 29""",Eletrônicos,CLI-096,Salvador,site,2,1201.90,Concluido
+PED-0301,2025-08-24,Hub USB-C 7 em 1,Acessórios,CLI-064,São Paulo,site,4,192.90,CONCLUIDO
+PED-0302,2025-05-04,"Monitor Ultrawide 29""",Eletrônicos,CLI-066,Curitiba,site,3,1450.00,concluido
+PED-0303,2025-07-22,Fechadura Digital Biométrica,Casa Inteligente,CLI-318,Rio de Janeiro,loja física,2,709.99,concluido
+PED-0304,2025-04-01,SSD NVMe 1TB,Eletrônicos,CLI-130,São Paulo,marketplace,2,383.00,Concluido
+PED-0305,2025-09-21,Headset Wireless Pro,Eletrônicos,CLI-234,São Paulo,site,1,488.99,cancelado
+PED-0306,2025-05-22,Headset Wireless Pro,Eletrônicos,CLI-012,Belo Horizonte,marketplace,2,435.00,CONCLUIDO
+PED-0307,2025-11-16,Luminária Smart Wi-Fi,Casa Inteligente,CLI-027,São Paulo,site,2,181.99,cancelado
+PED-0308,2025-10-16,SSD NVMe 1TB,Eletrônicos,CLI-053,São Paulo,aplicativo,3,430.00,Concluido
+PED-0309,2025-10-04,Organizador de Cabos Mesa,Utilidades,CLI-268,Brasília,marketplace,5,57.00,CONCLUIDO
+PED-0310,2025-06-22,Luminária Smart Wi-Fi,Casa Inteligente,CLI-049,Salvador,site,3,139.00,concluido
+PED-0311,2025-12-09,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-255,São Paulo,aplicativo,1,1364.00, Concluido 
+PED-0312,2025-11-21,Câmera Interna Full HD,Casa Inteligente,CLI-259,São Paulo,site,3,219.90, Concluido 
+PED-0313,2025-03-13,Suporte para Notebook Alumínio,Utilidades,CLI-207,Curitiba,loja física,4,97.99, Concluido 
+PED-0314,2025-07-03,Mesa para Home Office 140cm,Móveis,CLI-038,Rio de Janeiro,aplicativo,2,793.90, cancelado 
+PED-0315,2025-07-24,Mesa para Home Office 140cm,Móveis,CLI-036,Rio de Janeiro,aplicativo,1,991.99,CONCLUIDO
+PED-0316,2025-07-16,Kit Limpeza Eletrônicos,Utilidades,CLI-241,Recife,site,2,71.99,Cancelado
+PED-0317,2025-06-08,Fechadura Digital Biométrica,Casa Inteligente,CLI-009,Belo Horizonte,marketplace,1,567.00, Concluido 
+PED-0318,2025-02-14,Webcam Full HD 1080p,Acessórios,CLI-004,Curitiba,aplicativo,4,182.90,CONCLUIDO
+PED-0319,2025-12-12,Garrafa Térmica Inox 750ml,Utilidades,CLI-228,Porto Alegre,aplicativo,2,133.99, Concluido 
+PED-0320,2025-02-22,Suporte Articulado para Monitor,Móveis,CLI-031,Rio de Janeiro,aplicativo,3,265.90,CONCLUIDO
+PED-0321,data-invalida,Assistente de Voz Mini,Casa Inteligente,CLI-179,Salvador,site,3,298.00,Cancelado
+PED-0322,2025-10-02,SSD NVMe 1TB,Eletrônicos,CLI-280,Porto Alegre,marketplace,2,416.00,CONCLUIDO
+PED-0323,2025-08-02,Carregador GaN 65W,Acessórios,CLI-117,Belo Horizonte,marketplace,5,216.00,CONCLUIDO
+PED-0324,2025-02-22,Mesa para Home Office 140cm,Móveis,CLI-134,Recife,marketplace,1,876.00,Concluido
+PED-0325,2025-11-05,Suporte para Notebook Alumínio,Utilidades,CLI-074,Brasília,aplicativo,1,109.90, Concluido 
+PED-0326,2025-04-23,Estante Modular 4 Prateleiras,Móveis,CLI-044,Rio de Janeiro,aplicativo,3,520.99,Concluido
+PED-0327,2025-10-18,Mesa para Home Office 140cm,Móveis,CLI-094,Curitiba,aplicativo,1,801.99,CONCLUIDO
+PED-0328,2025-01-05,Estante Modular 4 Prateleiras,Móveis,CLI-006,São Paulo,site,2,560.90,CONCLUIDO
+PED-0329,2025-04-18,Garrafa Térmica Inox 750ml,Utilidades,CLI-004,Porto Alegre,site,4,88.00,concluido
+PED-0330,2025-10-02,Mesa para Home Office 140cm,Móveis,CLI-280,Rio de Janeiro,loja física,3,896.99,concluido
+PED-0331,2025-11-30,Assistente de Voz Mini,Casa Inteligente,CLI-146,Brasília,marketplace,3,256.99, Concluido 
+PED-0332,2025-12-03,Mesa para Home Office 140cm,Móveis,CLI-025,São Paulo,marketplace,1,910.00,Concluido
+PED-0333,2025-01-15,Assistente de Voz Mini,Casa Inteligente,CLI-176,São Paulo,site,2,284.00,concluido
+PED-0334,2025-02-23,Caixa de Som Bluetooth,Eletrônicos,CLI-050,São Paulo,site,1,307.90,concluido
+PED-0335,2025-12-22,Hub USB-C 7 em 1,Acessórios,CLI-054,Rio de Janeiro,site,3,204.90,Cancelado
+PED-0336,2025-07-29,Carregador GaN 65W,Acessórios,CLI-149,Fortaleza,site,1,205.99,CANCELADO
+PED-0337,2025-01-17,Organizador de Cabos Mesa,Utilidades,CLI-227,Rio de Janeiro,aplicativo,2,95.00,concluido
+PED-0338,2025-12-25,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-112,São Paulo,site,2,1227.00,Concluido
+PED-0339,2025-09-03,Suporte Articulado para Monitor,Móveis,CLI-192,São Paulo,marketplace,1,280.00, Concluido 
+PED-0340,2025-12-14,"Monitor Ultrawide 29""",Eletrônicos,CLI-067,Brasília,marketplace,1,1271.90,Concluido
+PED-0341,2025-10-03,Cadeira Ergonômica Mesh,Móveis,CLI-060,Belo Horizonte,site,2,1184.99,cancelado
+PED-0342,2025-07-18,Webcam Full HD 1080p,Acessórios,CLI-030,Salvador,aplicativo,4,254.90,CONCLUIDO
+PED-0343,2025-08-18,Tomada Inteligente,Casa Inteligente,CLI-017,São Paulo,marketplace,2,84.99,CONCLUIDO
+PED-0344,2025-04-29,Teclado Mecânico Compacto,Acessórios,CLI-151,Belo Horizonte,site,1,301.99,concluido
+PED-0345,2025-11-30,Suporte para Notebook Alumínio,Utilidades,CLI-315,Curitiba,aplicativo,1,97.99,CONCLUIDO
+PED-0346,2025-06-22,Estante Modular 4 Prateleiras,Móveis,CLI-154,São Paulo,marketplace,2,373.99,concluido
+PED-0347,2025-08-12,Câmera Interna Full HD,Casa Inteligente,CLI-220,Fortaleza,site,2,226.99,Concluido
+PED-0348,2025-11-15,Suporte Articulado para Monitor,Móveis,CLI-083,Salvador,marketplace,1,213.90,CANCELADO
+PED-0349,2025-04-29,Teclado Mecânico Compacto,Acessórios,CLI-143,Salvador,loja física,4,393.00,Concluido
+PED-0350,2025-08-18,Carregador GaN 65W,Acessórios,CLI-263,Curitiba,aplicativo,1,186.99,CONCLUIDO
+PED-0351,2025-06-17,Assistente de Voz Mini,Casa Inteligente,CLI-001,São Paulo,loja física,5,345.90,cancelado
+PED-0352,2025-10-16,Mesa para Home Office 140cm,Móveis,CLI-287,São Paulo,aplicativo,1,778.00,Concluido
+PED-0353,2025-06-30,Tomada Inteligente,Casa Inteligente,CLI-086,São Paulo,loja física,2,72.00,concluido
+PED-0354,2025-06-13,Estante Modular 4 Prateleiras,Móveis,CLI-062,Brasília,aplicativo,1,550.90,Concluido
+PED-0355,2025-07-16,Tomada Inteligente,Casa Inteligente,CLI-259,São Paulo,loja física,2,95.90,concluido
+PED-0356,2025-06-23,Caixa de Som Bluetooth,Eletrônicos,CLI-224,Brasília,marketplace,1,279.00,Cancelado
+PED-0357,2025-01-02,SSD NVMe 1TB,Eletrônicos,CLI-015,Curitiba,site,1,461.99, cancelado 
+PED-0358,2025-09-19,Suporte para Notebook Alumínio,Utilidades,CLI-148,Recife,aplicativo,4,93.90, Concluido 
+PED-0359,2025-04-14,Suporte para Notebook Alumínio,Utilidades,CLI-134,Porto Alegre,aplicativo,1,121.90,Concluido
+PED-0360,2025-09-03,Estante Modular 4 Prateleiras,Móveis,CLI-032,Rio de Janeiro,site,1,390.99, Concluido 
+PED-0361,2025-07-20,Kit Limpeza Eletrônicos,Utilidades,CLI-133,Recife,marketplace,3,63.00,Concluido
+PED-0362,2025-08-12,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-253,Brasília,marketplace,3,1459.99, Concluido 
+PED-0363,2025-06-09,Hub USB-C 7 em 1,Acessórios,CLI-093,São Paulo,aplicativo,1,184.99,CONCLUIDO
+PED-0364,2025-08-04,Organizador de Cabos Mesa,Utilidades,CLI-106,Rio de Janeiro,site,4,62.00,CONCLUIDO
+PED-0365,2025-11-14,Luminária Smart Wi-Fi,Casa Inteligente,CLI-121,Curitiba,loja física,2,145.99,concluido
+PED-0366,2025-04-10,Caixa de Som Bluetooth,Eletrônicos,CLI-125,Salvador,marketplace,1,299.90, cancelado 
+PED-0367,2025-02-17,Mochila Urban Impermeável,Utilidades,CLI-071,Rio de Janeiro,marketplace,3,252.90,Concluido
+PED-0368,2025-11-16,Mesa para Home Office 140cm,Móveis,CLI-279,Belo Horizonte,site,1,755.99,cancelado
+PED-0369,2025-10-20,"Monitor Ultrawide 29""",Eletrônicos,CLI-006,Salvador,site,1,1489.90,concluido
+PED-0370,2025-09-22,Caixa de Som Bluetooth,Eletrônicos,CLI-004,São Paulo,site,1,229.00,Concluido
+PED-0371,2025-08-24,Organizador de Cabos Mesa,Utilidades,CLI-174,Fortaleza,marketplace,3,67.90,Concluido
+PED-0372,2025-07-13,Carregador GaN 65W,Acessórios,CLI-124,Rio de Janeiro,marketplace,1,167.90,Concluido
+PED-0373,2025-11-27,Headset Wireless Pro,Eletrônicos,CLI-213,São Paulo,marketplace,1,411.00,concluido
+PED-0374,2025-07-09,Mouse Ergonômico sem Fio,Acessórios,CLI-008,Brasília,loja física,3,195.90,CONCLUIDO
+PED-0375,2025-10-09,Headset Wireless Pro,Eletrônicos,CLI-036,São Paulo,aplicativo,3,424.90,CONCLUIDO
+PED-0376,2025-03-24,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-165,Recife,marketplace,1,1289.90,concluido
+PED-0377,2025-03-04,Estante Modular 4 Prateleiras,Móveis,CLI-014,São Paulo,loja física,1,399.00,concluido
+PED-0378,2025-07-29,Caixa de Som Bluetooth,Eletrônicos,CLI-264,Recife,marketplace,4,324.90,concluido
+PED-0379,2025-07-18,Garrafa Térmica Inox 750ml,Utilidades,CLI-004,Rio de Janeiro,loja física,3,103.99, cancelado 
+PED-0380,2025-01-07,Teclado Mecânico Compacto,Acessórios,CLI-065,São Paulo,marketplace,4,368.90,CONCLUIDO
+PED-0381,2025-06-16,Headset Wireless Pro,Eletrônicos,CLI-077,Belo Horizonte,aplicativo,1,392.90,concluido
+PED-0382,2025-11-24,Câmera Interna Full HD,Casa Inteligente,CLI-040,São Paulo,marketplace,2,209.00,Concluido
+PED-0383,2025-03-29,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-240,Belo Horizonte,aplicativo,2,1288.00, cancelado 
+PED-0384,2025-01-27,Assistente de Voz Mini,Casa Inteligente,CLI-037,Porto Alegre,site,3,361.00,Concluido
+PED-0385,2025-02-28,Fechadura Digital Biométrica,Casa Inteligente,CLI-164,Curitiba,marketplace,3,746.90, Concluido 
+PED-0386,2025-12-13,Webcam Full HD 1080p,Acessórios,CLI-138,Belo Horizonte,loja física,4,208.99, Concluido 
+PED-0387,2025-02-11,Webcam Full HD 1080p,Acessórios,CLI-032,Rio de Janeiro,site,1,216.99,CONCLUIDO
+PED-0388,2025-06-06,Webcam Full HD 1080p,Acessórios,CLI-243,São Paulo,site,1,267.90, Concluido 
+PED-0389,2025-12-16,Cadeira Ergonômica Mesh,Móveis,CLI-115,São Paulo,marketplace,2,926.90,cancelado
+PED-0390,2025-05-08,Headset Wireless Pro,Eletrônicos,CLI-188,Belo Horizonte,site,2,461.00, Concluido 
+PED-0391,2025-12-18,"Monitor Ultrawide 29""",Eletrônicos,CLI-284,Curitiba,site,3,1465.90, Concluido 
+PED-0392,2025-08-21,Carregador GaN 65W,Acessórios,CLI-110,Recife,marketplace,1,187.99, Concluido 
+PED-0393,2025-01-27,Headset Wireless Pro,Eletrônicos,CLI-197,São Paulo,site,2,415.90,cancelado
+PED-0394,2025-11-20,Suporte Articulado para Monitor,Móveis,CLI-032,São Paulo,marketplace,1,293.90, Concluido 
+PED-0395,2025-11-08,Hub USB-C 7 em 1,Acessórios,CLI-039,Belo Horizonte,site,3,174.99, Concluido 
+PED-0396,2025-06-28,Garrafa Térmica Inox 750ml,Utilidades,CLI-008,São Paulo,site,2,96.99,concluido
+PED-0397,2025-12-01,Carregador GaN 65W,Acessórios,CLI-024,São Paulo,site,3,179.90,cancelado
+PED-0398,2025-06-26,Mesa para Home Office 140cm,Móveis,CLI-216,Campinas,marketplace,2,635.00,concluido
+PED-0399,2025-03-29,Tomada Inteligente,Casa Inteligente,CLI-236,Porto Alegre,aplicativo,1,72.90, cancelado 
+PED-0400,2025-04-24,Mesa para Home Office 140cm,Móveis,CLI-203,Belo Horizonte,loja física,1,753.90,CONCLUIDO
+PED-0401,2025-10-18,Estante Modular 4 Prateleiras,Móveis,CLI-106,São Paulo,aplicativo,1,574.00,CONCLUIDO
+PED-0402,2025-01-26,Suporte para Notebook Alumínio,Utilidades,CLI-041,São Paulo,aplicativo,1,158.00,concluido
+PED-0403,2025-04-16,SSD NVMe 1TB,Eletrônicos,CLI-010,Curitiba,loja física,4,496.00,CONCLUIDO
+PED-0404,2025-03-08,Teclado Mecânico Compacto,Acessórios,CLI-050,Curitiba,aplicativo,2,310.00,CONCLUIDO
+PED-0405,2025-04-02,Suporte para Notebook Alumínio,Utilidades,CLI-095,Belo Horizonte,site,3,91.90,Concluido
+PED-0406,2025-11-20,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-273,Curitiba,site,1,1316.90,concluido
+PED-0407,2025-10-29,Fechadura Digital Biométrica,Casa Inteligente,CLI-002,Porto Alegre,aplicativo,1,739.90, cancelado 
+PED-0408,2025-09-11,Suporte Articulado para Monitor,Móveis,CLI-073,Rio de Janeiro,site,2,202.99,Concluido
+PED-0409,2025-03-02,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-123,Porto Alegre,aplicativo,2,1170.00, Concluido 
+PED-0410,2025-01-30,Estante Modular 4 Prateleiras,Móveis,CLI-028,Belo Horizonte,loja física,1,361.00,CONCLUIDO
+PED-0411,2025-11-26,Mochila Urban Impermeável,Utilidades,CLI-176,Porto Alegre,site,1,209.99, Concluido 
+PED-0412,2025-02-08,Headset Wireless Pro,Eletrônicos,CLI-110,São Paulo,marketplace,1,363.00,CONCLUIDO
+PED-0413,2025-11-19,Mouse Ergonômico sem Fio,Acessórios,CLI-060,Belo Horizonte,aplicativo,4,175.99,CONCLUIDO
+PED-0414,2025-08-20,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-082,Rio de Janeiro,site,4,1318.99,Concluido
+PED-0415,2025-09-19,Fechadura Digital Biométrica,Casa Inteligente,CLI-114,Rio de Janeiro,marketplace,3,694.99,concluido
+PED-0416,2025-12-20,Câmera Interna Full HD,Casa Inteligente,CLI-002,São Paulo,loja física,1,239.90,cancelado
+PED-0417,2025-12-17,Suporte para Notebook Alumínio,Utilidades,CLI-118,Fortaleza,site,1,149.00,concluido
+PED-0418,2025-11-03,Tomada Inteligente,Casa Inteligente,CLI-123,Curitiba,site,1,83.99,concluido
+PED-0419,2025-09-10,Câmera Interna Full HD,Casa Inteligente,CLI-004,Porto Alegre,marketplace,4,208.99,CONCLUIDO
+PED-0420,2025-11-08,Garrafa Térmica Inox 750ml,Utilidades,CLI-193,Porto Alegre,loja física,3,100.90,CONCLUIDO
+PED-0421,2025-05-23,Teclado Mecânico Compacto,Acessórios,CLI-030,São Paulo,aplicativo,2,301.00,Concluido
+PED-0422,2025-11-05,Carregador GaN 65W,Acessórios,CLI-016,São Paulo,marketplace,1,185.00,concluido
+PED-0423,2025-11-16,Luminária Smart Wi-Fi,Casa Inteligente,CLI-119,Belo Horizonte,aplicativo,1,169.90,Concluido
+PED-0424,2025-05-30,Carregador GaN 65W,Acessórios,CLI-125,São Paulo,marketplace,2,159.00, Concluido 
+PED-0425,2025-12-20,Headset Wireless Pro,Eletrônicos,CLI-227,Porto Alegre,marketplace,1,456.00,Concluido
+PED-0426,2025-02-02,Suporte para Notebook Alumínio,Utilidades,CLI-035,Curitiba,site,4,103.90,cancelado
+PED-0427,2025-01-07,Fechadura Digital Biométrica,Casa Inteligente,CLI-189,São Paulo,marketplace,3,792.00, Concluido 
+PED-0428,2025-06-29,Carregador GaN 65W,Acessórios,CLI-158,São Paulo,site,1,198.00,CONCLUIDO
+PED-0429,2025-06-09,Estante Modular 4 Prateleiras,Móveis,CLI-157,Fortaleza,marketplace,1,362.99,CONCLUIDO
+PED-0430,2025-12-16,Câmera Interna Full HD,Casa Inteligente,CLI-249,Curitiba,site,2,215.90,CONCLUIDO
+PED-0431,2025-06-06,Teclado Mecânico Compacto,Acessórios,CLI-002,Brasília,marketplace,2,256.99, Concluido 
+PED-0432,2025-12-27,Kit Limpeza Eletrônicos,Utilidades,CLI-315,Fortaleza,loja física,1,49.56, Concluido 
+PED-0433,2025-06-19,Câmera Interna Full HD,Casa Inteligente,CLI-019,Campinas,loja física,2,262.00,Concluido
+PED-0434,data-invalida,Mouse Ergonômico sem Fio,Acessórios,CLI-168,Recife,loja física,2,185.99,Concluido
+PED-0435,2025-01-18,Suporte para Notebook Alumínio,Utilidades,CLI-292,São Paulo,site,4,135.99,concluido
+PED-0436,2025-07-30,Estante Modular 4 Prateleiras,Móveis,CLI-227,Brasília,aplicativo,1,561.90,concluido
+PED-0437,2025-09-08,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-167,Rio de Janeiro,aplicativo,1,1172.99,Concluido
+PED-0438,2025-07-05,Carregador GaN 65W,Acessórios,CLI-021,São Paulo,marketplace,5,177.99, Concluido 
+PED-0439,2025-01-30,Organizador de Cabos Mesa,Utilidades,CLI-295,Belo Horizonte,marketplace,3,61.99,Concluido
+PED-0440,2025-10-13,Suporte para Notebook Alumínio,Utilidades,CLI-138,Salvador,marketplace,2,119.00, Concluido 
+PED-0441,2025-11-08,Mochila Urban Impermeável,Utilidades,CLI-106,Rio de Janeiro,aplicativo,2,227.90,CONCLUIDO
+PED-0442,2025-11-10,Teclado Mecânico Compacto,Acessórios,CLI-088,Belo Horizonte,marketplace,1,282.90,concluido
+PED-0443,2025-03-19,Mouse Ergonômico sem Fio,Acessórios,CLI-286,Brasília,site,2,166.99,CONCLUIDO
+PED-0444,2025-02-11,Mouse Ergonômico sem Fio,Acessórios,CLI-169,Recife,aplicativo,3,165.99, Concluido 
+PED-0445,2025-10-17,"Monitor Ultrawide 29""",Eletrônicos,CLI-138,São Paulo,marketplace,1,1482.99, Concluido 
+PED-0446,2025-11-06,Headset Wireless Pro,Eletrônicos,CLI-202,São Paulo,site,2,451.99,Concluido
+PED-0447,2025-01-25,Garrafa Térmica Inox 750ml,Utilidades,CLI-037,Belo Horizonte,aplicativo,2,117.00,Concluido
+PED-0448,2025-06-03,SSD NVMe 1TB,Eletrônicos,CLI-134,São Paulo,loja física,1,420.99, Concluido 
+PED-0449,2025-01-28,Mouse Ergonômico sem Fio,Acessórios,CLI-004,Curitiba,marketplace,2,124.00,CANCELADO
+PED-0450,2025-09-23,"Monitor Ultrawide 29""",Eletrônicos,CLI-172,Curitiba,marketplace,4,1366.00,CANCELADO
+PED-0451,2025-06-13,Estante Modular 4 Prateleiras,Móveis,CLI-226,Salvador,aplicativo,1,573.00,concluido
+PED-0452,data-invalida,Teclado Mecânico Compacto,Acessórios,CLI-028,São Paulo,marketplace,5,367.90, Concluido 
+PED-0453,2025-07-28,Teclado Mecânico Compacto,Acessórios,CLI-050,Belo Horizonte,loja física,2,332.99,concluido
+PED-0454,2025-11-29,Caixa de Som Bluetooth,Eletrônicos,CLI-137,Brasília,loja física,1,259.99, Concluido 
+PED-0455,data-invalida,"Monitor Ultrawide 29""",Eletrônicos,CLI-058,Porto Alegre,site,2,1494.00, Concluido 
+PED-0456,2025-11-04,Estante Modular 4 Prateleiras,Móveis,CLI-167,Rio de Janeiro,aplicativo,1,539.90,concluido
+PED-0457,2025-12-26,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-004,São Paulo,site,1,1176.90, Concluido 
+PED-0458,2025-11-10,Garrafa Térmica Inox 750ml,Utilidades,CLI-121,Brasília,marketplace,1,107.90,CONCLUIDO
+PED-0459,2025-05-01,Webcam Full HD 1080p,Acessórios,CLI-055,Rio de Janeiro,marketplace,1,257.90,Cancelado
+PED-0460,2025-10-09,Mouse Ergonômico sem Fio,Acessórios,CLI-074,Belo Horizonte,site,2,179.90,concluido
+PED-0461,2025-11-30,Suporte para Notebook Alumínio,Utilidades,CLI-011,Belo Horizonte,aplicativo,4,126.00,cancelado
+PED-0462,2025-11-05,Headset Wireless Pro,Eletrônicos,CLI-202,São Paulo,loja física,1,516.99,concluido
+PED-0463,2025-01-30,Suporte para Notebook Alumínio,Utilidades,CLI-005,Porto Alegre,loja física,2,140.90,CONCLUIDO
+PED-0464,2025-08-10,Mochila Urban Impermeável,Utilidades,CLI-148,São Paulo,site,1,227.99,CONCLUIDO
+PED-0465,2025-02-20,Hub USB-C 7 em 1,Acessórios,CLI-119,São Paulo,marketplace,2,217.90,CANCELADO
+PED-0466,2025-08-02,Fechadura Digital Biométrica,Casa Inteligente,CLI-016,Belo Horizonte,aplicativo,1,750.00,CANCELADO
+PED-0467,2025-09-10,SSD NVMe 1TB,Eletrônicos,CLI-054,São Paulo,aplicativo,2,446.99, Concluido 
+PED-0468,2025-02-10,SSD NVMe 1TB,Eletrônicos,CLI-166,Brasília,marketplace,1,476.00, Concluido 
+PED-0469,2025-11-29,Caixa de Som Bluetooth,Eletrônicos,CLI-052,Belo Horizonte,site,1,226.90,concluido
+PED-0470,2025-07-13,Mouse Ergonômico sem Fio,Acessórios,CLI-225,Porto Alegre,site,3,148.90,Concluido
+PED-0471,2025-08-16,Kit Limpeza Eletrônicos,Utilidades,CLI-066,Rio de Janeiro,aplicativo,3,56.99,Concluido
+PED-0472,2025-03-22,Suporte Articulado para Monitor,Móveis,CLI-009,Fortaleza,marketplace,1,247.90,Concluido
+PED-0473,2025-05-13,Hub USB-C 7 em 1,Acessórios,CLI-008,São Paulo,aplicativo,3,182.00,Concluido
+PED-0474,2025-12-29,Câmera Interna Full HD,Casa Inteligente,CLI-196,Porto Alegre,aplicativo,3,260.00,Cancelado
+PED-0475,2025-10-11,Webcam Full HD 1080p,Acessórios,CLI-046,Porto Alegre,aplicativo,5,212.99,Concluido
+PED-0476,2025-11-28,Garrafa Térmica Inox 750ml,Utilidades,CLI-045,Rio de Janeiro,marketplace,1,139.99, cancelado 
+PED-0477,2025-07-19,Estante Modular 4 Prateleiras,Móveis,CLI-069,Rio de Janeiro,marketplace,1,376.90,Concluido
+PED-0478,2025-11-05,Mouse Ergonômico sem Fio,Acessórios,CLI-044,Recife,site,1,167.00,concluido
+PED-0479,2025-02-21,Mouse Ergonômico sem Fio,Acessórios,CLI-219,Recife,loja física,3,192.90,Concluido
+PED-0480,2025-06-08,Kit Limpeza Eletrônicos,Utilidades,CLI-024,Curitiba,marketplace,4,46.19, Concluido 
+PED-0481,2025-12-19,Caixa de Som Bluetooth,Eletrônicos,CLI-094,Rio de Janeiro,marketplace,4,227.99,CONCLUIDO
+PED-0482,2025-08-20,Caixa de Som Bluetooth,Eletrônicos,CLI-010,Belo Horizonte,aplicativo,4,327.90,CONCLUIDO
+PED-0483,2025-08-01,Caixa de Som Bluetooth,Eletrônicos,CLI-090,Belo Horizonte,marketplace,2,301.90,concluido
+PED-0484,2025-10-19,Fechadura Digital Biométrica,Casa Inteligente,CLI-038,Curitiba,marketplace,2,651.00,concluido
+PED-0485,2025-02-17,Estante Modular 4 Prateleiras,Móveis,CLI-009,Salvador,site,1,544.99, cancelado 
+PED-0486,2025-09-12,Fechadura Digital Biométrica,Casa Inteligente,CLI-220,Rio de Janeiro,aplicativo,2,554.00,Concluido
+PED-0487,2025-11-25,Mochila Urban Impermeável,Utilidades,CLI-317,Salvador,site,2,207.00,Concluido
+PED-0488,2025-10-04,Mouse Ergonômico sem Fio,Acessórios,CLI-006,Belo Horizonte,marketplace,2,177.90,CANCELADO
+PED-0489,2025-04-17,Kit Limpeza Eletrônicos,Utilidades,CLI-251,São Paulo,loja física,2,48.08, Concluido 
+PED-0490,2025-09-21,Cadeira Ergonômica Mesh,Móveis,CLI-245,Rio de Janeiro,site,1,858.99, Concluido 
+PED-0491,2025-08-22,Suporte Articulado para Monitor,Móveis,CLI-168,São Paulo,marketplace,2,235.99,Concluido
+PED-0492,2025-06-24,Mochila Urban Impermeável,Utilidades,CLI-043,São Paulo,site,1,215.99, cancelado 
+PED-0493,2025-02-20,Suporte para Notebook Alumínio,Utilidades,CLI-016,Brasília,loja física,2,156.99,cancelado
+PED-0494,2025-09-30,Mochila Urban Impermeável,Utilidades,CLI-318,Salvador,aplicativo,3,246.90,CONCLUIDO
+PED-0495,2025-06-11,Estante Modular 4 Prateleiras,Móveis,CLI-318,São Paulo,aplicativo,1,388.00,CONCLUIDO
+PED-0496,2025-03-25,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-079,Curitiba,site,1,1343.00,CONCLUIDO
+PED-0497,2025-01-16,Luminária Smart Wi-Fi,Casa Inteligente,CLI-018,Brasília,loja física,3,137.99, Concluido 
+PED-0498,2025-07-13,Fechadura Digital Biométrica,Casa Inteligente,CLI-238,Salvador,aplicativo,2,866.99, cancelado 
+PED-0499,2025-05-10,SSD NVMe 1TB,Eletrônicos,CLI-071,Brasília,loja física,1,400.99,concluido
+PED-0500,2025-09-06,Webcam Full HD 1080p,Acessórios,CLI-117,Campinas,aplicativo,1,178.90,concluido
+PED-0501,2025-10-05,Luminária Smart Wi-Fi,Casa Inteligente,CLI-004,São Paulo,loja física,1,192.90, Concluido 
+PED-0502,2025-12-01,Assistente de Voz Mini,Casa Inteligente,CLI-004,São Paulo,aplicativo,1,333.90, Concluido 
+PED-0503,2025-10-08,Caixa de Som Bluetooth,Eletrônicos,CLI-279,São Paulo,site,2,254.99,Concluido
+PED-0504,2025-03-02,Carregador GaN 65W,Acessórios,CLI-268,Porto Alegre,site,3,143.99,CONCLUIDO
+PED-0505,2025-01-07,Mochila Urban Impermeável,Utilidades,CLI-078,Porto Alegre,loja física,3,259.00,Cancelado
+PED-0506,2025-11-19,Assistente de Voz Mini,Casa Inteligente,CLI-022,São Paulo,site,3,320.90,Concluido
+PED-0507,2025-03-26,Headset Wireless Pro,Eletrônicos,CLI-239,Curitiba,aplicativo,1,449.90,CONCLUIDO
+PED-0508,2025-06-26,Teclado Mecânico Compacto,Acessórios,CLI-213,Belo Horizonte,site,1,251.00,concluido
+PED-0509,2025-09-23,Câmera Interna Full HD,Casa Inteligente,CLI-100,Fortaleza,marketplace,4,235.00,CONCLUIDO
+PED-0510,2025-09-28,Luminária Smart Wi-Fi,Casa Inteligente,CLI-199,Curitiba,site,3,185.00,cancelado
+PED-0511,2025-07-06,Estante Modular 4 Prateleiras,Móveis,CLI-160,São Paulo,aplicativo,1,362.00, Concluido 
+PED-0512,2025-12-06,Webcam Full HD 1080p,Acessórios,CLI-020,São Paulo,marketplace,1,237.90,cancelado
+PED-0513,2025-04-04,SSD NVMe 1TB,Eletrônicos,CLI-052,São Paulo,aplicativo,3,480.90,concluido
+PED-0514,2025-03-30,Tomada Inteligente,Casa Inteligente,CLI-137,São Paulo,marketplace,2,73.99, Concluido 
+PED-0515,2025-10-02,Headset Wireless Pro,Eletrônicos,CLI-042,São Paulo,marketplace,1,525.00,CONCLUIDO
+PED-0516,2025-08-18,Mesa para Home Office 140cm,Móveis,CLI-243,São Paulo,aplicativo,1,954.99,Cancelado
+PED-0517,2025-10-08,Kit Limpeza Eletrônicos,Utilidades,CLI-036,Belo Horizonte,site,5,56.90, Concluido 
+PED-0518,2025-12-24,Kit Limpeza Eletrônicos,Utilidades,CLI-202,São Paulo,marketplace,2,71.90,CONCLUIDO
+PED-0519,2025-10-14,Mochila Urban Impermeável,Utilidades,CLI-292,São Paulo,site,3,219.00,cancelado
+PED-0520,2025-12-15,SSD NVMe 1TB,Eletrônicos,CLI-204,Recife,marketplace,2,493.00,CONCLUIDO
+PED-0521,2025-06-23,Câmera Interna Full HD,Casa Inteligente,CLI-054,São Paulo,marketplace,1,267.00,CONCLUIDO
+PED-0522,2025-09-11,Kit Limpeza Eletrônicos,Utilidades,CLI-188,São Paulo,loja física,3,60.00,CONCLUIDO
+PED-0523,2025-06-21,Mochila Urban Impermeável,Utilidades,CLI-119,São Paulo,aplicativo,1,212.90,concluido
+PED-0524,2025-10-25,Suporte para Notebook Alumínio,Utilidades,CLI-031,Rio de Janeiro,site,3,127.99,Concluido
+PED-0525,2025-07-18,Luminária Smart Wi-Fi,Casa Inteligente,CLI-164,Curitiba,site,3,167.90,CONCLUIDO
+PED-0526,2025-12-10,Mochila Urban Impermeável,Utilidades,CLI-297,São Paulo,site,1,190.90, cancelado 
+PED-0527,2025-05-22,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-113,São Paulo,marketplace,1,1449.99,CONCLUIDO
+PED-0528,2025-11-17,Webcam Full HD 1080p,Acessórios,CLI-150,Belo Horizonte,marketplace,3,190.00,Concluido
+PED-0529,2025-07-19,Assistente de Voz Mini,Casa Inteligente,CLI-016,Salvador,site,1,336.99, Concluido 
+PED-0530,2025-07-06,Webcam Full HD 1080p,Acessórios,CLI-140,São Paulo,marketplace,1,254.00,CANCELADO
+PED-0531,2025-08-15,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-038,São Paulo,marketplace,1,1163.00,CANCELADO
+PED-0532,2025-08-04,Fechadura Digital Biométrica,Casa Inteligente,CLI-277,Rio de Janeiro,marketplace,1,601.90,Concluido
+PED-0533,2025-09-10,Webcam Full HD 1080p,Acessórios,CLI-092,Rio de Janeiro,loja física,5,187.99,concluido
+PED-0534,2025-05-04,Mouse Ergonômico sem Fio,Acessórios,CLI-186,Recife,site,2,199.99, Concluido 
+PED-0535,2025-05-20,Câmera Interna Full HD,Casa Inteligente,CLI-149,Curitiba,site,5,257.00,CONCLUIDO
+PED-0536,2025-12-13,Luminária Smart Wi-Fi,Casa Inteligente,CLI-026,Rio de Janeiro,marketplace,5,138.90,CONCLUIDO
+PED-0537,2025-06-01,Garrafa Térmica Inox 750ml,Utilidades,CLI-043,Rio de Janeiro,loja física,4,103.99,concluido
+PED-0538,2025-03-24,SSD NVMe 1TB,Eletrônicos,CLI-304,Belo Horizonte,loja física,1,505.90,concluido
+PED-0539,2025-01-31,Teclado Mecânico Compacto,Acessórios,CLI-130,Rio de Janeiro,site,3,274.90,concluido
+PED-0540,2025-04-27,Tomada Inteligente,Casa Inteligente,CLI-066,Curitiba,site,4,97.99,Concluido
+PED-0541,2025-11-05,Garrafa Térmica Inox 750ml,Utilidades,CLI-039,Fortaleza,aplicativo,2,109.99,CONCLUIDO
+PED-0542,2025-01-25,Estante Modular 4 Prateleiras,Móveis,CLI-042,Campinas,site,2,450.90,Concluido
+PED-0543,2025-12-27,Carregador GaN 65W,Acessórios,CLI-014,Belo Horizonte,marketplace,4,174.90, Concluido 
+PED-0544,2025-06-02,"Monitor Ultrawide 29""",Eletrônicos,CLI-041,Belo Horizonte,loja física,1,1258.90,Concluido
+PED-0545,2025-11-20,Assistente de Voz Mini,Casa Inteligente,CLI-195,Curitiba,loja física,4,332.00,Concluido
+PED-0546,2025-08-12,Estante Modular 4 Prateleiras,Móveis,CLI-227,São Paulo,marketplace,1,415.99,CONCLUIDO
+PED-0547,2025-07-27,Webcam Full HD 1080p,Acessórios,CLI-025,Recife,marketplace,4,271.00,Cancelado
+PED-0548,2025-06-30,Carregador GaN 65W,Acessórios,CLI-009,Porto Alegre,loja física,2,196.99,CONCLUIDO
+PED-0549,2025-03-10,Fechadura Digital Biométrica,Casa Inteligente,CLI-003,Porto Alegre,site,4,598.90,concluido
+PED-0550,2025-06-25,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-209,São Paulo,aplicativo,2,1221.00,cancelado
+PED-0551,2025-07-30,"Monitor Ultrawide 29""",Eletrônicos,CLI-037,São Paulo,aplicativo,2,1213.99,CONCLUIDO
+PED-0552,2025-01-05,Mesa para Home Office 140cm,Móveis,CLI-238,Fortaleza,loja física,1,834.00,concluido
+PED-0553,2025-02-19,Caixa de Som Bluetooth,Eletrônicos,CLI-200,Belo Horizonte,aplicativo,4,299.99,CONCLUIDO
+PED-0554,2025-12-28,Caixa de Som Bluetooth,Eletrônicos,CLI-176,Rio de Janeiro,marketplace,1,190.99,Cancelado
+PED-0555,2025-06-25,Suporte para Notebook Alumínio,Utilidades,CLI-312,São Paulo,site,1,148.90,Concluido
+PED-0556,2025-02-10,Estante Modular 4 Prateleiras,Móveis,CLI-087,Salvador,aplicativo,2,483.00, cancelado 
+PED-0557,2025-12-26,SSD NVMe 1TB,Eletrônicos,CLI-092,Brasília,site,4,429.90,CONCLUIDO
+PED-0558,2025-02-13,Teclado Mecânico Compacto,Acessórios,CLI-071,Curitiba,site,5,317.99,CONCLUIDO
+PED-0559,2025-02-27,Mochila Urban Impermeável,Utilidades,CLI-077,Belo Horizonte,aplicativo,3,209.00, Concluido 
+PED-0560,2025-12-17,Hub USB-C 7 em 1,Acessórios,CLI-042,Salvador,site,1,185.99, Concluido 
+PED-0561,2025-07-01,Mouse Ergonômico sem Fio,Acessórios,CLI-305,Rio de Janeiro,aplicativo,1,122.99,cancelado
+PED-0562,2025-11-07,Teclado Mecânico Compacto,Acessórios,CLI-045,Belo Horizonte,marketplace,2,379.99, Concluido 
+PED-0563,2025-06-11,Kit Limpeza Eletrônicos,Utilidades,CLI-242,Belo Horizonte,site,1,59.00,CONCLUIDO
+PED-0564,2025-05-13,Estante Modular 4 Prateleiras,Móveis,CLI-096,São Paulo,aplicativo,2,562.00,Concluido
+PED-0565,2025-04-19,Suporte Articulado para Monitor,Móveis,CLI-304,Curitiba,marketplace,3,237.00, Concluido 
+PED-0566,2025-11-19,Luminária Smart Wi-Fi,Casa Inteligente,CLI-003,Recife,marketplace,1,188.00,concluido
+PED-0567,2025-04-10,Fechadura Digital Biométrica,Casa Inteligente,CLI-131,Fortaleza,site,2,694.00,Concluido
+PED-0568,2025-08-29,Luminária Smart Wi-Fi,Casa Inteligente,CLI-076,São Paulo,marketplace,1,183.00, Concluido 
+PED-0569,2025-02-22,Assistente de Voz Mini,Casa Inteligente,CLI-028,Belo Horizonte,aplicativo,3,300.99, cancelado 
+PED-0570,2025-11-18,Headset Wireless Pro,Eletrônicos,CLI-029,Rio de Janeiro,site,2,415.90,CONCLUIDO
+PED-0571,2025-09-09,Kit Limpeza Eletrônicos,Utilidades,CLI-007,Porto Alegre,marketplace,1,65.00,CONCLUIDO
+PED-0572,2025-04-13,Garrafa Térmica Inox 750ml,Utilidades,CLI-036,Belo Horizonte,aplicativo,2,110.90,concluido
+PED-0573,2025-04-21,Kit Limpeza Eletrônicos,Utilidades,CLI-110,Curitiba,aplicativo,2,70.99, Concluido 
+PED-0574,2025-03-22,Teclado Mecânico Compacto,Acessórios,CLI-201,Porto Alegre,marketplace,4,338.90,Concluido
+PED-0575,2025-04-20,Suporte para Notebook Alumínio,Utilidades,CLI-033,São Paulo,site,1,149.90,Concluido
+PED-0576,2025-09-02,Garrafa Térmica Inox 750ml,Utilidades,CLI-027,Rio de Janeiro,site,4,107.99, Concluido 
+PED-0577,2025-11-02,Assistente de Voz Mini,Casa Inteligente,CLI-245,São Paulo,marketplace,4,272.00, Concluido 
+PED-0578,data-invalida,Organizador de Cabos Mesa,Utilidades,CLI-183,São Paulo,site,3,94.99,CONCLUIDO
+PED-0579,2025-07-03,Kit Limpeza Eletrônicos,Utilidades,CLI-034,São Paulo,aplicativo,2,63.99,concluido
+PED-0580,2025-04-04,Hub USB-C 7 em 1,Acessórios,CLI-023,Campinas,marketplace,1,230.99, Concluido 
+PED-0581,2025-08-16,Hub USB-C 7 em 1,Acessórios,CLI-165,Campinas,loja física,5,203.99,concluido
+PED-0582,2025-11-22,Fechadura Digital Biométrica,Casa Inteligente,CLI-216,São Paulo,loja física,3,837.00,CONCLUIDO
+PED-0583,2025-08-08,Câmera Interna Full HD,Casa Inteligente,CLI-244,Rio de Janeiro,loja física,2,223.99,CONCLUIDO
+PED-0584,2025-12-21,Garrafa Térmica Inox 750ml,Utilidades,CLI-050,Porto Alegre,aplicativo,4,97.00,Concluido
+PED-0585,2025-12-11,Luminária Smart Wi-Fi,Casa Inteligente,CLI-180,Recife,aplicativo,4,212.90, Concluido 
+PED-0586,2025-07-01,Cadeira Ergonômica Mesh,Móveis,CLI-199,Brasília,site,1,1011.99,concluido
+PED-0587,2025-02-08,Teclado Mecânico Compacto,Acessórios,CLI-105,Campinas,aplicativo,3,318.99,CONCLUIDO
+PED-0588,2025-04-22,Organizador de Cabos Mesa,Utilidades,CLI-131,Rio de Janeiro,site,1,89.90,Concluido
+PED-0589,2025-12-21,Câmera Interna Full HD,Casa Inteligente,CLI-138,São Paulo,site,2,286.99,CONCLUIDO
+PED-0590,2025-03-31,Tomada Inteligente,Casa Inteligente,CLI-062,Fortaleza,site,3,72.99,concluido
+PED-0591,data-invalida,Hub USB-C 7 em 1,Acessórios,CLI-223,Rio de Janeiro,aplicativo,2,232.90,Cancelado
+PED-0592,2025-06-14,Mouse Ergonômico sem Fio,Acessórios,CLI-213,São Paulo,loja física,1,179.90,Concluido
+PED-0593,2025-01-05,Mouse Ergonômico sem Fio,Acessórios,CLI-251,Campinas,marketplace,1,156.99,CONCLUIDO
+PED-0594,2025-01-30,Câmera Interna Full HD,Casa Inteligente,CLI-033,Recife,loja física,5,270.90,cancelado
+PED-0595,2025-05-13,Kit Limpeza Eletrônicos,Utilidades,CLI-161,São Paulo,loja física,1,64.00, cancelado 
+PED-0596,2025-02-23,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-109,São Paulo,site,1,1300.90,Concluido
+PED-0597,2025-09-25,Headset Wireless Pro,Eletrônicos,CLI-280,Belo Horizonte,marketplace,1,484.90,concluido
+PED-0598,2025-01-05,Suporte Articulado para Monitor,Móveis,CLI-006,São Paulo,marketplace,1,271.00, Concluido 
+PED-0599,2025-12-18,Teclado Mecânico Compacto,Acessórios,CLI-095,Belo Horizonte,aplicativo,4,419.90,CANCELADO
+PED-0600,data-invalida,"Monitor Ultrawide 29""",Eletrônicos,CLI-041,Recife,marketplace,2,1281.90,Concluido
+PED-0601,2025-04-16,Kit Limpeza Eletrônicos,Utilidades,CLI-163,Recife,site,3,66.00,CONCLUIDO
+PED-0602,2025-01-15,Suporte Articulado para Monitor,Móveis,CLI-231,Brasília,marketplace,3,224.00,Concluido
+PED-0603,2025-05-24,Teclado Mecânico Compacto,Acessórios,CLI-320,Recife,aplicativo,1,305.00, Concluido 
+PED-0604,2025-02-09,Garrafa Térmica Inox 750ml,Utilidades,CLI-023,Campinas,loja física,1,99.00, Concluido 
+PED-0605,2025-02-16,Suporte para Notebook Alumínio,Utilidades,CLI-217,Salvador,loja física,4,117.90,Concluido
+PED-0606,2025-07-13,Webcam Full HD 1080p,Acessórios,CLI-092,Curitiba,marketplace,3,243.90, Concluido 
+PED-0607,2025-08-15,Kit Limpeza Eletrônicos,Utilidades,CLI-163,Brasília,aplicativo,5,46.42,CONCLUIDO
+PED-0608,2025-05-05,Carregador GaN 65W,Acessórios,CLI-166,Rio de Janeiro,site,2,146.90, Concluido 
+PED-0609,2025-06-15,Carregador GaN 65W,Acessórios,CLI-157,Curitiba,site,1,146.00, Concluido 
+PED-0610,2025-11-27,Caixa de Som Bluetooth,Eletrônicos,CLI-069,São Paulo,loja física,1,192.99,Concluido
+PED-0611,2025-05-30,Hub USB-C 7 em 1,Acessórios,CLI-251,São Paulo,site,3,225.90,concluido
+PED-0612,2025-01-21,Teclado Mecânico Compacto,Acessórios,CLI-093,Brasília,loja física,5,323.00,cancelado
+PED-0613,2025-11-03,Hub USB-C 7 em 1,Acessórios,CLI-015,São Paulo,site,1,180.99, Concluido 
+PED-0614,2025-07-21,Mochila Urban Impermeável,Utilidades,CLI-245,Curitiba,site,3,192.99,Cancelado
+PED-0615,2025-12-16,SSD NVMe 1TB,Eletrônicos,CLI-002,Belo Horizonte,site,1,383.00, Concluido 
+PED-0616,2025-12-28,Organizador de Cabos Mesa,Utilidades,CLI-098,Curitiba,aplicativo,5,52.00, cancelado 
+PED-0617,2025-04-02,SSD NVMe 1TB,Eletrônicos,CLI-109,Belo Horizonte,site,1,462.99, Concluido 
+PED-0618,data-invalida,Organizador de Cabos Mesa,Utilidades,CLI-002,Rio de Janeiro,site,2,94.00,concluido
+PED-0619,2025-03-10,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-182,Rio de Janeiro,marketplace,3,1334.99, Concluido 
+PED-0620,2025-10-03,Estante Modular 4 Prateleiras,Móveis,CLI-159,São Paulo,site,1,540.00,concluido
+PED-0621,2025-08-01,SSD NVMe 1TB,Eletrônicos,CLI-060,Rio de Janeiro,aplicativo,1,540.90,Concluido
+PED-0622,2025-09-04,Kit Limpeza Eletrônicos,Utilidades,CLI-120,Belo Horizonte,loja física,4,41.02,CONCLUIDO
+PED-0623,2025-10-30,Estante Modular 4 Prateleiras,Móveis,CLI-290,Porto Alegre,loja física,2,565.99,CONCLUIDO
+PED-0624,2025-07-06,Kit Limpeza Eletrônicos,Utilidades,CLI-145,Recife,loja física,1,61.00,CONCLUIDO
+PED-0625,2025-03-12,Câmera Interna Full HD,Casa Inteligente,CLI-054,São Paulo,aplicativo,2,273.90,CONCLUIDO
+PED-0626,2025-02-12,Luminária Smart Wi-Fi,Casa Inteligente,CLI-179,Belo Horizonte,marketplace,1,154.90,Concluido
+PED-0627,2025-12-29,Suporte Articulado para Monitor,Móveis,CLI-087,Porto Alegre,aplicativo,1,274.00, Concluido 
+PED-0628,2025-02-11,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-071,Salvador,marketplace,1,1407.99,CONCLUIDO
+PED-0629,2025-06-29,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-165,Curitiba,site,2,1460.00,concluido
+PED-0630,2025-10-15,Mochila Urban Impermeável,Utilidades,CLI-150,Recife,marketplace,3,260.99,Concluido
+PED-0631,2025-11-03,Webcam Full HD 1080p,Acessórios,CLI-004,Rio de Janeiro,aplicativo,3,267.99,Concluido
+PED-0632,2025-08-25,Caixa de Som Bluetooth,Eletrônicos,CLI-147,São Paulo,loja física,2,229.00,concluido
+PED-0633,2025-11-09,Fechadura Digital Biométrica,Casa Inteligente,CLI-143,Rio de Janeiro,site,3,804.99,cancelado
+PED-0634,2025-11-19,Headset Wireless Pro,Eletrônicos,CLI-121,Recife,marketplace,2,452.00,Concluido
+PED-0635,2025-10-17,Webcam Full HD 1080p,Acessórios,CLI-188,São Paulo,marketplace,1,202.99,Concluido
+PED-0636,2025-02-02,Suporte Articulado para Monitor,Móveis,CLI-077,São Paulo,site,1,191.99, Concluido 
+PED-0637,2025-08-21,Suporte Articulado para Monitor,Móveis,CLI-077,Belo Horizonte,loja física,1,250.99,concluido
+PED-0638,2025-03-23,Suporte para Notebook Alumínio,Utilidades,CLI-104,Belo Horizonte,aplicativo,2,100.00, Concluido 
+PED-0639,2025-09-14,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-013,Rio de Janeiro,site,2,1476.90,CONCLUIDO
+PED-0640,2025-11-05,Headset Wireless Pro,Eletrônicos,CLI-209,Belo Horizonte,loja física,1,528.90,CONCLUIDO
+PED-0641,2025-01-02,Tomada Inteligente,Casa Inteligente,CLI-075,Curitiba,marketplace,4,110.90,CANCELADO
+PED-0642,2025-07-15,Suporte Articulado para Monitor,Móveis,CLI-199,Brasília,site,2,280.99,Cancelado
+PED-0643,2025-05-02,Caixa de Som Bluetooth,Eletrônicos,CLI-297,Recife,aplicativo,2,282.90, Concluido 
+PED-0644,2025-09-03,Mochila Urban Impermeável,Utilidades,CLI-025,Curitiba,marketplace,1,232.99,CONCLUIDO
+PED-0645,2025-09-18,Mouse Ergonômico sem Fio,Acessórios,CLI-023,São Paulo,aplicativo,1,194.99,CONCLUIDO
+PED-0646,2025-08-16,Suporte Articulado para Monitor,Móveis,CLI-246,São Paulo,marketplace,1,190.99, Concluido 
+PED-0647,2025-08-10,Garrafa Térmica Inox 750ml,Utilidades,CLI-018,São Paulo,site,2,102.00,cancelado
+PED-0648,2025-05-04,Tomada Inteligente,Casa Inteligente,CLI-051,Belo Horizonte,site,2,72.90,CONCLUIDO
+PED-0649,2025-07-25,Mochila Urban Impermeável,Utilidades,CLI-101,Fortaleza,site,2,175.00,Concluido
+PED-0650,2025-05-31,Teclado Mecânico Compacto,Acessórios,CLI-128,São Paulo,aplicativo,3,332.90,CONCLUIDO
+PED-0651,2025-11-05,Caixa de Som Bluetooth,Eletrônicos,CLI-064,Campinas,aplicativo,2,246.00,Concluido
+PED-0652,2025-09-06,Assistente de Voz Mini,Casa Inteligente,CLI-001,Fortaleza,marketplace,3,308.00,concluido
+PED-0653,2025-01-24,Organizador de Cabos Mesa,Utilidades,CLI-111,São Paulo,site,3,99.99,concluido
+PED-0654,2025-12-31,Kit Limpeza Eletrônicos,Utilidades,CLI-056,Rio de Janeiro,aplicativo,2,74.90,concluido
+PED-0655,2025-01-23,Fechadura Digital Biométrica,Casa Inteligente,CLI-016,Fortaleza,marketplace,1,669.90,concluido
+PED-0656,2025-08-26,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-254,Brasília,marketplace,3,1264.99, Concluido 
+PED-0657,2025-11-12,Organizador de Cabos Mesa,Utilidades,CLI-067,Porto Alegre,aplicativo,5,83.90, Concluido 
+PED-0658,2025-10-22,Headset Wireless Pro,Eletrônicos,CLI-277,Rio de Janeiro,site,2,518.90,cancelado
+PED-0659,2025-05-29,Tomada Inteligente,Casa Inteligente,CLI-174,Curitiba,site,5,81.90,CONCLUIDO
+PED-0660,2025-08-22,Teclado Mecânico Compacto,Acessórios,CLI-189,Brasília,marketplace,1,397.99,Concluido
+PED-0661,2025-03-22,Teclado Mecânico Compacto,Acessórios,CLI-003,Campinas,aplicativo,3,271.99,concluido
+PED-0662,2025-11-11,Suporte Articulado para Monitor,Móveis,CLI-080,Campinas,site,2,180.90,CONCLUIDO
+PED-0663,2025-01-30,Webcam Full HD 1080p,Acessórios,CLI-076,Belo Horizonte,site,1,226.00,Concluido
+PED-0664,2025-12-30,Caixa de Som Bluetooth,Eletrônicos,CLI-036,São Paulo,site,2,302.99, Concluido 
+PED-0665,2025-11-08,SSD NVMe 1TB,Eletrônicos,CLI-013,São Paulo,marketplace,1,453.00,concluido
+PED-0666,2025-09-19,Tomada Inteligente,Casa Inteligente,CLI-015,Campinas,loja física,2,117.99,CONCLUIDO
+PED-0667,2025-01-20,Mochila Urban Impermeável,Utilidades,CLI-143,São Paulo,aplicativo,2,255.00, Concluido 
+PED-0668,2025-11-26,Câmera Interna Full HD,Casa Inteligente,CLI-156,São Paulo,marketplace,4,234.99,Concluido
+PED-0669,2025-07-11,Kit Limpeza Eletrônicos,Utilidades,CLI-129,São Paulo,site,3,43.44,CONCLUIDO
+PED-0670,2025-06-16,Mouse Ergonômico sem Fio,Acessórios,CLI-183,Belo Horizonte,site,4,210.00,concluido
+PED-0671,2025-05-29,Headset Wireless Pro,Eletrônicos,CLI-113,São Paulo,marketplace,2,455.99,concluido
+PED-0672,2025-04-27,Luminária Smart Wi-Fi,Casa Inteligente,CLI-233,Porto Alegre,marketplace,1,181.99,CONCLUIDO
+PED-0673,2025-10-15,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-133,Rio de Janeiro,marketplace,4,1413.90, Concluido 
+PED-0674,2025-07-30,Hub USB-C 7 em 1,Acessórios,CLI-001,São Paulo,site,3,182.00,CONCLUIDO
+PED-0675,2025-11-01,Headset Wireless Pro,Eletrônicos,CLI-061,São Paulo,site,1,495.90,Concluido
+PED-0676,2025-04-10,Tomada Inteligente,Casa Inteligente,CLI-022,Recife,aplicativo,2,101.90,cancelado
+PED-0677,2025-01-22,Mouse Ergonômico sem Fio,Acessórios,CLI-017,Brasília,loja física,2,139.00,CONCLUIDO
+PED-0678,2025-11-03,SSD NVMe 1TB,Eletrônicos,CLI-014,Recife,site,1,420.90, Concluido 
+PED-0679,2025-12-25,Webcam Full HD 1080p,Acessórios,CLI-139,São Paulo,marketplace,4,204.90,Concluido
+PED-0680,2025-04-03,Luminária Smart Wi-Fi,Casa Inteligente,CLI-209,Porto Alegre,marketplace,1,192.90, Concluido 
+PED-0681,2025-10-17,Assistente de Voz Mini,Casa Inteligente,CLI-170,Brasília,marketplace,1,298.99,concluido
+PED-0682,2025-07-08,Assistente de Voz Mini,Casa Inteligente,CLI-070,Rio de Janeiro,loja física,2,334.00,Concluido
+PED-0683,2025-05-17,Garrafa Térmica Inox 750ml,Utilidades,CLI-058,Curitiba,marketplace,3,95.00,cancelado
+PED-0684,2025-05-01,Câmera Interna Full HD,Casa Inteligente,CLI-023,São Paulo,aplicativo,2,237.90,concluido
+PED-0685,2025-12-04,Caixa de Som Bluetooth,Eletrônicos,CLI-014,Rio de Janeiro,marketplace,1,261.99,CANCELADO
+PED-0686,2025-10-05,Estante Modular 4 Prateleiras,Móveis,CLI-320,Salvador,aplicativo,2,422.99,Concluido
+PED-0687,2025-12-27,Headset Wireless Pro,Eletrônicos,CLI-126,Brasília,marketplace,1,400.90, Concluido 
+PED-0688,2025-07-17,Mesa para Home Office 140cm,Móveis,CLI-129,Curitiba,marketplace,2,946.00,Concluido
+PED-0689,2025-04-15,Luminária Smart Wi-Fi,Casa Inteligente,CLI-242,São Paulo,site,4,161.00, Concluido 
+PED-0690,2025-04-14,Luminária Smart Wi-Fi,Casa Inteligente,CLI-167,Rio de Janeiro,aplicativo,2,179.99,concluido
+PED-0691,2025-12-11,Luminária Smart Wi-Fi,Casa Inteligente,CLI-122,Porto Alegre,loja física,2,186.00,Concluido
+PED-0692,2025-03-04,Câmera Interna Full HD,Casa Inteligente,CLI-053,Campinas,aplicativo,2,212.90, cancelado 
+PED-0693,2025-03-03,Caixa de Som Bluetooth,Eletrônicos,CLI-272,Rio de Janeiro,site,1,214.99,CONCLUIDO
+PED-0694,2025-11-14,Hub USB-C 7 em 1,Acessórios,CLI-068,Campinas,site,2,155.99,CANCELADO
+PED-0695,2025-05-27,Suporte Articulado para Monitor,Móveis,CLI-176,Belo Horizonte,marketplace,3,294.00,Cancelado
+PED-0696,2025-12-15,Carregador GaN 65W,Acessórios,CLI-007,Rio de Janeiro,aplicativo,2,197.90,CONCLUIDO
+PED-0697,2025-05-29,Organizador de Cabos Mesa,Utilidades,CLI-276,Rio de Janeiro,aplicativo,4,72.99,cancelado
+PED-0698,2025-07-30,Tomada Inteligente,Casa Inteligente,CLI-156,Brasília,site,3,90.00, Concluido 
+PED-0699,2025-10-24,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-267,Recife,marketplace,2,1208.99,CONCLUIDO
+PED-0700,2025-06-06,Headset Wireless Pro,Eletrônicos,CLI-037,Belo Horizonte,marketplace,1,363.00,concluido
+PED-0701,2025-06-01,Suporte Articulado para Monitor,Móveis,CLI-036,Brasília,site,2,225.99,Concluido
+PED-0702,2025-03-27,Hub USB-C 7 em 1,Acessórios,CLI-042,São Paulo,aplicativo,3,156.99, Concluido 
+PED-0703,2025-10-05,"Monitor Ultrawide 29""",Eletrônicos,CLI-082,São Paulo,aplicativo,3,1413.90,cancelado
+PED-0704,2025-06-10,Hub USB-C 7 em 1,Acessórios,CLI-083,Curitiba,site,2,219.99,CONCLUIDO
+PED-0705,2025-06-01,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-055,São Paulo,aplicativo,1,1248.00,CONCLUIDO
+PED-0706,2025-11-11,Suporte para Notebook Alumínio,Utilidades,CLI-120,São Paulo,site,2,140.00,CONCLUIDO
+PED-0707,2025-01-21,Mochila Urban Impermeável,Utilidades,CLI-050,Rio de Janeiro,marketplace,1,195.00,Concluido
+PED-0708,2025-05-20,Kit Limpeza Eletrônicos,Utilidades,CLI-099,Campinas,aplicativo,4,52.00, Concluido 
+PED-0709,2025-10-25,Kit Limpeza Eletrônicos,Utilidades,CLI-170,Rio de Janeiro,aplicativo,4,45.90, Concluido 
+PED-0710,2025-06-21,Câmera Interna Full HD,Casa Inteligente,CLI-190,Belo Horizonte,aplicativo,1,197.00, Concluido 
+PED-0711,2025-09-02,"Monitor Ultrawide 29""",Eletrônicos,CLI-017,Belo Horizonte,site,1,1323.99,Concluido
+PED-0712,2025-10-11,Mouse Ergonômico sem Fio,Acessórios,CLI-016,Rio de Janeiro,aplicativo,1,212.99, Concluido 
+PED-0713,2025-11-11,Organizador de Cabos Mesa,Utilidades,CLI-056,São Paulo,site,5,82.90,Concluido
+PED-0714,2025-07-01,Suporte para Notebook Alumínio,Utilidades,CLI-007,Belo Horizonte,loja física,1,132.90,Concluido
+PED-0715,2025-04-03,Suporte para Notebook Alumínio,Utilidades,CLI-078,Belo Horizonte,site,1,98.00,Concluido
+PED-0716,2025-05-26,Assistente de Voz Mini,Casa Inteligente,CLI-094,Fortaleza,marketplace,2,282.90,Concluido
+PED-0717,2025-11-26,Hub USB-C 7 em 1,Acessórios,CLI-094,Salvador,marketplace,1,200.99,Concluido
+PED-0718,2025-04-15,Garrafa Térmica Inox 750ml,Utilidades,CLI-048,Rio de Janeiro,marketplace,2,115.00,Concluido
+PED-0719,2025-07-30,Câmera Interna Full HD,Casa Inteligente,CLI-075,Rio de Janeiro,aplicativo,2,211.00,CANCELADO
+PED-0720,2025-06-19,Assistente de Voz Mini,Casa Inteligente,CLI-021,Salvador,loja física,3,259.00,CONCLUIDO
+PED-0721,2025-10-21,Estante Modular 4 Prateleiras,Móveis,CLI-067,Belo Horizonte,site,1,472.90,concluido
+PED-0722,2025-04-15,Garrafa Térmica Inox 750ml,Utilidades,CLI-289,São Paulo,site,2,117.99,Cancelado
+PED-0723,2025-06-19,Mesa para Home Office 140cm,Móveis,CLI-306,São Paulo,loja física,2,604.00, Concluido 
+PED-0724,2025-08-24,SSD NVMe 1TB,Eletrônicos,CLI-074,Recife,aplicativo,1,422.90, Concluido 
+PED-0725,2025-10-01,Webcam Full HD 1080p,Acessórios,CLI-313,Porto Alegre,site,1,259.90, Concluido 
+PED-0726,2025-06-23,Suporte Articulado para Monitor,Móveis,CLI-016,Belo Horizonte,marketplace,1,258.99,Concluido
+PED-0727,2025-04-29,Mouse Ergonômico sem Fio,Acessórios,CLI-251,Belo Horizonte,loja física,1,138.00,Concluido
+PED-0728,2025-05-19,Teclado Mecânico Compacto,Acessórios,CLI-033,Belo Horizonte,aplicativo,1,299.90,cancelado
+PED-0729,2025-06-17,Luminária Smart Wi-Fi,Casa Inteligente,CLI-313,Salvador,loja física,2,196.00,cancelado
+PED-0730,2025-11-12,Câmera Interna Full HD,Casa Inteligente,CLI-158,Rio de Janeiro,site,2,226.99,concluido
+PED-0731,2025-01-04,Luminária Smart Wi-Fi,Casa Inteligente,CLI-250,Rio de Janeiro,aplicativo,4,130.99,Concluido
+PED-0732,2025-01-21,Assistente de Voz Mini,Casa Inteligente,CLI-297,Porto Alegre,site,2,339.90,Concluido
+PED-0733,2025-10-26,Headset Wireless Pro,Eletrônicos,CLI-009,Belo Horizonte,loja física,3,471.00, Concluido 
+PED-0734,2025-11-29,Mochila Urban Impermeável,Utilidades,CLI-123,Porto Alegre,marketplace,1,250.90,Concluido
+PED-0735,2025-03-15,Garrafa Térmica Inox 750ml,Utilidades,CLI-295,Belo Horizonte,marketplace,1,129.99, Concluido 
+PED-0736,2025-12-25,"Monitor Ultrawide 29""",Eletrônicos,CLI-042,Brasília,aplicativo,4,1242.99,CANCELADO
+PED-0737,2025-11-11,Mesa para Home Office 140cm,Móveis,CLI-251,Fortaleza,aplicativo,1,968.99,CONCLUIDO
+PED-0738,2025-09-26,Hub USB-C 7 em 1,Acessórios,CLI-120,Porto Alegre,aplicativo,1,240.99, Concluido 
+PED-0739,2025-10-04,"Monitor Ultrawide 29""",Eletrônicos,CLI-124,São Paulo,site,1,1244.90,Concluido
+PED-0740,2025-12-11,Estante Modular 4 Prateleiras,Móveis,CLI-203,Porto Alegre,loja física,1,364.99, Concluido 
+PED-0741,2025-05-27,Mesa para Home Office 140cm,Móveis,CLI-289,Porto Alegre,marketplace,1,642.00, Concluido 
+PED-0742,2025-05-23,Mouse Ergonômico sem Fio,Acessórios,CLI-015,Campinas,aplicativo,2,194.99,CANCELADO
+PED-0743,2025-03-23,Organizador de Cabos Mesa,Utilidades,CLI-029,Salvador,aplicativo,3,64.90,CANCELADO
+PED-0744,2025-12-18,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-069,Belo Horizonte,marketplace,1,1441.99,Concluido
+PED-0745,2025-10-18,Luminária Smart Wi-Fi,Casa Inteligente,CLI-069,São Paulo,aplicativo,3,182.90,Concluido
+PED-0746,2025-10-10,Garrafa Térmica Inox 750ml,Utilidades,CLI-264,São Paulo,aplicativo,1,107.00, Concluido 
+PED-0747,2025-06-14,Estante Modular 4 Prateleiras,Móveis,CLI-164,São Paulo,site,1,524.99,Cancelado
+PED-0748,2025-12-21,Teclado Mecânico Compacto,Acessórios,CLI-182,São Paulo,site,2,269.99, Concluido 
+PED-0749,2025-11-28,Assistente de Voz Mini,Casa Inteligente,CLI-225,Rio de Janeiro,aplicativo,2,373.99,CONCLUIDO
+PED-0750,2025-01-19,"Monitor Ultrawide 29""",Eletrônicos,CLI-313,Belo Horizonte,aplicativo,1,1232.90,Concluido
+PED-0751,2025-08-04,Hub USB-C 7 em 1,Acessórios,CLI-052,Brasília,loja física,2,198.99,concluido
+PED-0752,2025-01-27,Luminária Smart Wi-Fi,Casa Inteligente,CLI-128,Brasília,aplicativo,1,169.99, Concluido 
+PED-0753,2025-08-26,Cadeira Ergonômica Mesh,Móveis,CLI-050,São Paulo,marketplace,2,908.99,CONCLUIDO
+PED-0754,2025-07-12,Headset Wireless Pro,Eletrônicos,CLI-301,São Paulo,loja física,2,503.00,cancelado
+PED-0755,2025-09-15,Luminária Smart Wi-Fi,Casa Inteligente,CLI-017,Belo Horizonte,site,5,224.99,concluido
+PED-0756,2025-04-07,Kit Limpeza Eletrônicos,Utilidades,CLI-017,Porto Alegre,site,1,58.00,CONCLUIDO
+PED-0757,2025-02-09,Carregador GaN 65W,Acessórios,CLI-038,Brasília,site,2,168.00, Concluido 
+PED-0758,2025-09-09,Organizador de Cabos Mesa,Utilidades,CLI-318,Brasília,site,2,96.00,CONCLUIDO
+PED-0759,2025-06-20,Mesa para Home Office 140cm,Móveis,CLI-036,Rio de Janeiro,marketplace,2,767.00, Concluido 
+PED-0760,2025-03-26,Fechadura Digital Biométrica,Casa Inteligente,CLI-031,São Paulo,marketplace,5,773.90,concluido
+PED-0761,2025-08-26,Luminária Smart Wi-Fi,Casa Inteligente,CLI-096,Belo Horizonte,aplicativo,4,208.00,CANCELADO
+PED-0762,2025-03-26,Carregador GaN 65W,Acessórios,CLI-190,Campinas,marketplace,3,147.00, cancelado 
+PED-0763,2025-09-05,Organizador de Cabos Mesa,Utilidades,CLI-065,Salvador,site,3,79.90,Cancelado
+PED-0764,2025-07-12,Suporte para Notebook Alumínio,Utilidades,CLI-216,Belo Horizonte,site,2,137.90,Concluido
+PED-0765,2025-11-28,Suporte para Notebook Alumínio,Utilidades,CLI-010,São Paulo,aplicativo,5,111.00, Concluido 
+PED-0766,2025-11-01,"Monitor Ultrawide 29""",Eletrônicos,CLI-299,Belo Horizonte,marketplace,2,1233.90, Concluido 
+PED-0767,2025-06-20,Carregador GaN 65W,Acessórios,CLI-025,Porto Alegre,site,2,194.99,CONCLUIDO
+PED-0768,2025-09-06,Webcam Full HD 1080p,Acessórios,CLI-162,Recife,marketplace,1,196.99,CONCLUIDO
+PED-0769,2025-03-04,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-055,Brasília,aplicativo,3,1304.00, Concluido 
+PED-0770,2025-10-19,Garrafa Térmica Inox 750ml,Utilidades,CLI-069,Fortaleza,loja física,5,97.90,CONCLUIDO
+PED-0771,2025-06-20,Teclado Mecânico Compacto,Acessórios,CLI-088,Rio de Janeiro,site,2,408.99,CONCLUIDO
+PED-0772,2025-02-17,Suporte Articulado para Monitor,Móveis,CLI-265,Belo Horizonte,loja física,1,222.00,Concluido
+PED-0773,2025-07-06,Estante Modular 4 Prateleiras,Móveis,CLI-111,Rio de Janeiro,loja física,2,404.90,concluido
+PED-0774,2025-02-10,Mouse Ergonômico sem Fio,Acessórios,CLI-004,Rio de Janeiro,aplicativo,4,155.90,Cancelado
+PED-0775,2025-06-18,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-098,Brasília,site,2,1478.99,CONCLUIDO
+PED-0776,2025-03-31,Suporte Articulado para Monitor,Móveis,CLI-013,São Paulo,site,1,240.99, Concluido 
+PED-0777,2025-07-10,Mesa para Home Office 140cm,Móveis,CLI-043,São Paulo,marketplace,1,620.90,CONCLUIDO
+PED-0778,2025-09-14,Mesa para Home Office 140cm,Móveis,CLI-026,Brasília,aplicativo,2,699.00,Concluido
+PED-0779,2025-04-05,Mouse Ergonômico sem Fio,Acessórios,CLI-071,Rio de Janeiro,site,1,138.99,Concluido
+PED-0780,2025-10-08,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-031,Belo Horizonte,site,1,1135.00,concluido
+PED-0781,2025-04-29,"Monitor Ultrawide 29""",Eletrônicos,CLI-005,São Paulo,site,2,1307.90, Concluido 
+PED-0782,2025-04-16,SSD NVMe 1TB,Eletrônicos,CLI-061,Rio de Janeiro,site,1,427.99,Cancelado
+PED-0783,2025-04-09,Mouse Ergonômico sem Fio,Acessórios,CLI-029,Rio de Janeiro,loja física,1,153.99,concluido
+PED-0784,2025-10-30,Cadeira Ergonômica Mesh,Móveis,CLI-011,Fortaleza,marketplace,1,824.99,Concluido
+PED-0785,2025-06-23,Mouse Ergonômico sem Fio,Acessórios,CLI-037,Recife,aplicativo,4,173.00,Cancelado
+PED-0786,2025-01-14,Garrafa Térmica Inox 750ml,Utilidades,CLI-107,Fortaleza,aplicativo,1,106.99, cancelado 
+PED-0787,2025-10-13,Tomada Inteligente,Casa Inteligente,CLI-098,Curitiba,marketplace,1,84.99,Cancelado
+PED-0788,2025-04-01,Carregador GaN 65W,Acessórios,CLI-020,São Paulo,aplicativo,4,170.90,concluido
+PED-0789,2025-11-10,Organizador de Cabos Mesa,Utilidades,CLI-176,Curitiba,site,1,75.99,concluido
+PED-0790,2025-11-02,"Monitor Ultrawide 29""",Eletrônicos,CLI-149,São Paulo,aplicativo,2,1455.90,concluido
+PED-0791,2025-10-14,Headset Wireless Pro,Eletrônicos,CLI-265,Rio de Janeiro,loja física,2,463.90,concluido
+PED-0792,2025-08-28,Headset Wireless Pro,Eletrônicos,CLI-206,Salvador,site,2,389.90,cancelado
+PED-0793,2025-11-08,Fechadura Digital Biométrica,Casa Inteligente,CLI-052,São Paulo,marketplace,4,854.99,Concluido
+PED-0794,2025-12-03,Câmera Interna Full HD,Casa Inteligente,CLI-098,Belo Horizonte,aplicativo,1,215.99,Concluido
+PED-0795,2025-11-22,Mouse Ergonômico sem Fio,Acessórios,CLI-136,São Paulo,site,1,184.00,Concluido
+PED-0796,2025-09-13,Organizador de Cabos Mesa,Utilidades,CLI-066,São Paulo,site,4,54.99,cancelado
+PED-0797,2025-11-01,Suporte para Notebook Alumínio,Utilidades,CLI-297,São Paulo,aplicativo,2,107.00,CONCLUIDO
+PED-0798,2025-05-16,Mesa para Home Office 140cm,Móveis,CLI-019,São Paulo,aplicativo,1,655.99,Concluido
+PED-0799,2025-03-30,"Monitor Ultrawide 29""",Eletrônicos,CLI-031,São Paulo,marketplace,1,1241.90, cancelado 
+PED-0800,2025-07-04,Câmera Interna Full HD,Casa Inteligente,CLI-031,Fortaleza,site,1,265.99,CONCLUIDO
+PED-0801,2025-03-17,Fechadura Digital Biométrica,Casa Inteligente,CLI-054,São Paulo,marketplace,4,873.00,Concluido
+PED-0802,2025-09-30,Estante Modular 4 Prateleiras,Móveis,CLI-039,Recife,aplicativo,2,433.00, Concluido 
+PED-0803,2025-07-26,Suporte para Notebook Alumínio,Utilidades,CLI-210,Belo Horizonte,site,2,144.00, Concluido 
+PED-0804,2025-11-12,Garrafa Térmica Inox 750ml,Utilidades,CLI-051,Belo Horizonte,aplicativo,2,88.90,Concluido
+PED-0805,2025-06-16,Garrafa Térmica Inox 750ml,Utilidades,CLI-112,Belo Horizonte,marketplace,1,88.99, Concluido 
+PED-0806,2025-10-08,SSD NVMe 1TB,Eletrônicos,CLI-061,São Paulo,aplicativo,1,469.99,Concluido
+PED-0807,2025-11-28,Mouse Ergonômico sem Fio,Acessórios,CLI-207,São Paulo,marketplace,4,211.00,concluido
+PED-0808,2025-02-23,Hub USB-C 7 em 1,Acessórios,CLI-174,Rio de Janeiro,site,5,174.00,Cancelado
+PED-0809,2025-01-12,Luminária Smart Wi-Fi,Casa Inteligente,CLI-017,São Paulo,site,4,196.00,Concluido
+PED-0810,2025-07-24,Tomada Inteligente,Casa Inteligente,CLI-055,Salvador,aplicativo,1,93.00,concluido
+PED-0811,2025-06-14,"Monitor Ultrawide 29""",Eletrônicos,CLI-164,Recife,marketplace,3,1441.00,CONCLUIDO
+PED-0812,2025-05-03,Kit Limpeza Eletrônicos,Utilidades,CLI-106,Campinas,site,1,50.00,Concluido
+PED-0813,2025-11-15,Mouse Ergonômico sem Fio,Acessórios,CLI-093,Brasília,marketplace,2,159.99,CONCLUIDO
+PED-0814,2025-02-20,Headset Wireless Pro,Eletrônicos,CLI-207,Rio de Janeiro,site,1,466.00,CONCLUIDO
+PED-0815,2025-09-02,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-034,São Paulo,marketplace,1,1337.90,Concluido
+PED-0816,2025-01-12,Organizador de Cabos Mesa,Utilidades,CLI-195,Fortaleza,marketplace,2,52.90,CANCELADO
+PED-0817,2025-06-24,Fechadura Digital Biométrica,Casa Inteligente,CLI-101,Belo Horizonte,aplicativo,1,890.99,concluido
+PED-0818,2025-10-03,Organizador de Cabos Mesa,Utilidades,CLI-258,São Paulo,aplicativo,4,79.00,Concluido
+PED-0819,2025-07-05,Suporte para Notebook Alumínio,Utilidades,CLI-055,Rio de Janeiro,aplicativo,2,143.00,concluido
+PED-0820,2025-08-16,Organizador de Cabos Mesa,Utilidades,CLI-011,São Paulo,aplicativo,2,61.99,Concluido
+PED-0821,2025-03-09,Mochila Urban Impermeável,Utilidades,CLI-125,Rio de Janeiro,site,3,224.90,concluido
+PED-0822,2025-12-19,Hub USB-C 7 em 1,Acessórios,CLI-096,Rio de Janeiro,site,2,247.90,Concluido
+PED-0823,2025-06-22,Mouse Ergonômico sem Fio,Acessórios,CLI-074,Belo Horizonte,loja física,5,163.99,concluido
+PED-0824,2025-03-04,"Monitor Ultrawide 29""",Eletrônicos,CLI-044,São Paulo,marketplace,1,1496.00,CONCLUIDO
+PED-0825,2025-02-06,Câmera Interna Full HD,Casa Inteligente,CLI-186,Fortaleza,loja física,3,263.90, Concluido 
+PED-0826,2025-04-24,Headset Wireless Pro,Eletrônicos,CLI-092,Rio de Janeiro,site,1,361.90, Concluido 
+PED-0827,2025-01-26,Mouse Ergonômico sem Fio,Acessórios,CLI-061,Belo Horizonte,marketplace,1,151.00, Concluido 
+PED-0828,2025-02-13,Organizador de Cabos Mesa,Utilidades,CLI-009,Recife,marketplace,2,63.99,Cancelado
+PED-0829,2025-05-25,Headset Wireless Pro,Eletrônicos,CLI-046,São Paulo,loja física,1,383.00, cancelado 
+PED-0830,2025-11-18,Mouse Ergonômico sem Fio,Acessórios,CLI-209,Curitiba,site,3,216.90, Concluido 
+PED-0831,2025-01-29,Webcam Full HD 1080p,Acessórios,CLI-087,São Paulo,loja física,1,242.99,concluido
+PED-0832,2025-12-28,Organizador de Cabos Mesa,Utilidades,CLI-015,Belo Horizonte,loja física,1,63.99, cancelado 
+PED-0833,2025-04-07,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-294,Campinas,marketplace,1,1267.99, Concluido 
+PED-0834,2025-10-21,Mochila Urban Impermeável,Utilidades,CLI-320,Belo Horizonte,marketplace,4,203.90,CONCLUIDO
+PED-0835,2025-03-20,Fechadura Digital Biométrica,Casa Inteligente,CLI-021,Belo Horizonte,site,3,589.00,concluido
+PED-0836,2025-02-01,Estante Modular 4 Prateleiras,Móveis,CLI-139,Belo Horizonte,marketplace,2,518.00,CONCLUIDO
+PED-0837,2025-09-28,Mochila Urban Impermeável,Utilidades,CLI-076,São Paulo,marketplace,2,239.99,CONCLUIDO
+PED-0838,2025-06-27,SSD NVMe 1TB,Eletrônicos,CLI-150,Salvador,marketplace,3,541.90, Concluido 
+PED-0839,2025-10-01,Estante Modular 4 Prateleiras,Móveis,CLI-266,Belo Horizonte,site,1,414.99, Concluido 
+PED-0840,2025-12-14,Assistente de Voz Mini,Casa Inteligente,CLI-034,Campinas,site,3,356.99,Concluido
+PED-0841,2025-06-11,Kit Limpeza Eletrônicos,Utilidades,CLI-105,Belo Horizonte,site,4,54.99,Concluido
+PED-0842,2025-12-07,Carregador GaN 65W,Acessórios,CLI-011,São Paulo,site,3,202.99,Concluido
+PED-0843,2025-10-05,Caixa de Som Bluetooth,Eletrônicos,CLI-311,Brasília,aplicativo,1,288.00,CONCLUIDO
+PED-0844,2025-11-22,Mesa para Home Office 140cm,Móveis,CLI-006,São Paulo,site,1,718.99, Concluido 
+PED-0845,2025-05-29,Mochila Urban Impermeável,Utilidades,CLI-023,São Paulo,aplicativo,5,182.99,Cancelado
+PED-0846,2025-12-03,"Monitor Ultrawide 29""",Eletrônicos,CLI-029,Belo Horizonte,loja física,2,1396.00, Concluido 
+PED-0847,2025-02-11,Mouse Ergonômico sem Fio,Acessórios,CLI-317,Belo Horizonte,marketplace,2,137.00,CONCLUIDO
+PED-0848,2025-08-25,Headset Wireless Pro,Eletrônicos,CLI-019,Recife,site,1,516.00,CONCLUIDO
+PED-0849,2025-05-07,Tomada Inteligente,Casa Inteligente,CLI-294,Rio de Janeiro,marketplace,1,74.99,concluido
+PED-0850,2025-03-22,Suporte Articulado para Monitor,Móveis,CLI-239,Brasília,loja física,1,232.90,concluido
+PED-0851,2025-07-15,Kit Limpeza Eletrônicos,Utilidades,CLI-077,Salvador,aplicativo,3,50.00, Concluido 
+PED-0852,2025-07-29,Hub USB-C 7 em 1,Acessórios,CLI-004,Belo Horizonte,marketplace,1,169.90,CONCLUIDO
+PED-0853,2025-07-06,Kit Limpeza Eletrônicos,Utilidades,CLI-060,São Paulo,aplicativo,2,52.00,CANCELADO
+PED-0854,2025-04-19,Cadeira Ergonômica Mesh,Móveis,CLI-214,Recife,marketplace,1,805.99,CANCELADO
+PED-0855,2025-08-21,Carregador GaN 65W,Acessórios,CLI-077,Salvador,site,2,157.99,CONCLUIDO
+PED-0856,2025-07-20,SSD NVMe 1TB,Eletrônicos,CLI-052,Rio de Janeiro,marketplace,1,464.90,CONCLUIDO
+PED-0857,2025-01-18,Carregador GaN 65W,Acessórios,CLI-275,São Paulo,aplicativo,1,218.90, Concluido 
+PED-0858,2025-06-18,SSD NVMe 1TB,Eletrônicos,CLI-205,Belo Horizonte,site,1,502.90,concluido
+PED-0859,2025-01-02,Organizador de Cabos Mesa,Utilidades,CLI-229,São Paulo,loja física,4,92.00,CONCLUIDO
+PED-0860,2025-11-18,Mesa para Home Office 140cm,Móveis,CLI-315,Fortaleza,loja física,1,667.00,concluido
+PED-0861,2025-10-26,Cadeira Ergonômica Mesh,Móveis,CLI-222,Rio de Janeiro,site,1,828.90,CANCELADO
+PED-0862,2025-09-22,Mouse Ergonômico sem Fio,Acessórios,CLI-015,Belo Horizonte,marketplace,3,151.00, Concluido 
+PED-0863,2025-11-23,Garrafa Térmica Inox 750ml,Utilidades,CLI-009,Curitiba,loja física,3,126.90,concluido
+PED-0864,2025-04-22,Mesa para Home Office 140cm,Móveis,CLI-030,Porto Alegre,site,1,877.00,CONCLUIDO
+PED-0865,2025-10-21,Caixa de Som Bluetooth,Eletrônicos,CLI-019,Belo Horizonte,loja física,1,296.99,concluido
+PED-0866,2025-03-09,Câmera Interna Full HD,Casa Inteligente,CLI-077,Brasília,loja física,2,285.99, Concluido 
+PED-0867,2025-12-06,SSD NVMe 1TB,Eletrônicos,CLI-039,Belo Horizonte,marketplace,1,528.99,cancelado
+PED-0868,2025-07-17,Caixa de Som Bluetooth,Eletrônicos,CLI-054,Belo Horizonte,marketplace,1,201.90, Concluido 
+PED-0869,2025-08-16,Câmera Interna Full HD,Casa Inteligente,CLI-106,São Paulo,site,1,211.00,concluido
+PED-0870,2025-01-04,"Monitor Ultrawide 29""",Eletrônicos,CLI-041,Recife,aplicativo,1,1221.00,Concluido
+PED-0871,2025-03-07,Tomada Inteligente,Casa Inteligente,CLI-057,Rio de Janeiro,marketplace,3,106.99,Concluido
+PED-0872,2025-11-23,Caixa de Som Bluetooth,Eletrônicos,CLI-034,Rio de Janeiro,site,1,316.99,concluido
+PED-0873,2025-01-09,Suporte para Notebook Alumínio,Utilidades,CLI-256,São Paulo,aplicativo,1,157.99,concluido
+PED-0874,2025-02-27,Câmera Interna Full HD,Casa Inteligente,CLI-002,Brasília,site,1,254.90, Concluido 
+PED-0875,2025-07-24,Mouse Ergonômico sem Fio,Acessórios,CLI-058,Curitiba,aplicativo,1,197.00,concluido
+PED-0876,2025-02-22,Webcam Full HD 1080p,Acessórios,CLI-106,Brasília,site,2,203.90, Concluido 
+PED-0877,2025-06-24,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-010,Fortaleza,marketplace,1,1241.00, Concluido 
+PED-0878,2025-04-22,Assistente de Voz Mini,Casa Inteligente,CLI-058,Rio de Janeiro,marketplace,5,366.90,Concluido
+PED-0879,2025-07-15,Tomada Inteligente,Casa Inteligente,CLI-122,Porto Alegre,marketplace,1,71.99,CONCLUIDO
+PED-0880,2025-09-22,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-021,Belo Horizonte,site,1,1285.00,concluido
+PED-0881,2025-05-14,Mouse Ergonômico sem Fio,Acessórios,CLI-058,Porto Alegre,site,1,148.99, cancelado 
+PED-0882,2025-10-05,Kit Limpeza Eletrônicos,Utilidades,CLI-318,São Paulo,marketplace,1,63.99,cancelado
+PED-0883,2025-06-29,SSD NVMe 1TB,Eletrônicos,CLI-011,Rio de Janeiro,site,1,538.00, Concluido 
+PED-0884,2025-04-14,Webcam Full HD 1080p,Acessórios,CLI-117,Rio de Janeiro,site,2,258.00,Concluido
+PED-0885,2025-10-17,Carregador GaN 65W,Acessórios,CLI-284,Brasília,marketplace,2,154.90, cancelado 
+PED-0886,2025-02-05,Câmera Interna Full HD,Casa Inteligente,CLI-139,Rio de Janeiro,site,2,240.99, cancelado 
+PED-0887,2025-03-22,Caixa de Som Bluetooth,Eletrônicos,CLI-001,Porto Alegre,loja física,1,315.90, cancelado 
+PED-0888,2025-11-19,"Monitor Ultrawide 29""",Eletrônicos,CLI-094,Rio de Janeiro,site,2,1307.99,cancelado
+PED-0889,2025-03-29,Cadeira Ergonômica Mesh,Móveis,CLI-162,Porto Alegre,site,1,1220.99, cancelado 
+PED-0890,2025-01-05,Mochila Urban Impermeável,Utilidades,CLI-135,São Paulo,site,1,258.99,CONCLUIDO
+PED-0891,2025-06-06,Carregador GaN 65W,Acessórios,CLI-226,Porto Alegre,marketplace,4,175.00,concluido
+PED-0892,2025-11-22,Cadeira Ergonômica Mesh,Móveis,CLI-034,Belo Horizonte,aplicativo,1,1059.99,Cancelado
+PED-0893,2025-06-23,Webcam Full HD 1080p,Acessórios,CLI-216,Belo Horizonte,aplicativo,1,243.99,concluido
+PED-0894,2025-09-29,Luminária Smart Wi-Fi,Casa Inteligente,CLI-155,Belo Horizonte,loja física,2,186.00,CONCLUIDO
+PED-0895,2025-05-23,SSD NVMe 1TB,Eletrônicos,CLI-108,Belo Horizonte,site,1,426.00,Concluido
+PED-0896,2025-12-03,Estante Modular 4 Prateleiras,Móveis,CLI-274,Brasília,marketplace,1,460.00,concluido
+PED-0897,2025-08-27,Estante Modular 4 Prateleiras,Móveis,CLI-072,São Paulo,aplicativo,1,380.90,concluido
+PED-0898,2025-12-26,"Monitor Ultrawide 29""",Eletrônicos,CLI-275,Porto Alegre,site,3,1399.99,Concluido
+PED-0899,2025-09-04,Suporte Articulado para Monitor,Móveis,CLI-004,Salvador,marketplace,1,270.90,CONCLUIDO
+PED-0900,2025-06-21,Teclado Mecânico Compacto,Acessórios,CLI-124,São Paulo,site,2,406.90, cancelado 
+PED-0901,2025-02-01,Tomada Inteligente,Casa Inteligente,CLI-144,Brasília,site,4,107.90,Concluido
+PED-0902,2025-05-22,Garrafa Térmica Inox 750ml,Utilidades,CLI-185,Fortaleza,aplicativo,2,126.99,CONCLUIDO
+PED-0903,2025-11-15,Kit Limpeza Eletrônicos,Utilidades,CLI-078,Rio de Janeiro,site,1,68.99,Concluido
+PED-0904,2025-01-27,Estante Modular 4 Prateleiras,Móveis,CLI-287,Fortaleza,site,2,374.90,concluido
+PED-0905,2025-11-30,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-138,Rio de Janeiro,marketplace,2,1486.00,Concluido
+PED-0906,2025-05-09,Kit Limpeza Eletrônicos,Utilidades,CLI-027,Recife,site,1,56.90,CONCLUIDO
+PED-0907,2025-04-03,Garrafa Térmica Inox 750ml,Utilidades,CLI-219,Curitiba,marketplace,4,135.99,CONCLUIDO
+PED-0908,2025-12-16,Garrafa Térmica Inox 750ml,Utilidades,CLI-291,Rio de Janeiro,site,1,138.90,CONCLUIDO
+PED-0909,2025-01-02,Webcam Full HD 1080p,Acessórios,CLI-003,Salvador,site,3,217.90,Concluido
+PED-0910,2025-10-14,Luminária Smart Wi-Fi,Casa Inteligente,CLI-173,Curitiba,site,1,185.00, Concluido 
+PED-0911,2025-04-03,Webcam Full HD 1080p,Acessórios,CLI-129,São Paulo,aplicativo,4,208.90,CONCLUIDO
+PED-0912,2025-11-03,Kit Limpeza Eletrônicos,Utilidades,CLI-006,Belo Horizonte,site,2,41.50,Concluido
+PED-0913,2025-09-22,Mouse Ergonômico sem Fio,Acessórios,CLI-009,São Paulo,marketplace,2,219.00, Concluido 
+PED-0914,2025-12-25,Estante Modular 4 Prateleiras,Móveis,CLI-116,Recife,site,2,565.00,concluido
+PED-0915,2025-10-20,Assistente de Voz Mini,Casa Inteligente,CLI-095,São Paulo,loja física,4,315.00, Concluido 
+PED-0916,2025-01-08,Webcam Full HD 1080p,Acessórios,CLI-172,Brasília,marketplace,1,251.00,Cancelado
+PED-0917,2025-01-28,Teclado Mecânico Compacto,Acessórios,CLI-137,Belo Horizonte,loja física,2,295.99,CONCLUIDO
+PED-0918,2025-09-02,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-113,Rio de Janeiro,site,2,1250.99,CONCLUIDO
+PED-0919,2025-05-27,Garrafa Térmica Inox 750ml,Utilidades,CLI-141,Recife,aplicativo,5,128.99,CONCLUIDO
+PED-0920,2025-11-18,Cadeira Ergonômica Mesh,Móveis,CLI-088,Curitiba,marketplace,1,1131.99,concluido
+PED-0921,2025-05-22,SSD NVMe 1TB,Eletrônicos,CLI-293,São Paulo,site,2,459.00,cancelado
+PED-0922,2025-11-26,Câmera Interna Full HD,Casa Inteligente,CLI-203,São Paulo,site,3,194.90,concluido
+PED-0923,2025-01-12,Suporte para Notebook Alumínio,Utilidades,CLI-093,Porto Alegre,site,1,120.00, Concluido 
+PED-0924,2025-07-09,Garrafa Térmica Inox 750ml,Utilidades,CLI-201,Rio de Janeiro,loja física,1,133.99,CONCLUIDO
+PED-0925,2025-09-06,Mouse Ergonômico sem Fio,Acessórios,CLI-166,Recife,marketplace,1,207.99,cancelado
+PED-0926,2025-10-28,Cadeira Ergonômica Mesh,Móveis,CLI-240,Curitiba,site,1,1370.90,CONCLUIDO
+PED-0927,2025-05-12,Caixa de Som Bluetooth,Eletrônicos,CLI-230,Brasília,site,1,252.99,Cancelado
+PED-0928,2025-12-12,Luminária Smart Wi-Fi,Casa Inteligente,CLI-091,Campinas,marketplace,1,162.90, Concluido 
+PED-0929,2025-11-17,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-179,Salvador,aplicativo,2,1463.00,Cancelado
+PED-0930,2025-06-21,Organizador de Cabos Mesa,Utilidades,CLI-009,São Paulo,loja física,1,91.00,Concluido
+PED-0931,2025-11-17,Carregador GaN 65W,Acessórios,CLI-216,Curitiba,aplicativo,2,190.99,CONCLUIDO
+PED-0932,2025-04-25,Tomada Inteligente,Casa Inteligente,CLI-308,São Paulo,site,5,111.90,concluido
+PED-0933,2025-08-03,Suporte Articulado para Monitor,Móveis,CLI-273,Brasília,marketplace,1,267.90,concluido
+PED-0934,2025-11-14,Assistente de Voz Mini,Casa Inteligente,CLI-162,Brasília,marketplace,4,357.00,Concluido
+PED-0935,2025-08-21,Luminária Smart Wi-Fi,Casa Inteligente,CLI-256,São Paulo,site,2,138.90,Concluido
+PED-0936,2025-10-05,SSD NVMe 1TB,Eletrônicos,CLI-250,Porto Alegre,site,1,424.99, Concluido 
+PED-0937,2025-03-23,Caixa de Som Bluetooth,Eletrônicos,CLI-118,Brasília,site,3,311.90,concluido
+PED-0938,2025-02-12,Kit Limpeza Eletrônicos,Utilidades,CLI-292,Fortaleza,aplicativo,3,61.00,CONCLUIDO
+PED-0939,2025-03-01,Hub USB-C 7 em 1,Acessórios,CLI-131,Rio de Janeiro,aplicativo,2,219.99,CONCLUIDO
+PED-0940,2025-04-16,Carregador GaN 65W,Acessórios,CLI-056,Curitiba,loja física,2,197.90,CONCLUIDO
+PED-0941,2025-12-02,Organizador de Cabos Mesa,Utilidades,CLI-223,Salvador,loja física,1,64.90,Concluido
+PED-0942,2025-03-10,Carregador GaN 65W,Acessórios,CLI-041,Belo Horizonte,loja física,1,210.90,CANCELADO
+PED-0943,2025-02-18,Kit Limpeza Eletrônicos,Utilidades,CLI-235,Salvador,site,4,66.00,Concluido
+PED-0944,2025-06-10,Kit Limpeza Eletrônicos,Utilidades,CLI-288,Curitiba,aplicativo,2,58.00,cancelado
+PED-0945,2025-07-14,Garrafa Térmica Inox 750ml,Utilidades,CLI-097,São Paulo,site,1,134.99,CONCLUIDO
+PED-0946,2025-05-17,Estante Modular 4 Prateleiras,Móveis,CLI-054,Belo Horizonte,aplicativo,2,542.99,CONCLUIDO
+PED-0947,2025-03-18,Headset Wireless Pro,Eletrônicos,CLI-157,Recife,site,2,510.00,concluido
+PED-0948,2025-07-16,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-223,Salvador,site,1,1333.00,concluido
+PED-0949,2025-01-18,Kit Limpeza Eletrônicos,Utilidades,CLI-138,Brasília,site,3,69.99, Concluido 
+PED-0950,2025-11-27,Carregador GaN 65W,Acessórios,CLI-033,Rio de Janeiro,marketplace,4,158.90,Concluido
+PED-0951,2025-12-29,Fechadura Digital Biométrica,Casa Inteligente,CLI-196,Rio de Janeiro,loja física,2,740.90,cancelado
+PED-0952,2025-10-23,Cadeira Ergonômica Mesh,Móveis,CLI-015,Recife,aplicativo,2,905.90,concluido
+PED-0953,2025-01-25,Mouse Ergonômico sem Fio,Acessórios,CLI-052,Brasília,marketplace,4,122.90, Concluido 
+PED-0954,2025-05-27,Fechadura Digital Biométrica,Casa Inteligente,CLI-005,Belo Horizonte,site,4,869.90,Concluido
+PED-0955,2025-09-01,Teclado Mecânico Compacto,Acessórios,CLI-293,São Paulo,marketplace,4,411.99,Concluido
+PED-0956,2025-08-12,Fechadura Digital Biométrica,Casa Inteligente,CLI-111,Campinas,aplicativo,2,818.99,cancelado
+PED-0957,2025-08-08,Estante Modular 4 Prateleiras,Móveis,CLI-287,São Paulo,site,3,542.90,Concluido
+PED-0958,2025-01-21,SSD NVMe 1TB,Eletrônicos,CLI-204,São Paulo,site,1,514.00,CANCELADO
+PED-0959,2025-02-17,Suporte Articulado para Monitor,Móveis,CLI-182,Salvador,marketplace,1,195.99,CONCLUIDO
+PED-0960,2025-03-20,Kit Limpeza Eletrônicos,Utilidades,CLI-245,Salvador,marketplace,3,72.00, Concluido 
+PED-0961,2025-06-14,Câmera Interna Full HD,Casa Inteligente,CLI-011,Campinas,marketplace,2,212.90, Concluido 
+PED-0962,2025-10-31,Kit Limpeza Eletrônicos,Utilidades,CLI-064,Curitiba,site,1,57.90, cancelado 
+PED-0963,2025-09-11,Organizador de Cabos Mesa,Utilidades,CLI-018,Curitiba,site,2,88.90,CONCLUIDO
+PED-0964,2025-08-27,SSD NVMe 1TB,Eletrônicos,CLI-122,São Paulo,aplicativo,1,480.00, cancelado 
+PED-0965,2025-11-09,Fechadura Digital Biométrica,Casa Inteligente,CLI-168,Salvador,aplicativo,2,841.00, Concluido 
+PED-0966,2025-12-14,Tomada Inteligente,Casa Inteligente,CLI-172,Rio de Janeiro,aplicativo,1,85.99,CONCLUIDO
+PED-0967,2025-07-21,Mesa para Home Office 140cm,Móveis,CLI-218,Belo Horizonte,aplicativo,1,678.00, cancelado 
+PED-0968,2025-08-20,Fechadura Digital Biométrica,Casa Inteligente,CLI-260,Curitiba,site,1,591.90,concluido
+PED-0969,2025-12-30,Estante Modular 4 Prateleiras,Móveis,CLI-192,Campinas,loja física,1,474.90,Concluido
+PED-0970,2025-01-01,Suporte Articulado para Monitor,Móveis,CLI-049,São Paulo,aplicativo,1,181.90, cancelado 
+PED-0971,2025-09-29,Luminária Smart Wi-Fi,Casa Inteligente,CLI-031,Curitiba,loja física,1,192.99,CANCELADO
+PED-0972,2025-12-18,Organizador de Cabos Mesa,Utilidades,CLI-113,Brasília,site,1,79.90, Concluido 
+PED-0973,2025-05-25,Estante Modular 4 Prateleiras,Móveis,CLI-242,Curitiba,loja física,2,392.99, cancelado 
+PED-0974,2025-02-26,Hub USB-C 7 em 1,Acessórios,CLI-139,São Paulo,marketplace,1,170.00,Concluido
+PED-0975,2025-05-17,"Monitor Ultrawide 29""",Eletrônicos,CLI-198,São Paulo,marketplace,2,1254.90, Concluido 
+PED-0976,2025-12-27,Estante Modular 4 Prateleiras,Móveis,CLI-029,São Paulo,aplicativo,1,424.99,CONCLUIDO
+PED-0977,2025-10-18,SSD NVMe 1TB,Eletrônicos,CLI-266,Brasília,site,3,475.90,concluido
+PED-0978,2025-06-06,Garrafa Térmica Inox 750ml,Utilidades,CLI-283,Campinas,site,2,123.00,Concluido
+PED-0979,2025-07-01,Caixa de Som Bluetooth,Eletrônicos,CLI-136,São Paulo,site,1,233.00,concluido
+PED-0980,2025-11-30,Headset Wireless Pro,Eletrônicos,CLI-091,Curitiba,marketplace,1,399.00,CONCLUIDO
+PED-0981,2025-10-06,Cadeira Ergonômica Mesh,Móveis,CLI-251,São Paulo,marketplace,2,822.00,Concluido
+PED-0982,2025-09-24,"Monitor Ultrawide 29""",Eletrônicos,CLI-002,Porto Alegre,aplicativo,1,1325.99,Concluido
+PED-0983,2025-01-27,Estante Modular 4 Prateleiras,Móveis,CLI-199,São Paulo,site,1,473.99,CONCLUIDO
+PED-0984,2025-05-18,Caixa de Som Bluetooth,Eletrônicos,CLI-058,Rio de Janeiro,marketplace,2,217.99,CONCLUIDO
+PED-0985,2025-03-19,Hub USB-C 7 em 1,Acessórios,CLI-143,São Paulo,site,1,158.00,CONCLUIDO
+PED-0986,2025-11-21,Hub USB-C 7 em 1,Acessórios,CLI-288,Recife,aplicativo,3,158.99,concluido
+PED-0987,2025-06-27,Câmera Interna Full HD,Casa Inteligente,CLI-025,Recife,site,1,267.00,concluido
+PED-0988,2025-11-17,Estante Modular 4 Prateleiras,Móveis,CLI-084,Brasília,aplicativo,1,372.90,concluido
+PED-0989,2025-05-26,Organizador de Cabos Mesa,Utilidades,CLI-165,Rio de Janeiro,marketplace,5,57.99, Concluido 
+PED-0990,2025-04-30,Webcam Full HD 1080p,Acessórios,CLI-014,Brasília,site,1,179.00, Concluido 
+PED-0991,2025-05-04,Webcam Full HD 1080p,Acessórios,CLI-144,Recife,site,2,231.99,CONCLUIDO
+PED-0992,2025-08-25,Luminária Smart Wi-Fi,Casa Inteligente,CLI-003,Porto Alegre,marketplace,2,148.90, Concluido 
+PED-0993,2025-09-16,Hub USB-C 7 em 1,Acessórios,CLI-164,Rio de Janeiro,loja física,4,197.00,concluido
+PED-0994,2025-09-06,Cadeira Ergonômica Mesh,Móveis,CLI-103,Fortaleza,loja física,3,1052.90, Concluido 
+PED-0995,2025-09-26,Suporte para Notebook Alumínio,Utilidades,CLI-298,Campinas,site,3,156.99,Concluido
+PED-0996,2025-04-06,Organizador de Cabos Mesa,Utilidades,CLI-047,São Paulo,site,1,69.90,Cancelado
+PED-0997,2025-01-06,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-057,Belo Horizonte,aplicativo,2,1160.99,concluido
+PED-0998,2025-06-11,Organizador de Cabos Mesa,Utilidades,CLI-200,São Paulo,aplicativo,4,91.99,CONCLUIDO
+PED-0999,2025-09-19,Organizador de Cabos Mesa,Utilidades,CLI-003,Recife,site,1,79.99, cancelado 
+PED-1000,2025-12-21,Assistente de Voz Mini,Casa Inteligente,CLI-032,Belo Horizonte,site,2,356.99, Concluido 
+PED-1001,2025-06-27,SSD NVMe 1TB,Eletrônicos,CLI-094,Rio de Janeiro,loja física,1,491.90,CANCELADO
+PED-1002,2025-10-04,Assistente de Voz Mini,Casa Inteligente,CLI-155,Rio de Janeiro,aplicativo,1,358.90,concluido
+PED-1003,2025-06-02,Caixa de Som Bluetooth,Eletrônicos,CLI-047,São Paulo,aplicativo,2,243.90, cancelado 
+PED-1004,2025-02-06,Organizador de Cabos Mesa,Utilidades,CLI-310,Curitiba,marketplace,3,75.90,concluido
+PED-1005,2025-08-20,Headset Wireless Pro,Eletrônicos,CLI-184,Belo Horizonte,site,1,520.99,Concluido
+PED-1006,2025-04-11,SSD NVMe 1TB,Eletrônicos,CLI-162,Salvador,site,1,458.00,concluido
+PED-1007,2025-09-12,Câmera Interna Full HD,Casa Inteligente,CLI-186,Curitiba,marketplace,1,191.90,CONCLUIDO
+PED-1008,2025-05-15,Mouse Ergonômico sem Fio,Acessórios,CLI-168,São Paulo,aplicativo,4,192.99,concluido
+PED-1009,2025-09-24,Suporte Articulado para Monitor,Móveis,CLI-148,Recife,marketplace,3,184.90,Concluido
+PED-1010,2025-10-24,Headset Wireless Pro,Eletrônicos,CLI-257,Porto Alegre,marketplace,1,425.00,concluido
+PED-1011,2025-10-02,Headset Wireless Pro,Eletrônicos,CLI-064,Belo Horizonte,aplicativo,1,528.99,Concluido
+PED-1012,2025-12-22,Mesa para Home Office 140cm,Móveis,CLI-043,São Paulo,site,2,710.99, cancelado 
+PED-1013,2025-02-08,Estante Modular 4 Prateleiras,Móveis,CLI-002,Rio de Janeiro,site,1,413.99,concluido
+PED-1014,2025-07-18,Suporte Articulado para Monitor,Móveis,CLI-002,Rio de Janeiro,marketplace,1,250.99, Concluido 
+PED-1015,2025-04-02,Hub USB-C 7 em 1,Acessórios,CLI-156,Curitiba,site,2,170.99, cancelado 
+PED-1016,2025-10-15,Mochila Urban Impermeável,Utilidades,CLI-162,São Paulo,marketplace,1,192.99,concluido
+PED-1017,2025-08-16,Câmera Interna Full HD,Casa Inteligente,CLI-315,Rio de Janeiro,marketplace,2,235.00,concluido
+PED-1018,2025-08-06,Mochila Urban Impermeável,Utilidades,CLI-248,Salvador,loja física,5,180.00,CONCLUIDO
+PED-1019,2025-05-12,Webcam Full HD 1080p,Acessórios,CLI-145,Brasília,aplicativo,3,252.90,concluido
+PED-1020,2025-07-15,Carregador GaN 65W,Acessórios,CLI-043,Fortaleza,site,4,182.90, Concluido 
+PED-1021,2025-10-04,Luminária Smart Wi-Fi,Casa Inteligente,CLI-066,Brasília,loja física,2,183.90,Concluido
+PED-1022,2025-09-24,Carregador GaN 65W,Acessórios,CLI-073,São Paulo,marketplace,1,157.99,CONCLUIDO
+PED-1023,2025-08-28,Teclado Mecânico Compacto,Acessórios,CLI-026,Fortaleza,marketplace,3,411.00, Concluido 
+PED-1024,2025-01-01,SSD NVMe 1TB,Eletrônicos,CLI-028,Belo Horizonte,site,2,539.00,concluido
+PED-1025,2025-11-30,Suporte para Notebook Alumínio,Utilidades,CLI-020,Belo Horizonte,loja física,1,158.99,concluido
+PED-1026,2025-11-09,SSD NVMe 1TB,Eletrônicos,CLI-257,Curitiba,aplicativo,2,527.90,CONCLUIDO
+PED-1027,2025-11-24,Mochila Urban Impermeável,Utilidades,CLI-202,Rio de Janeiro,aplicativo,2,218.99, cancelado 
+PED-1028,2025-10-19,Hub USB-C 7 em 1,Acessórios,CLI-195,São Paulo,site,2,228.00,CANCELADO
+PED-1029,2025-09-03,Tomada Inteligente,Casa Inteligente,CLI-087,Brasília,aplicativo,3,109.00,concluido
+PED-1030,2025-09-25,Câmera Interna Full HD,Casa Inteligente,CLI-017,Belo Horizonte,site,4,226.90,concluido
+PED-1031,data-invalida,Webcam Full HD 1080p,Acessórios,CLI-161,São Paulo,aplicativo,1,203.99,CANCELADO
+PED-1032,2025-08-05,Hub USB-C 7 em 1,Acessórios,CLI-128,São Paulo,aplicativo,3,175.00,Cancelado
+PED-1033,2025-08-17,Organizador de Cabos Mesa,Utilidades,CLI-050,Rio de Janeiro,loja física,2,73.00,Concluido
+PED-1034,2025-09-03,Caixa de Som Bluetooth,Eletrônicos,CLI-056,Rio de Janeiro,site,1,257.90,CONCLUIDO
+PED-1035,2025-11-28,Cadeira Ergonômica Mesh,Móveis,CLI-225,Salvador,loja física,2,1189.90,CONCLUIDO
+PED-1036,2025-05-31,Luminária Smart Wi-Fi,Casa Inteligente,CLI-111,Salvador,loja física,5,169.00,CONCLUIDO
+PED-1037,2025-10-21,Caixa de Som Bluetooth,Eletrônicos,CLI-244,São Paulo,aplicativo,1,263.00,Concluido
+PED-1038,2025-12-05,Garrafa Térmica Inox 750ml,Utilidades,CLI-107,São Paulo,site,3,113.00,CONCLUIDO
+PED-1039,2025-04-04,Hub USB-C 7 em 1,Acessórios,CLI-082,Belo Horizonte,site,3,159.00,CONCLUIDO
+PED-1040,2025-10-15,Webcam Full HD 1080p,Acessórios,CLI-206,São Paulo,aplicativo,3,232.99,CONCLUIDO
+PED-1041,2025-09-11,Teclado Mecânico Compacto,Acessórios,CLI-102,Belo Horizonte,loja física,1,292.90, Concluido 
+PED-1042,2025-09-04,Suporte para Notebook Alumínio,Utilidades,CLI-308,Fortaleza,marketplace,2,113.99,concluido
+PED-1043,2025-09-04,Organizador de Cabos Mesa,Utilidades,CLI-279,Belo Horizonte,aplicativo,2,74.00, cancelado 
+PED-1044,2025-05-17,"Monitor Ultrawide 29""",Eletrônicos,CLI-091,Brasília,loja física,1,1505.00,concluido
+PED-1045,2025-09-06,Estante Modular 4 Prateleiras,Móveis,CLI-052,Belo Horizonte,marketplace,1,387.90,Concluido
+PED-1046,2025-06-10,Fechadura Digital Biométrica,Casa Inteligente,CLI-054,Rio de Janeiro,aplicativo,2,629.90,concluido
+PED-1047,2025-01-14,Câmera Interna Full HD,Casa Inteligente,CLI-059,Porto Alegre,loja física,3,273.00, Concluido 
+PED-1048,2025-01-14,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-212,Rio de Janeiro,marketplace,1,1182.99,concluido
+PED-1049,2025-03-24,Caixa de Som Bluetooth,Eletrônicos,CLI-093,Salvador,marketplace,4,251.90,Cancelado
+PED-1050,2025-12-19,SSD NVMe 1TB,Eletrônicos,CLI-064,São Paulo,aplicativo,1,496.99,concluido
+PED-1051,2025-05-25,Fechadura Digital Biométrica,Casa Inteligente,CLI-186,Porto Alegre,loja física,3,588.00,CONCLUIDO
+PED-1052,2025-08-27,Carregador GaN 65W,Acessórios,CLI-045,São Paulo,aplicativo,1,146.00,concluido
+PED-1053,2025-10-07,Estante Modular 4 Prateleiras,Móveis,CLI-024,Belo Horizonte,marketplace,1,579.90, Concluido 
+PED-1054,2025-02-14,Estante Modular 4 Prateleiras,Móveis,CLI-078,Porto Alegre,aplicativo,2,411.99,Concluido
+PED-1055,2025-12-28,Caixa de Som Bluetooth,Eletrônicos,CLI-216,Porto Alegre,marketplace,2,242.99,CONCLUIDO
+PED-1056,2025-11-28,Teclado Mecânico Compacto,Acessórios,CLI-241,Curitiba,marketplace,3,346.99,Concluido
+PED-1057,2025-07-29,"Monitor Ultrawide 29""",Eletrônicos,CLI-317,São Paulo,site,1,1506.90, Concluido 
+PED-1058,2025-12-13,Hub USB-C 7 em 1,Acessórios,CLI-124,São Paulo,aplicativo,1,202.99, Concluido 
+PED-1059,2025-08-21,SSD NVMe 1TB,Eletrônicos,CLI-158,Salvador,marketplace,1,405.00,concluido
+PED-1060,2025-02-18,Kit Limpeza Eletrônicos,Utilidades,CLI-134,Porto Alegre,aplicativo,2,45.24,Concluido
+PED-1061,2025-05-14,Garrafa Térmica Inox 750ml,Utilidades,CLI-315,São Paulo,loja física,3,132.00,Concluido
+PED-1062,2025-06-15,SSD NVMe 1TB,Eletrônicos,CLI-081,São Paulo,aplicativo,2,400.90,Cancelado
+PED-1063,2025-03-07,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-014,Belo Horizonte,marketplace,2,1301.99,CONCLUIDO
+PED-1064,2025-07-17,Tomada Inteligente,Casa Inteligente,CLI-013,Belo Horizonte,site,4,80.00,concluido
+PED-1065,2025-12-21,Luminária Smart Wi-Fi,Casa Inteligente,CLI-047,Campinas,site,3,165.90, Concluido 
+PED-1066,2025-01-28,Câmera Interna Full HD,Casa Inteligente,CLI-036,Curitiba,site,1,191.90,concluido
+PED-1067,2025-06-14,Cadeira Ergonômica Mesh,Móveis,CLI-227,Belo Horizonte,site,1,836.00,concluido
+PED-1068,2025-07-10,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-072,Rio de Janeiro,aplicativo,2,1245.00,CONCLUIDO
+PED-1069,2025-12-02,"Monitor Ultrawide 29""",Eletrônicos,CLI-112,Salvador,aplicativo,1,1332.90,Cancelado
+PED-1070,2025-02-16,Headset Wireless Pro,Eletrônicos,CLI-089,Belo Horizonte,loja física,1,511.00,CONCLUIDO
+PED-1071,2025-03-22,Mochila Urban Impermeável,Utilidades,CLI-113,Fortaleza,aplicativo,1,204.90,concluido
+PED-1072,2025-04-03,Carregador GaN 65W,Acessórios,CLI-191,Brasília,site,3,155.00,Concluido
+PED-1073,2025-09-17,Fechadura Digital Biométrica,Casa Inteligente,CLI-105,Campinas,site,4,614.99, Concluido 
+PED-1074,2025-10-26,Fechadura Digital Biométrica,Casa Inteligente,CLI-067,São Paulo,site,1,781.99,CONCLUIDO
+PED-1075,2025-01-16,"Monitor Ultrawide 29""",Eletrônicos,CLI-095,Rio de Janeiro,marketplace,2,1534.00,CANCELADO
+PED-1076,2025-02-09,Hub USB-C 7 em 1,Acessórios,CLI-154,Belo Horizonte,site,5,249.90, Concluido 
+PED-1077,2025-09-22,Headset Wireless Pro,Eletrônicos,CLI-244,Salvador,site,2,495.90, Concluido 
+PED-1078,2025-11-04,Luminária Smart Wi-Fi,Casa Inteligente,CLI-116,Rio de Janeiro,loja física,2,226.00, cancelado 
+PED-1079,2025-03-22,Teclado Mecânico Compacto,Acessórios,CLI-031,São Paulo,aplicativo,2,414.99,Concluido
+PED-1080,2025-08-23,Mouse Ergonômico sem Fio,Acessórios,CLI-291,Curitiba,marketplace,1,176.99,concluido
+PED-1081,2025-11-09,Caixa de Som Bluetooth,Eletrônicos,CLI-005,Campinas,marketplace,1,221.99, cancelado 
+PED-1082,2025-01-09,Hub USB-C 7 em 1,Acessórios,CLI-176,Brasília,site,3,239.90,concluido
+PED-1083,2025-11-25,Teclado Mecânico Compacto,Acessórios,CLI-305,Campinas,loja física,2,259.90, cancelado 
+PED-1084,2025-02-09,SSD NVMe 1TB,Eletrônicos,CLI-017,Rio de Janeiro,aplicativo,2,446.00,concluido
+PED-1085,2025-01-04,Mesa para Home Office 140cm,Móveis,CLI-106,Belo Horizonte,aplicativo,1,777.99,concluido
+PED-1086,2025-03-29,SSD NVMe 1TB,Eletrônicos,CLI-309,Fortaleza,marketplace,1,430.00, Concluido 
+PED-1087,2025-06-06,Organizador de Cabos Mesa,Utilidades,CLI-254,Brasília,aplicativo,3,91.90, cancelado 
+PED-1088,2025-04-28,"Monitor Ultrawide 29""",Eletrônicos,CLI-158,Porto Alegre,loja física,1,1235.99,concluido
+PED-1089,2025-09-11,Webcam Full HD 1080p,Acessórios,CLI-076,Porto Alegre,loja física,1,262.99,concluido
+PED-1090,2025-09-04,SSD NVMe 1TB,Eletrônicos,CLI-319,Porto Alegre,marketplace,2,421.90, Concluido 
+PED-1091,2025-08-26,Carregador GaN 65W,Acessórios,CLI-149,São Paulo,site,5,181.99,CONCLUIDO
+PED-1092,2025-10-02,Caixa de Som Bluetooth,Eletrônicos,CLI-057,Salvador,aplicativo,2,284.99, Concluido 
+PED-1093,2025-09-01,Hub USB-C 7 em 1,Acessórios,CLI-030,São Paulo,aplicativo,2,231.99, Concluido 
+PED-1094,2025-06-22,Câmera Interna Full HD,Casa Inteligente,CLI-056,Campinas,site,2,278.99,concluido
+PED-1095,2025-04-25,SSD NVMe 1TB,Eletrônicos,CLI-247,Brasília,aplicativo,2,498.99,Concluido
+PED-1096,2025-05-10,Mesa para Home Office 140cm,Móveis,CLI-012,Salvador,aplicativo,1,937.00,Concluido
+PED-1097,2025-06-26,Mouse Ergonômico sem Fio,Acessórios,CLI-081,Rio de Janeiro,site,1,195.00, Concluido 
+PED-1098,2025-10-18,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-023,Curitiba,site,1,1331.99,concluido
+PED-1099,2025-06-30,Suporte Articulado para Monitor,Móveis,CLI-067,Porto Alegre,aplicativo,2,282.00,concluido
+PED-1100,2025-07-02,Kit Limpeza Eletrônicos,Utilidades,CLI-035,São Paulo,loja física,1,59.00,Concluido
+PED-1101,2025-03-10,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-035,São Paulo,marketplace,3,1197.00,Concluido
+PED-1102,2025-09-29,Assistente de Voz Mini,Casa Inteligente,CLI-267,Rio de Janeiro,site,4,379.00, Concluido 
+PED-1103,data-invalida,Fechadura Digital Biométrica,Casa Inteligente,CLI-009,Brasília,site,4,700.90,Concluido
+PED-1104,2025-02-27,Mesa para Home Office 140cm,Móveis,CLI-135,Salvador,aplicativo,1,638.99,concluido
+PED-1105,2025-09-16,Mouse Ergonômico sem Fio,Acessórios,CLI-130,São Paulo,loja física,1,166.99, Concluido 
+PED-1106,2025-01-12,Teclado Mecânico Compacto,Acessórios,CLI-007,Brasília,marketplace,5,402.90,Concluido
+PED-1107,2025-09-10,Suporte Articulado para Monitor,Móveis,CLI-112,Brasília,site,1,231.00,Concluido
+PED-1108,2025-11-20,Organizador de Cabos Mesa,Utilidades,CLI-006,Salvador,marketplace,3,57.99,concluido
+PED-1109,2025-04-20,"Monitor Ultrawide 29""",Eletrônicos,CLI-204,Campinas,aplicativo,1,1411.99,Cancelado
+PED-1110,data-invalida,Mochila Urban Impermeável,Utilidades,CLI-171,São Paulo,marketplace,1,206.00, Concluido 
+PED-1111,2025-06-08,Câmera Interna Full HD,Casa Inteligente,CLI-058,Brasília,site,2,286.90,CANCELADO
+PED-1112,2025-10-04,Headset Wireless Pro,Eletrônicos,CLI-022,Campinas,marketplace,1,353.99,cancelado
+PED-1113,2025-12-07,Luminária Smart Wi-Fi,Casa Inteligente,CLI-147,Belo Horizonte,marketplace,5,209.99,CONCLUIDO
+PED-1114,2025-10-29,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-204,Belo Horizonte,aplicativo,1,1338.99, cancelado 
+PED-1115,2025-12-04,Carregador GaN 65W,Acessórios,CLI-058,São Paulo,marketplace,4,210.00,concluido
+PED-1116,2025-12-18,Carregador GaN 65W,Acessórios,CLI-232,Salvador,loja física,3,152.99, Concluido 
+PED-1117,2025-03-13,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-005,São Paulo,loja física,1,1245.00, Concluido 
+PED-1118,2025-12-19,Kit Limpeza Eletrônicos,Utilidades,CLI-125,Curitiba,marketplace,2,43.36,CANCELADO
+PED-1119,2025-06-13,Headset Wireless Pro,Eletrônicos,CLI-009,São Paulo,site,2,374.00, Concluido 
+PED-1120,2025-08-02,Webcam Full HD 1080p,Acessórios,CLI-025,São Paulo,loja física,3,224.90,CONCLUIDO
+PED-1121,2025-01-10,Mouse Ergonômico sem Fio,Acessórios,CLI-067,Rio de Janeiro,marketplace,4,183.99,cancelado
+PED-1122,2025-10-02,Suporte Articulado para Monitor,Móveis,CLI-271,São Paulo,loja física,2,268.99,concluido
+PED-1123,2025-01-13,Cadeira Ergonômica Mesh,Móveis,CLI-028,Brasília,loja física,1,1228.90,CONCLUIDO
+PED-1124,2025-12-13,Fechadura Digital Biométrica,Casa Inteligente,CLI-005,São Paulo,site,3,894.90,concluido
+PED-1125,2025-04-29,Organizador de Cabos Mesa,Utilidades,CLI-154,Fortaleza,marketplace,1,83.99,concluido
+PED-1126,2025-04-01,Organizador de Cabos Mesa,Utilidades,CLI-143,Rio de Janeiro,aplicativo,2,63.00, Concluido 
+PED-1127,2025-01-18,Mesa para Home Office 140cm,Móveis,CLI-053,Fortaleza,site,2,628.00, cancelado 
+PED-1128,2025-02-04,Organizador de Cabos Mesa,Utilidades,CLI-069,Recife,site,1,64.90,concluido
+PED-1129,2025-02-02,Suporte para Notebook Alumínio,Utilidades,CLI-232,São Paulo,aplicativo,4,98.00,CONCLUIDO
+PED-1130,2025-09-17,Assistente de Voz Mini,Casa Inteligente,CLI-201,São Paulo,site,2,298.99,cancelado
+PED-1131,2025-07-29,Mouse Ergonômico sem Fio,Acessórios,CLI-150,Rio de Janeiro,site,1,154.90,concluido
+PED-1132,2025-01-15,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-008,São Paulo,marketplace,2,1349.90, Concluido 
+PED-1133,2025-09-06,Headset Wireless Pro,Eletrônicos,CLI-183,Rio de Janeiro,site,3,360.99,cancelado
+PED-1134,2025-11-04,Cadeira Ergonômica Mesh,Móveis,CLI-244,Salvador,site,1,1028.99, cancelado 
+PED-1135,2025-07-24,SSD NVMe 1TB,Eletrônicos,CLI-034,Belo Horizonte,site,4,539.99, Concluido 
+PED-1136,2025-04-10,Hub USB-C 7 em 1,Acessórios,CLI-147,São Paulo,loja física,5,241.00,concluido
+PED-1137,2025-01-14,Garrafa Térmica Inox 750ml,Utilidades,CLI-177,Curitiba,site,2,124.90,Concluido
+PED-1138,2025-07-15,Garrafa Térmica Inox 750ml,Utilidades,CLI-083,Rio de Janeiro,marketplace,2,92.90, Concluido 
+PED-1139,2025-12-24,Assistente de Voz Mini,Casa Inteligente,CLI-156,Curitiba,loja física,2,276.00,Concluido
+PED-1140,2025-07-18,Suporte Articulado para Monitor,Móveis,CLI-153,Rio de Janeiro,aplicativo,2,224.90,Concluido
+PED-1141,2025-09-30,Teclado Mecânico Compacto,Acessórios,CLI-105,São Paulo,marketplace,3,283.90,Concluido
+PED-1142,2025-09-19,Tomada Inteligente,Casa Inteligente,CLI-208,São Paulo,marketplace,2,83.99,Concluido
+PED-1143,2025-10-26,Suporte para Notebook Alumínio,Utilidades,CLI-007,São Paulo,loja física,4,143.90,CONCLUIDO
+PED-1144,2025-12-10,Luminária Smart Wi-Fi,Casa Inteligente,CLI-236,Rio de Janeiro,loja física,3,161.90,Concluido
+PED-1145,2025-11-06,Organizador de Cabos Mesa,Utilidades,CLI-266,São Paulo,marketplace,2,66.00,CONCLUIDO
+PED-1146,2025-10-29,Mouse Ergonômico sem Fio,Acessórios,CLI-036,São Paulo,loja física,4,176.99,concluido
+PED-1147,2025-03-01,"Monitor Ultrawide 29""",Eletrônicos,CLI-128,Campinas,marketplace,1,1254.90, Concluido 
+PED-1148,2025-12-03,Hub USB-C 7 em 1,Acessórios,CLI-259,São Paulo,site,2,239.90,concluido
+PED-1149,2025-05-26,Tomada Inteligente,Casa Inteligente,CLI-292,São Paulo,marketplace,4,75.99,concluido
+PED-1150,2025-03-09,Caixa de Som Bluetooth,Eletrônicos,CLI-310,Recife,site,1,248.00,concluido
+PED-1151,2025-05-09,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-194,Salvador,marketplace,1,1379.90, Concluido 
+PED-1152,2025-05-07,Mouse Ergonômico sem Fio,Acessórios,CLI-268,Rio de Janeiro,site,3,207.99,cancelado
+PED-1153,2025-06-11,Estante Modular 4 Prateleiras,Móveis,CLI-016,Rio de Janeiro,site,1,437.99, Concluido 
+PED-1154,2025-11-29,Luminária Smart Wi-Fi,Casa Inteligente,CLI-013,Porto Alegre,aplicativo,1,221.99,CANCELADO
+PED-1155,2025-11-01,Headset Wireless Pro,Eletrônicos,CLI-182,Salvador,marketplace,3,361.99,CONCLUIDO
+PED-1156,2025-11-04,Caixa de Som Bluetooth,Eletrônicos,CLI-138,São Paulo,site,3,277.90,concluido
+PED-1157,2025-04-23,Suporte para Notebook Alumínio,Utilidades,CLI-009,Rio de Janeiro,marketplace,2,96.00,Cancelado
+PED-1158,2025-07-17,SSD NVMe 1TB,Eletrônicos,CLI-001,São Paulo,site,1,482.00,CONCLUIDO
+PED-1159,2025-03-11,Mouse Ergonômico sem Fio,Acessórios,CLI-197,São Paulo,marketplace,4,189.99,Concluido
+PED-1160,2025-11-24,Câmera Interna Full HD,Casa Inteligente,CLI-034,São Paulo,loja física,3,245.90,concluido
+PED-1161,2025-09-27,Tomada Inteligente,Casa Inteligente,CLI-079,Brasília,loja física,2,73.00,CONCLUIDO
+PED-1162,2025-08-24,Mochila Urban Impermeável,Utilidades,CLI-235,Belo Horizonte,aplicativo,2,204.90,CONCLUIDO
+PED-1163,2025-01-12,Hub USB-C 7 em 1,Acessórios,CLI-073,Recife,site,4,181.99,Concluido
+PED-1164,2025-10-13,Organizador de Cabos Mesa,Utilidades,CLI-076,São Paulo,site,2,73.90,Concluido
+PED-1165,2025-03-31,Suporte para Notebook Alumínio,Utilidades,CLI-024,São Paulo,marketplace,1,117.00,Concluido
+PED-1166,2025-04-16,Luminária Smart Wi-Fi,Casa Inteligente,CLI-136,Belo Horizonte,marketplace,4,179.00,concluido
+PED-1167,2025-10-20,Teclado Mecânico Compacto,Acessórios,CLI-044,São Paulo,loja física,4,309.00,CANCELADO
+PED-1168,2025-10-14,Luminária Smart Wi-Fi,Casa Inteligente,CLI-138,Curitiba,marketplace,2,225.99,CANCELADO
+PED-1169,2025-06-08,Tomada Inteligente,Casa Inteligente,CLI-028,Rio de Janeiro,site,4,88.90, cancelado 
+PED-1170,2025-10-29,Câmera Interna Full HD,Casa Inteligente,CLI-015,Rio de Janeiro,aplicativo,5,276.99,concluido
+PED-1171,2025-12-11,Caixa de Som Bluetooth,Eletrônicos,CLI-103,São Paulo,aplicativo,2,275.00, Concluido 
+PED-1172,2025-06-07,SSD NVMe 1TB,Eletrônicos,CLI-212,Rio de Janeiro,site,3,458.99, Concluido 
+PED-1173,2025-08-26,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-041,Rio de Janeiro,loja física,2,1188.00, Concluido 
+PED-1174,2025-10-24,Mouse Ergonômico sem Fio,Acessórios,CLI-258,Belo Horizonte,marketplace,1,215.99,concluido
+PED-1175,2025-01-21,Luminária Smart Wi-Fi,Casa Inteligente,CLI-199,São Paulo,marketplace,4,159.00,cancelado
+PED-1176,2025-02-09,SSD NVMe 1TB,Eletrônicos,CLI-086,São Paulo,marketplace,1,474.99,concluido
+PED-1177,2025-08-12,Webcam Full HD 1080p,Acessórios,CLI-017,Porto Alegre,marketplace,1,275.00,CANCELADO
+PED-1178,2025-09-11,Webcam Full HD 1080p,Acessórios,CLI-121,Curitiba,loja física,1,213.90,CONCLUIDO
+PED-1179,2025-08-31,Mesa para Home Office 140cm,Móveis,CLI-178,São Paulo,marketplace,1,798.00,cancelado
+PED-1180,2025-08-21,Headset Wireless Pro,Eletrônicos,CLI-212,Brasília,marketplace,1,485.90,CONCLUIDO
+PED-1181,2025-09-18,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-003,Brasília,aplicativo,1,1145.90,CONCLUIDO
+PED-1182,2025-06-21,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-160,São Paulo,aplicativo,1,1478.00,concluido
+PED-1183,2025-04-19,Suporte Articulado para Monitor,Móveis,CLI-097,Rio de Janeiro,site,2,245.00,CONCLUIDO
+PED-1184,data-invalida,Mouse Ergonômico sem Fio,Acessórios,CLI-103,São Paulo,site,3,159.00,concluido
+PED-1185,2025-07-15,Fechadura Digital Biométrica,Casa Inteligente,CLI-135,Brasília,marketplace,2,864.90,CANCELADO
+PED-1186,2025-04-19,"Monitor Ultrawide 29""",Eletrônicos,CLI-188,Rio de Janeiro,aplicativo,1,1354.00,Concluido
+PED-1187,2025-08-29,Webcam Full HD 1080p,Acessórios,CLI-237,São Paulo,site,1,209.00,Concluido
+PED-1188,2025-07-13,Garrafa Térmica Inox 750ml,Utilidades,CLI-134,São Paulo,marketplace,2,92.99,concluido
+PED-1189,2025-09-28,Tomada Inteligente,Casa Inteligente,CLI-002,Rio de Janeiro,site,2,73.00,CONCLUIDO
+PED-1190,2025-12-24,Mesa para Home Office 140cm,Móveis,CLI-254,São Paulo,marketplace,1,638.90,Concluido
+PED-1191,2025-02-21,Cadeira Ergonômica Mesh,Móveis,CLI-191,Brasília,site,3,981.90,Concluido
+PED-1192,2025-05-23,Teclado Mecânico Compacto,Acessórios,CLI-120,São Paulo,aplicativo,1,269.99,concluido
+PED-1193,2025-06-01,Câmera Interna Full HD,Casa Inteligente,CLI-125,São Paulo,site,3,193.90, Concluido 
+PED-1194,2025-09-28,Fechadura Digital Biométrica,Casa Inteligente,CLI-025,Brasília,aplicativo,5,801.00,CONCLUIDO
+PED-1195,2025-11-23,Caixa de Som Bluetooth,Eletrônicos,CLI-240,São Paulo,marketplace,2,306.90, Concluido 
+PED-1196,2025-10-18,Hub USB-C 7 em 1,Acessórios,CLI-018,Salvador,marketplace,1,204.90,concluido
+PED-1197,2025-10-14,Câmera Interna Full HD,Casa Inteligente,CLI-060,Belo Horizonte,marketplace,4,298.90, cancelado 
+PED-1198,2025-12-11,Fechadura Digital Biométrica,Casa Inteligente,CLI-102,Porto Alegre,marketplace,3,775.90,Concluido
+PED-1199,2025-11-13,Mouse Ergonômico sem Fio,Acessórios,CLI-009,Belo Horizonte,site,2,205.99,Cancelado
+PED-1200,2025-10-22,"Monitor Ultrawide 29""",Eletrônicos,CLI-176,Rio de Janeiro,site,2,1430.90,Concluido
+PED-1201,2025-04-12,Kit Limpeza Eletrônicos,Utilidades,CLI-194,Brasília,loja física,1,72.99, Concluido 
+PED-1202,2025-07-30,Mouse Ergonômico sem Fio,Acessórios,CLI-008,Fortaleza,site,2,203.00,CONCLUIDO
+PED-1203,2025-05-07,Kit Limpeza Eletrônicos,Utilidades,CLI-024,Salvador,site,1,62.00,cancelado
+PED-1204,2025-05-12,Organizador de Cabos Mesa,Utilidades,CLI-028,Belo Horizonte,marketplace,2,97.99,concluido
+PED-1205,2025-01-23,Teclado Mecânico Compacto,Acessórios,CLI-091,Porto Alegre,aplicativo,3,365.00,concluido
+PED-1206,2025-12-13,Assistente de Voz Mini,Casa Inteligente,CLI-004,Belo Horizonte,loja física,2,330.90, Concluido 
+PED-1207,2025-07-24,Teclado Mecânico Compacto,Acessórios,CLI-055,Curitiba,marketplace,2,291.99,CONCLUIDO
+PED-1208,2025-09-22,Hub USB-C 7 em 1,Acessórios,CLI-208,Fortaleza,marketplace,2,171.90,Cancelado
+PED-1209,2025-04-04,Carregador GaN 65W,Acessórios,CLI-172,Belo Horizonte,loja física,1,170.99,CONCLUIDO
+PED-1210,2025-12-03,Headset Wireless Pro,Eletrônicos,CLI-027,Belo Horizonte,site,2,458.90,Cancelado
+PED-1211,2025-05-22,Suporte para Notebook Alumínio,Utilidades,CLI-128,Belo Horizonte,aplicativo,4,143.00,Concluido
+PED-1212,2025-07-12,Mochila Urban Impermeável,Utilidades,CLI-214,Belo Horizonte,aplicativo,4,181.00,cancelado
+PED-1213,2025-08-14,Assistente de Voz Mini,Casa Inteligente,CLI-007,São Paulo,loja física,3,263.90, cancelado 
+PED-1214,2025-02-06,Carregador GaN 65W,Acessórios,CLI-158,Belo Horizonte,loja física,2,213.00,Cancelado
+PED-1215,2025-02-02,Luminária Smart Wi-Fi,Casa Inteligente,CLI-033,São Paulo,site,3,226.99, Concluido 
+PED-1216,2025-08-01,"Monitor Ultrawide 29""",Eletrônicos,CLI-047,Porto Alegre,site,1,1403.00,CANCELADO
+PED-1217,2025-02-13,Mouse Ergonômico sem Fio,Acessórios,CLI-117,Curitiba,aplicativo,1,138.90,Concluido
+PED-1218,2025-08-08,Mesa para Home Office 140cm,Móveis,CLI-143,Belo Horizonte,marketplace,3,944.00,CONCLUIDO
+PED-1219,2025-11-01,Organizador de Cabos Mesa,Utilidades,CLI-025,Salvador,marketplace,2,52.90,CANCELADO
+PED-1220,2025-09-25,Suporte para Notebook Alumínio,Utilidades,CLI-147,São Paulo,marketplace,2,142.00, Concluido 
+PED-1221,2025-11-02,Caixa de Som Bluetooth,Eletrônicos,CLI-063,Rio de Janeiro,marketplace,2,194.00,Concluido
+PED-1222,2025-11-16,Garrafa Térmica Inox 750ml,Utilidades,CLI-103,Rio de Janeiro,loja física,3,130.99,concluido
+PED-1223,2025-08-20,Mesa para Home Office 140cm,Móveis,CLI-145,São Paulo,site,1,787.00,concluido
+PED-1224,2025-05-10,Assistente de Voz Mini,Casa Inteligente,CLI-025,Rio de Janeiro,aplicativo,1,279.90,Concluido
+PED-1225,2025-03-22,Mouse Ergonômico sem Fio,Acessórios,CLI-061,Curitiba,site,4,196.00,concluido
+PED-1226,2025-04-26,Mouse Ergonômico sem Fio,Acessórios,CLI-146,Rio de Janeiro,loja física,4,131.99,Concluido
+PED-1227,2025-08-05,Câmera Interna Full HD,Casa Inteligente,CLI-037,São Paulo,site,2,243.90, Concluido 
+PED-1228,2025-12-15,Hub USB-C 7 em 1,Acessórios,CLI-284,Curitiba,aplicativo,2,150.00,concluido
+PED-1229,2025-09-16,Fechadura Digital Biométrica,Casa Inteligente,CLI-081,Rio de Janeiro,site,1,567.90, Concluido 
+PED-1230,2025-03-04,Cadeira Ergonômica Mesh,Móveis,CLI-279,Brasília,site,2,824.00,concluido
+PED-1231,2025-07-08,Teclado Mecânico Compacto,Acessórios,CLI-030,Curitiba,aplicativo,5,268.99,concluido
+PED-1232,2025-03-31,Tomada Inteligente,Casa Inteligente,CLI-228,São Paulo,marketplace,5,77.99,Concluido
+PED-1233,2025-02-28,Caixa de Som Bluetooth,Eletrônicos,CLI-072,São Paulo,marketplace,3,326.90,CONCLUIDO
+PED-1234,2025-08-20,Garrafa Térmica Inox 750ml,Utilidades,CLI-240,Belo Horizonte,site,4,86.00, Concluido 
+PED-1235,2025-01-25,Câmera Interna Full HD,Casa Inteligente,CLI-040,Recife,marketplace,4,238.99, Concluido 
+PED-1236,2025-09-12,Webcam Full HD 1080p,Acessórios,CLI-018,São Paulo,aplicativo,3,172.99, Concluido 
+PED-1237,2025-04-10,SSD NVMe 1TB,Eletrônicos,CLI-265,Rio de Janeiro,loja física,4,415.90,concluido
+PED-1238,2025-06-12,Mesa para Home Office 140cm,Móveis,CLI-060,São Paulo,marketplace,1,858.00,CONCLUIDO
+PED-1239,2025-07-06,Câmera Interna Full HD,Casa Inteligente,CLI-030,Curitiba,marketplace,2,217.00,concluido
+PED-1240,2025-02-06,"Monitor Ultrawide 29""",Eletrônicos,CLI-011,Brasília,site,1,1591.90,Cancelado
+PED-1241,2025-11-06,Organizador de Cabos Mesa,Utilidades,CLI-032,Rio de Janeiro,marketplace,1,57.00,concluido
+PED-1242,2025-12-29,"Monitor Ultrawide 29""",Eletrônicos,CLI-021,São Paulo,loja física,2,1428.99, cancelado 
+PED-1243,2025-08-12,"Monitor Ultrawide 29""",Eletrônicos,CLI-182,São Paulo,loja física,1,1307.00, Concluido 
+PED-1244,2025-06-06,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-005,São Paulo,site,3,1405.99,CONCLUIDO
+PED-1245,2025-10-23,Kit Limpeza Eletrônicos,Utilidades,CLI-036,Brasília,aplicativo,1,67.90,Concluido
+PED-1246,2025-08-24,Luminária Smart Wi-Fi,Casa Inteligente,CLI-072,Belo Horizonte,loja física,5,158.99, Concluido 
+PED-1247,2025-08-14,Assistente de Voz Mini,Casa Inteligente,CLI-021,Porto Alegre,site,1,324.99,concluido
+PED-1248,2025-06-10,Headset Wireless Pro,Eletrônicos,CLI-064,Rio de Janeiro,site,1,501.00, Concluido 
+PED-1249,2025-09-10,Mouse Ergonômico sem Fio,Acessórios,CLI-070,São Paulo,loja física,4,164.99,Concluido
+PED-1250,2025-07-14,Câmera Interna Full HD,Casa Inteligente,CLI-298,São Paulo,site,3,241.90,Concluido
+PED-1251,2025-02-10,Headset Wireless Pro,Eletrônicos,CLI-059,Belo Horizonte,marketplace,3,359.90, Concluido 
+PED-1252,2025-01-04,Organizador de Cabos Mesa,Utilidades,CLI-018,Brasília,site,1,53.90,Concluido
+PED-1253,2025-05-11,Caixa de Som Bluetooth,Eletrônicos,CLI-043,São Paulo,marketplace,1,241.90, Concluido 
+PED-1254,2025-12-05,Hub USB-C 7 em 1,Acessórios,CLI-283,Rio de Janeiro,aplicativo,2,193.99,cancelado
+PED-1255,2025-05-08,Estante Modular 4 Prateleiras,Móveis,CLI-005,Rio de Janeiro,loja física,1,384.00, cancelado 
+PED-1256,2025-12-07,Hub USB-C 7 em 1,Acessórios,CLI-001,São Paulo,aplicativo,1,229.00,concluido
+PED-1257,2025-02-22,Teclado Mecânico Compacto,Acessórios,CLI-087,Recife,marketplace,5,287.00, Concluido 
+PED-1258,2025-09-11,Garrafa Térmica Inox 750ml,Utilidades,CLI-108,Brasília,aplicativo,3,114.99,concluido
+PED-1259,2025-05-17,Mesa para Home Office 140cm,Móveis,CLI-047,Campinas,loja física,1,690.00,concluido
+PED-1260,2025-11-08,Webcam Full HD 1080p,Acessórios,CLI-089,São Paulo,site,2,181.00,Concluido
+PED-1261,2025-03-16,Câmera Interna Full HD,Casa Inteligente,CLI-292,Brasília,aplicativo,5,236.90,Concluido
+PED-1262,2025-05-12,SSD NVMe 1TB,Eletrônicos,CLI-014,São Paulo,loja física,1,518.00,CONCLUIDO
+PED-1263,2025-04-26,Kit Limpeza Eletrônicos,Utilidades,CLI-021,São Paulo,site,2,47.39,concluido
+PED-1264,2025-07-03,"Monitor Ultrawide 29""",Eletrônicos,CLI-284,Porto Alegre,aplicativo,1,1232.99, cancelado 
+PED-1265,2025-10-30,SSD NVMe 1TB,Eletrônicos,CLI-229,Rio de Janeiro,marketplace,1,410.00,concluido
+PED-1266,2025-09-27,Garrafa Térmica Inox 750ml,Utilidades,CLI-278,Salvador,loja física,4,85.99,cancelado
+PED-1267,2025-11-10,Webcam Full HD 1080p,Acessórios,CLI-017,Belo Horizonte,aplicativo,1,235.99,CONCLUIDO
+PED-1268,2025-06-11,Cadeira Ergonômica Mesh,Móveis,CLI-158,Brasília,aplicativo,1,1097.00,CONCLUIDO
+PED-1269,2025-11-28,Webcam Full HD 1080p,Acessórios,CLI-048,Rio de Janeiro,site,1,241.90,Concluido
+PED-1270,data-invalida,"Monitor Ultrawide 29""",Eletrônicos,CLI-008,Salvador,aplicativo,2,1223.00, cancelado 
+PED-1271,2025-12-07,Suporte Articulado para Monitor,Móveis,CLI-263,Brasília,marketplace,1,229.99,concluido
+PED-1272,2025-07-31,Luminária Smart Wi-Fi,Casa Inteligente,CLI-070,Brasília,site,1,133.90, Concluido 
+PED-1273,2025-01-26,Câmera Interna Full HD,Casa Inteligente,CLI-021,São Paulo,site,4,262.99,Concluido
+PED-1274,2025-12-30,Luminária Smart Wi-Fi,Casa Inteligente,CLI-027,São Paulo,site,1,218.00, Concluido 
+PED-1275,2025-07-27,Fechadura Digital Biométrica,Casa Inteligente,CLI-303,São Paulo,site,3,829.90,CONCLUIDO
+PED-1276,2025-07-31,Kit Limpeza Eletrônicos,Utilidades,CLI-186,São Paulo,loja física,3,49.47,Concluido
+PED-1277,2025-07-29,Câmera Interna Full HD,Casa Inteligente,CLI-075,Belo Horizonte,loja física,2,194.90,cancelado
+PED-1278,2025-11-22,Kit Limpeza Eletrônicos,Utilidades,CLI-268,São Paulo,site,2,47.70,CONCLUIDO
+PED-1279,2025-11-09,SSD NVMe 1TB,Eletrônicos,CLI-111,Recife,loja física,1,420.00,CONCLUIDO
+PED-1280,2025-08-18,Garrafa Térmica Inox 750ml,Utilidades,CLI-044,São Paulo,site,5,126.99,Cancelado
+PED-1281,2025-02-21,Webcam Full HD 1080p,Acessórios,CLI-035,Belo Horizonte,site,5,189.99, Concluido 
+PED-1282,2025-12-07,Mesa para Home Office 140cm,Móveis,CLI-185,Rio de Janeiro,aplicativo,1,862.99,Concluido
+PED-1283,2025-11-01,Kit Limpeza Eletrônicos,Utilidades,CLI-294,São Paulo,aplicativo,3,62.00,CONCLUIDO
+PED-1284,2025-08-16,Tomada Inteligente,Casa Inteligente,CLI-159,Rio de Janeiro,site,4,75.90, Concluido 
+PED-1285,2025-12-20,Câmera Interna Full HD,Casa Inteligente,CLI-218,Porto Alegre,site,1,278.99,CONCLUIDO
+PED-1286,2025-12-25,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-145,São Paulo,aplicativo,2,1307.99, Concluido 
+PED-1287,2025-09-16,Carregador GaN 65W,Acessórios,CLI-204,Salvador,site,5,201.90,Concluido
+PED-1288,2025-04-02,SSD NVMe 1TB,Eletrônicos,CLI-004,São Paulo,marketplace,1,474.90,concluido
+PED-1289,2025-12-28,Estante Modular 4 Prateleiras,Móveis,CLI-088,São Paulo,site,1,505.90,CONCLUIDO
+PED-1290,2025-02-26,Mesa para Home Office 140cm,Móveis,CLI-004,Porto Alegre,site,1,789.99,concluido
+PED-1291,2025-09-05,Garrafa Térmica Inox 750ml,Utilidades,CLI-171,Porto Alegre,loja física,1,82.00,CANCELADO
+PED-1292,2025-10-14,Mochila Urban Impermeável,Utilidades,CLI-003,Campinas,site,3,277.90,CANCELADO
+PED-1293,2025-12-25,Kit Limpeza Eletrônicos,Utilidades,CLI-054,Recife,site,1,61.00,CONCLUIDO
+PED-1294,2025-11-18,Suporte para Notebook Alumínio,Utilidades,CLI-284,Recife,marketplace,4,93.90,CONCLUIDO
+PED-1295,2025-02-11,Cadeira Ergonômica Mesh,Móveis,CLI-040,São Paulo,site,3,1337.00, Concluido 
+PED-1296,2025-06-04,Teclado Mecânico Compacto,Acessórios,CLI-039,Curitiba,marketplace,4,401.00,concluido
+PED-1297,2025-09-01,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-090,Salvador,site,2,1173.99,CONCLUIDO
+PED-1298,2025-08-24,Kit Limpeza Eletrônicos,Utilidades,CLI-206,São Paulo,marketplace,1,48.25,CANCELADO
+PED-1299,2025-06-19,SSD NVMe 1TB,Eletrônicos,CLI-074,Curitiba,site,2,412.99,Concluido
+PED-1300,2025-06-07,Organizador de Cabos Mesa,Utilidades,CLI-192,Brasília,marketplace,4,62.99,CONCLUIDO
+PED-1301,2025-10-24,Mouse Ergonômico sem Fio,Acessórios,CLI-008,Rio de Janeiro,loja física,1,133.00,Concluido
+PED-1302,2025-06-11,"Monitor Ultrawide 29""",Eletrônicos,CLI-028,São Paulo,aplicativo,2,1460.99,cancelado
+PED-1303,2025-07-07,Garrafa Térmica Inox 750ml,Utilidades,CLI-244,São Paulo,marketplace,1,138.90,concluido
+PED-1304,2025-01-15,Mesa para Home Office 140cm,Móveis,CLI-020,Salvador,aplicativo,2,795.90,concluido
+PED-1305,2025-03-25,Mouse Ergonômico sem Fio,Acessórios,CLI-002,Salvador,marketplace,3,161.90,CANCELADO
+PED-1306,2025-12-09,Tomada Inteligente,Casa Inteligente,CLI-020,São Paulo,loja física,1,92.99, Concluido 
+PED-1307,2025-02-24,SSD NVMe 1TB,Eletrônicos,CLI-063,São Paulo,site,3,445.99,Concluido
+PED-1308,2025-04-10,Webcam Full HD 1080p,Acessórios,CLI-036,São Paulo,loja física,5,252.00,cancelado
+PED-1309,2025-12-01,Kit Limpeza Eletrônicos,Utilidades,CLI-018,São Paulo,aplicativo,3,67.99, Concluido 
+PED-1310,2025-10-14,Fechadura Digital Biométrica,Casa Inteligente,CLI-036,Porto Alegre,marketplace,3,550.00,concluido
+PED-1311,2025-05-28,Estante Modular 4 Prateleiras,Móveis,CLI-055,Belo Horizonte,site,1,372.90,Concluido
+PED-1312,2025-04-28,Caixa de Som Bluetooth,Eletrônicos,CLI-005,Belo Horizonte,marketplace,2,192.00,Cancelado
+PED-1313,2025-04-04,Caixa de Som Bluetooth,Eletrônicos,CLI-004,São Paulo,marketplace,1,251.00,Concluido
+PED-1314,2025-09-03,Assistente de Voz Mini,Casa Inteligente,CLI-219,Porto Alegre,marketplace,3,365.00,Cancelado
+PED-1315,2025-12-16,Cadeira Ergonômica Mesh,Móveis,CLI-224,São Paulo,marketplace,1,1085.90,CONCLUIDO
+PED-1316,2025-10-30,Caixa de Som Bluetooth,Eletrônicos,CLI-060,Belo Horizonte,aplicativo,1,222.99, Concluido 
+PED-1317,2025-04-02,Caixa de Som Bluetooth,Eletrônicos,CLI-186,São Paulo,site,1,192.90,Concluido
+PED-1318,2025-06-25,Hub USB-C 7 em 1,Acessórios,CLI-256,Rio de Janeiro,aplicativo,1,172.00,Cancelado
+PED-1319,2025-08-22,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-237,Belo Horizonte,site,1,1288.00,cancelado
+PED-1320,2025-04-17,SSD NVMe 1TB,Eletrônicos,CLI-178,Recife,marketplace,3,398.00,Concluido
+PED-1321,2025-12-14,Carregador GaN 65W,Acessórios,CLI-022,Porto Alegre,marketplace,2,218.90,Cancelado
+PED-1322,2025-12-28,Teclado Mecânico Compacto,Acessórios,CLI-127,Porto Alegre,site,1,283.90, Concluido 
+PED-1323,2025-01-06,Cadeira Ergonômica Mesh,Móveis,CLI-112,São Paulo,site,2,1135.90,Concluido
+PED-1324,2025-05-18,Carregador GaN 65W,Acessórios,CLI-011,Rio de Janeiro,marketplace,4,183.00,CONCLUIDO
+PED-1325,2025-10-03,SSD NVMe 1TB,Eletrônicos,CLI-105,Curitiba,site,2,524.00,Cancelado
+PED-1326,2025-01-25,Webcam Full HD 1080p,Acessórios,CLI-002,São Paulo,aplicativo,1,220.99,concluido
+PED-1327,2025-02-07,Mochila Urban Impermeável,Utilidades,CLI-094,Porto Alegre,marketplace,4,179.00,CONCLUIDO
+PED-1328,2025-10-12,Teclado Mecânico Compacto,Acessórios,CLI-049,Brasília,aplicativo,2,383.99,CONCLUIDO
+PED-1329,2025-09-19,Fechadura Digital Biométrica,Casa Inteligente,CLI-113,Rio de Janeiro,marketplace,3,641.00,Concluido
+PED-1330,2025-01-14,Headset Wireless Pro,Eletrônicos,CLI-090,São Paulo,site,2,440.00, Concluido 
+PED-1331,2025-08-13,Organizador de Cabos Mesa,Utilidades,CLI-065,São Paulo,marketplace,4,67.90,CANCELADO
+PED-1332,2025-11-13,Webcam Full HD 1080p,Acessórios,CLI-185,Curitiba,site,2,210.00,Concluido
+PED-1333,2025-11-01,Tomada Inteligente,Casa Inteligente,CLI-204,Salvador,loja física,4,90.99,concluido
+PED-1334,2025-11-09,Mouse Ergonômico sem Fio,Acessórios,CLI-233,São Paulo,marketplace,2,126.90,CONCLUIDO
+PED-1335,2025-07-30,Headset Wireless Pro,Eletrônicos,CLI-036,São Paulo,aplicativo,1,523.99, cancelado 
+PED-1336,2025-10-20,Hub USB-C 7 em 1,Acessórios,CLI-163,Salvador,marketplace,3,176.00,Concluido
+PED-1337,2025-10-05,Estante Modular 4 Prateleiras,Móveis,CLI-062,Salvador,marketplace,1,447.00, cancelado 
+PED-1338,2025-12-21,Fechadura Digital Biométrica,Casa Inteligente,CLI-068,Rio de Janeiro,aplicativo,3,578.00,concluido
+PED-1339,2025-05-22,Mochila Urban Impermeável,Utilidades,CLI-025,São Paulo,loja física,3,190.00,concluido
+PED-1340,2025-08-31,Suporte Articulado para Monitor,Móveis,CLI-223,Belo Horizonte,loja física,2,225.90,concluido
+PED-1341,2025-11-09,Estante Modular 4 Prateleiras,Móveis,CLI-054,Campinas,marketplace,2,407.99,Concluido
+PED-1342,2025-04-30,Headset Wireless Pro,Eletrônicos,CLI-030,Campinas,aplicativo,1,356.99,concluido
+PED-1343,2025-11-26,Carregador GaN 65W,Acessórios,CLI-012,São Paulo,marketplace,2,165.99,Cancelado
+PED-1344,2025-09-21,Cadeira Ergonômica Mesh,Móveis,CLI-164,Belo Horizonte,site,1,1126.99,Concluido
+PED-1345,2025-12-20,Mochila Urban Impermeável,Utilidades,CLI-199,Belo Horizonte,loja física,5,266.00,CONCLUIDO
+PED-1346,2025-01-06,Caixa de Som Bluetooth,Eletrônicos,CLI-028,São Paulo,aplicativo,2,310.99,CONCLUIDO
+PED-1347,2025-04-13,Câmera Interna Full HD,Casa Inteligente,CLI-054,Brasília,marketplace,3,202.00,CONCLUIDO
+PED-1348,2025-11-22,Kit Limpeza Eletrônicos,Utilidades,CLI-029,Rio de Janeiro,aplicativo,1,44.09,CONCLUIDO
+PED-1349,2025-02-10,Headset Wireless Pro,Eletrônicos,CLI-031,Rio de Janeiro,marketplace,3,458.00,concluido
+PED-1350,2025-09-17,Hub USB-C 7 em 1,Acessórios,CLI-018,São Paulo,site,2,169.99,Cancelado
+PED-1351,2025-03-18,Headset Wireless Pro,Eletrônicos,CLI-073,Salvador,aplicativo,2,517.99,concluido
+PED-1352,2025-08-04,Estante Modular 4 Prateleiras,Móveis,CLI-014,São Paulo,aplicativo,1,406.90,CONCLUIDO
+PED-1353,2025-06-13,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-258,São Paulo,loja física,1,1448.00,Concluido
+PED-1354,2025-11-09,SSD NVMe 1TB,Eletrônicos,CLI-264,Rio de Janeiro,aplicativo,1,392.99,Concluido
+PED-1355,2025-11-21,Caixa de Som Bluetooth,Eletrônicos,CLI-267,Curitiba,loja física,3,205.99, Concluido 
+PED-1356,2025-11-15,Luminária Smart Wi-Fi,Casa Inteligente,CLI-207,Rio de Janeiro,site,4,141.90,CONCLUIDO
+PED-1357,2025-09-04,Kit Limpeza Eletrônicos,Utilidades,CLI-006,Brasília,marketplace,3,44.68,concluido
+PED-1358,2025-11-10,Teclado Mecânico Compacto,Acessórios,CLI-124,Fortaleza,aplicativo,2,336.99,CONCLUIDO
+PED-1359,2025-11-19,Tomada Inteligente,Casa Inteligente,CLI-220,Recife,aplicativo,4,90.99, Concluido 
+PED-1360,2025-02-17,Carregador GaN 65W,Acessórios,CLI-045,Curitiba,marketplace,2,199.99, Concluido 
+PED-1361,2025-11-29,Suporte para Notebook Alumínio,Utilidades,CLI-049,Curitiba,loja física,1,100.99,cancelado
+PED-1362,2025-11-14,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-072,Curitiba,loja física,1,1142.00,Concluido
+PED-1363,2025-12-01,Suporte Articulado para Monitor,Móveis,CLI-149,São Paulo,site,1,198.99, cancelado 
+PED-1364,2025-09-29,Suporte para Notebook Alumínio,Utilidades,CLI-293,São Paulo,loja física,3,126.00,concluido
+PED-1365,2025-12-29,Garrafa Térmica Inox 750ml,Utilidades,CLI-170,Curitiba,marketplace,2,129.90,CONCLUIDO
+PED-1366,2025-07-09,Suporte para Notebook Alumínio,Utilidades,CLI-011,Curitiba,marketplace,2,118.90,Concluido
+PED-1367,2025-09-22,Mouse Ergonômico sem Fio,Acessórios,CLI-257,Salvador,aplicativo,2,121.90,CONCLUIDO
+PED-1368,2025-08-08,Luminária Smart Wi-Fi,Casa Inteligente,CLI-129,Salvador,aplicativo,1,155.00, Concluido 
+PED-1369,2025-01-22,Mochila Urban Impermeável,Utilidades,CLI-242,Belo Horizonte,marketplace,4,261.00,Concluido
+PED-1370,2025-02-07,"Monitor Ultrawide 29""",Eletrônicos,CLI-223,Rio de Janeiro,loja física,3,1246.90,CONCLUIDO
+PED-1371,2025-02-21,"Monitor Ultrawide 29""",Eletrônicos,CLI-136,Porto Alegre,site,1,1349.00,concluido
+PED-1372,2025-01-12,Mesa para Home Office 140cm,Móveis,CLI-030,Rio de Janeiro,site,1,948.90,Concluido
+PED-1373,2025-12-24,Webcam Full HD 1080p,Acessórios,CLI-071,Recife,aplicativo,3,212.00, Concluido 
+PED-1374,2025-12-30,Assistente de Voz Mini,Casa Inteligente,CLI-005,São Paulo,aplicativo,3,353.99, Concluido 
+PED-1375,2025-01-07,Estante Modular 4 Prateleiras,Móveis,CLI-027,Belo Horizonte,site,1,355.99,concluido
+PED-1376,2025-02-18,Garrafa Térmica Inox 750ml,Utilidades,CLI-280,Belo Horizonte,site,5,122.00, Concluido 
+PED-1377,2025-04-14,Mochila Urban Impermeável,Utilidades,CLI-034,Belo Horizonte,aplicativo,1,178.00,cancelado
+PED-1378,2025-07-29,Carregador GaN 65W,Acessórios,CLI-159,Rio de Janeiro,site,1,218.90,Cancelado
+PED-1379,2025-08-27,Kit Limpeza Eletrônicos,Utilidades,CLI-011,Rio de Janeiro,loja física,1,51.00,concluido
+PED-1380,2025-12-29,Headset Wireless Pro,Eletrônicos,CLI-088,Porto Alegre,aplicativo,1,499.90,CONCLUIDO
+PED-1381,2025-12-19,"Monitor Ultrawide 29""",Eletrônicos,CLI-111,São Paulo,marketplace,1,1533.99, cancelado 
+PED-1382,2025-11-22,Organizador de Cabos Mesa,Utilidades,CLI-136,São Paulo,marketplace,4,58.99, Concluido 
+PED-1383,2025-08-11,Kit Limpeza Eletrônicos,Utilidades,CLI-073,Rio de Janeiro,marketplace,2,48.41,Concluido
+PED-1384,2025-06-30,Suporte Articulado para Monitor,Móveis,CLI-317,Belo Horizonte,aplicativo,1,274.99, Concluido 
+PED-1385,2025-11-01,Suporte para Notebook Alumínio,Utilidades,CLI-062,São Paulo,marketplace,1,152.99,Concluido
+PED-1386,2025-02-13,Suporte para Notebook Alumínio,Utilidades,CLI-164,Brasília,site,2,105.90,Concluido
+PED-1387,2025-08-25,Mochila Urban Impermeável,Utilidades,CLI-285,São Paulo,marketplace,2,245.90,CONCLUIDO
+PED-1388,2025-04-20,Câmera Interna Full HD,Casa Inteligente,CLI-137,Rio de Janeiro,marketplace,1,272.00,concluido
+PED-1389,2025-09-18,"Monitor Ultrawide 29""",Eletrônicos,CLI-080,Brasília,aplicativo,1,1540.00,Concluido
+PED-1390,2025-09-10,Suporte para Notebook Alumínio,Utilidades,CLI-057,Curitiba,marketplace,5,110.99,CONCLUIDO
+PED-1391,2025-04-18,Cadeira Ergonômica Mesh,Móveis,CLI-071,Rio de Janeiro,site,2,1217.90,Cancelado
+PED-1392,2025-12-03,Cadeira Ergonômica Mesh,Móveis,CLI-181,Brasília,marketplace,1,1360.90,CONCLUIDO
+PED-1393,2025-07-23,Carregador GaN 65W,Acessórios,CLI-238,Porto Alegre,site,2,151.99, Concluido 
+PED-1394,2025-06-06,"Monitor Ultrawide 29""",Eletrônicos,CLI-165,Porto Alegre,marketplace,2,1516.99,CONCLUIDO
+PED-1395,2025-10-19,Garrafa Térmica Inox 750ml,Utilidades,CLI-004,Brasília,site,4,125.90,concluido
+PED-1396,2025-07-13,Headset Wireless Pro,Eletrônicos,CLI-026,Rio de Janeiro,aplicativo,1,503.90, Concluido 
+PED-1397,2025-11-27,Mouse Ergonômico sem Fio,Acessórios,CLI-249,Recife,site,5,188.99,concluido
+PED-1398,2025-03-25,Mochila Urban Impermeável,Utilidades,CLI-055,Campinas,marketplace,5,207.00,concluido
+PED-1399,2025-11-08,Tomada Inteligente,Casa Inteligente,CLI-056,Curitiba,aplicativo,1,118.00,Concluido
+PED-1400,2025-01-21,Kit Limpeza Eletrônicos,Utilidades,CLI-096,Rio de Janeiro,marketplace,4,43.62,concluido
+PED-1401,2025-11-08,Assistente de Voz Mini,Casa Inteligente,CLI-001,Rio de Janeiro,marketplace,4,291.90,concluido
+PED-1402,2025-03-07,Kit Limpeza Eletrônicos,Utilidades,CLI-106,Brasília,marketplace,1,42.51, Concluido 
+PED-1403,2025-07-11,Headset Wireless Pro,Eletrônicos,CLI-230,São Paulo,site,1,387.90,CANCELADO
+PED-1404,2025-04-14,Mouse Ergonômico sem Fio,Acessórios,CLI-084,Rio de Janeiro,site,3,201.90,CONCLUIDO
+PED-1405,2025-12-26,Suporte para Notebook Alumínio,Utilidades,CLI-010,Salvador,site,2,138.99,concluido
+PED-1406,2025-09-27,Teclado Mecânico Compacto,Acessórios,CLI-016,Belo Horizonte,site,1,368.99,CONCLUIDO
+PED-1407,2025-12-18,Kit Limpeza Eletrônicos,Utilidades,CLI-221,Porto Alegre,marketplace,1,59.90,Concluido
+PED-1408,2025-05-06,Assistente de Voz Mini,Casa Inteligente,CLI-017,Brasília,marketplace,5,315.90,concluido
+PED-1409,2025-12-26,Garrafa Térmica Inox 750ml,Utilidades,CLI-249,Salvador,aplicativo,1,112.90, Concluido 
+PED-1410,2025-12-01,Webcam Full HD 1080p,Acessórios,CLI-017,Porto Alegre,loja física,1,275.00, Concluido 
+PED-1411,2025-02-08,Garrafa Térmica Inox 750ml,Utilidades,CLI-016,Recife,loja física,4,118.99,Concluido
+PED-1412,2025-01-07,Garrafa Térmica Inox 750ml,Utilidades,CLI-146,Belo Horizonte,aplicativo,3,84.00, Concluido 
+PED-1413,2025-08-23,Fechadura Digital Biométrica,Casa Inteligente,CLI-097,Belo Horizonte,aplicativo,5,847.99, Concluido 
+PED-1414,2025-09-05,SSD NVMe 1TB,Eletrônicos,CLI-192,São Paulo,aplicativo,4,532.90,concluido
+PED-1415,2025-10-26,Estante Modular 4 Prateleiras,Móveis,CLI-224,Salvador,site,1,419.00,Concluido
+PED-1416,2025-09-02,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-065,São Paulo,site,1,1450.99,CANCELADO
+PED-1417,2025-08-25,Tomada Inteligente,Casa Inteligente,CLI-091,Belo Horizonte,site,2,80.99,CONCLUIDO
+PED-1418,2025-08-09,Estante Modular 4 Prateleiras,Móveis,CLI-095,Rio de Janeiro,loja física,3,465.90,concluido
+PED-1419,2025-12-18,Assistente de Voz Mini,Casa Inteligente,CLI-034,São Paulo,site,4,261.99, Concluido 
+PED-1420,2025-04-26,Cadeira Ergonômica Mesh,Móveis,CLI-180,São Paulo,marketplace,1,1187.00,Cancelado
+PED-1421,2025-10-29,"Monitor Ultrawide 29""",Eletrônicos,CLI-022,São Paulo,marketplace,1,1330.00,Cancelado
+PED-1422,2025-04-06,Mochila Urban Impermeável,Utilidades,CLI-052,Rio de Janeiro,loja física,4,240.00,Concluido
+PED-1423,2025-06-16,Kit Limpeza Eletrônicos,Utilidades,CLI-183,Belo Horizonte,aplicativo,2,47.01,concluido
+PED-1424,data-invalida,SSD NVMe 1TB,Eletrônicos,CLI-222,Salvador,marketplace,2,429.00,concluido
+PED-1425,2025-08-15,SSD NVMe 1TB,Eletrônicos,CLI-008,São Paulo,site,3,482.99,Concluido
+PED-1426,2025-10-27,Carregador GaN 65W,Acessórios,CLI-052,Curitiba,marketplace,5,212.99, cancelado 
+PED-1427,2025-03-12,Tomada Inteligente,Casa Inteligente,CLI-070,Porto Alegre,loja física,2,71.99,CONCLUIDO
+PED-1428,2025-08-17,"Monitor Ultrawide 29""",Eletrônicos,CLI-247,Belo Horizonte,aplicativo,2,1306.99, Concluido 
+PED-1429,2025-12-26,Estante Modular 4 Prateleiras,Móveis,CLI-234,Salvador,loja física,2,510.90, Concluido 
+PED-1430,2025-11-28,Headset Wireless Pro,Eletrônicos,CLI-214,Rio de Janeiro,marketplace,1,525.00,CONCLUIDO
+PED-1431,2025-01-05,Suporte para Notebook Alumínio,Utilidades,CLI-150,São Paulo,loja física,5,150.99,CONCLUIDO
+PED-1432,2025-01-27,Cadeira Ergonômica Mesh,Móveis,CLI-026,São Paulo,marketplace,1,855.00,Concluido
+PED-1433,2025-06-21,Caixa de Som Bluetooth,Eletrônicos,CLI-019,São Paulo,site,1,259.99,Concluido
+PED-1434,2025-09-24,Suporte Articulado para Monitor,Móveis,CLI-162,São Paulo,marketplace,1,229.99,cancelado
+PED-1435,2025-10-22,Mochila Urban Impermeável,Utilidades,CLI-191,Belo Horizonte,marketplace,1,183.99,Cancelado
+PED-1436,2025-05-18,Suporte para Notebook Alumínio,Utilidades,CLI-002,São Paulo,aplicativo,3,92.99, Concluido 
+PED-1437,2025-05-26,Assistente de Voz Mini,Casa Inteligente,CLI-119,Rio de Janeiro,marketplace,5,263.90,cancelado
+PED-1438,2025-06-01,Kit Limpeza Eletrônicos,Utilidades,CLI-236,Curitiba,aplicativo,2,63.00,CANCELADO
+PED-1439,2025-11-07,Organizador de Cabos Mesa,Utilidades,CLI-179,Curitiba,marketplace,3,91.00,CONCLUIDO
+PED-1440,data-invalida,Teclado Mecânico Compacto,Acessórios,CLI-077,Rio de Janeiro,site,2,381.00,CONCLUIDO
+PED-1441,2025-12-25,Tomada Inteligente,Casa Inteligente,CLI-020,São Paulo,marketplace,1,80.00,CONCLUIDO
+PED-1442,2025-01-20,Caixa de Som Bluetooth,Eletrônicos,CLI-141,Belo Horizonte,aplicativo,1,212.00,concluido
+PED-1443,2025-08-31,Assistente de Voz Mini,Casa Inteligente,CLI-266,Rio de Janeiro,site,4,252.00,CANCELADO
+PED-1444,2025-04-04,Mochila Urban Impermeável,Utilidades,CLI-002,Rio de Janeiro,loja física,5,194.99,CONCLUIDO
+PED-1445,2025-07-22,Hub USB-C 7 em 1,Acessórios,CLI-206,Rio de Janeiro,site,4,186.90,concluido
+PED-1446,2025-07-01,Garrafa Térmica Inox 750ml,Utilidades,CLI-013,Curitiba,aplicativo,4,108.00,CANCELADO
+PED-1447,2025-02-13,Teclado Mecânico Compacto,Acessórios,CLI-041,Fortaleza,marketplace,2,285.99,Concluido
+PED-1448,2025-02-19,"Monitor Ultrawide 29""",Eletrônicos,CLI-003,Brasília,loja física,2,1406.99, Concluido 
+PED-1449,2025-01-23,Mouse Ergonômico sem Fio,Acessórios,CLI-032,São Paulo,site,4,170.90,Concluido
+PED-1450,2025-03-23,Assistente de Voz Mini,Casa Inteligente,CLI-026,São Paulo,marketplace,2,373.90, Concluido 
+PED-1451,2025-07-07,Garrafa Térmica Inox 750ml,Utilidades,CLI-014,São Paulo,site,3,106.99,concluido
+PED-1452,2025-12-27,Suporte para Notebook Alumínio,Utilidades,CLI-081,Rio de Janeiro,aplicativo,1,132.00, Concluido 
+PED-1453,2025-01-02,Carregador GaN 65W,Acessórios,CLI-309,Rio de Janeiro,marketplace,2,159.00, Concluido 
+PED-1454,2025-07-16,Assistente de Voz Mini,Casa Inteligente,CLI-159,São Paulo,site,1,253.00,CONCLUIDO
+PED-1455,2025-08-11,Mesa para Home Office 140cm,Móveis,CLI-036,Campinas,site,2,817.99,CANCELADO
+PED-1456,2025-09-20,Caixa de Som Bluetooth,Eletrônicos,CLI-227,Fortaleza,marketplace,2,275.00,concluido
+PED-1457,2025-10-27,Suporte para Notebook Alumínio,Utilidades,CLI-075,Curitiba,aplicativo,1,135.00, Concluido 
+PED-1458,2025-07-19,Mochila Urban Impermeável,Utilidades,CLI-039,São Paulo,site,2,186.90,CONCLUIDO
+PED-1459,2025-12-15,Caixa de Som Bluetooth,Eletrônicos,CLI-220,São Paulo,aplicativo,1,283.99,CONCLUIDO
+PED-1460,2025-11-18,Suporte para Notebook Alumínio,Utilidades,CLI-238,São Paulo,marketplace,4,91.90, cancelado 
+PED-1461,2025-11-29,Cadeira Ergonômica Mesh,Móveis,CLI-285,Fortaleza,aplicativo,1,1178.99,CONCLUIDO
+PED-1462,2025-12-24,Suporte Articulado para Monitor,Móveis,CLI-234,Belo Horizonte,marketplace,1,288.00, cancelado 
+PED-1463,2025-12-10,Cadeira Ergonômica Mesh,Móveis,CLI-111,São Paulo,site,3,1289.00, Concluido 
+PED-1464,2025-12-12,Kit Limpeza Eletrônicos,Utilidades,CLI-081,São Paulo,site,4,57.00, Concluido 
+PED-1465,2025-11-06,Luminária Smart Wi-Fi,Casa Inteligente,CLI-237,Rio de Janeiro,site,3,171.90,CONCLUIDO
+PED-1466,2025-11-20,"Monitor Ultrawide 29""",Eletrônicos,CLI-160,Curitiba,marketplace,1,1573.99,concluido
+PED-1467,2025-04-04,Suporte Articulado para Monitor,Móveis,CLI-038,Porto Alegre,aplicativo,1,259.00,concluido
+PED-1468,2025-07-22,Luminária Smart Wi-Fi,Casa Inteligente,CLI-263,Brasília,marketplace,2,179.99,Concluido
+PED-1469,2025-03-21,Luminária Smart Wi-Fi,Casa Inteligente,CLI-005,Curitiba,marketplace,3,207.90, Concluido 
+PED-1470,2025-01-15,Organizador de Cabos Mesa,Utilidades,CLI-103,São Paulo,marketplace,1,69.00, Concluido 
+PED-1471,2025-11-14,Câmera Interna Full HD,Casa Inteligente,CLI-041,Curitiba,site,5,205.90,Concluido
+PED-1472,2025-09-29,Suporte para Notebook Alumínio,Utilidades,CLI-080,Campinas,marketplace,1,108.90,Concluido
+PED-1473,2025-09-03,Kit Limpeza Eletrônicos,Utilidades,CLI-010,São Paulo,loja física,1,55.99,cancelado
+PED-1474,2025-12-28,Suporte para Notebook Alumínio,Utilidades,CLI-028,Rio de Janeiro,site,2,114.99,Concluido
+PED-1475,2025-05-17,Luminária Smart Wi-Fi,Casa Inteligente,CLI-011,Rio de Janeiro,aplicativo,1,164.00,CANCELADO
+PED-1476,2025-09-14,Headset Wireless Pro,Eletrônicos,CLI-050,São Paulo,site,1,484.90,cancelado
+PED-1477,2025-12-30,Caixa de Som Bluetooth,Eletrônicos,CLI-193,Salvador,site,1,248.00, Concluido 
+PED-1478,2025-11-15,Carregador GaN 65W,Acessórios,CLI-232,São Paulo,site,2,190.99,CONCLUIDO
+PED-1479,2025-09-09,Luminária Smart Wi-Fi,Casa Inteligente,CLI-115,Curitiba,marketplace,4,208.90, Concluido 
+PED-1480,2025-12-13,Assistente de Voz Mini,Casa Inteligente,CLI-122,Brasília,loja física,2,301.99,concluido
+PED-1481,2025-10-22,Webcam Full HD 1080p,Acessórios,CLI-023,Porto Alegre,aplicativo,5,258.00,Cancelado
+PED-1482,2025-07-14,Câmera Interna Full HD,Casa Inteligente,CLI-165,São Paulo,aplicativo,2,287.00,CONCLUIDO
+PED-1483,2025-02-19,Suporte Articulado para Monitor,Móveis,CLI-038,Rio de Janeiro,site,1,204.90,Concluido
+PED-1484,2025-05-19,Caixa de Som Bluetooth,Eletrônicos,CLI-036,São Paulo,loja física,4,281.99,Concluido
+PED-1485,2025-07-14,Estante Modular 4 Prateleiras,Móveis,CLI-006,Salvador,site,1,538.99, Concluido 
+PED-1486,2025-05-29,Garrafa Térmica Inox 750ml,Utilidades,CLI-003,Belo Horizonte,loja física,3,98.90, Concluido 
+PED-1487,2025-04-26,Suporte para Notebook Alumínio,Utilidades,CLI-063,Porto Alegre,loja física,4,144.99,Cancelado
+PED-1488,2025-02-21,Suporte para Notebook Alumínio,Utilidades,CLI-054,Curitiba,site,1,143.90,CONCLUIDO
+PED-1489,2025-05-31,Suporte Articulado para Monitor,Móveis,CLI-199,Belo Horizonte,loja física,1,199.00,Cancelado
+PED-1490,2025-01-03,Estante Modular 4 Prateleiras,Móveis,CLI-023,Brasília,site,1,446.90, Concluido 
+PED-1491,2025-12-01,Kit Limpeza Eletrônicos,Utilidades,CLI-198,Campinas,site,2,68.90, Concluido 
+PED-1492,2025-04-03,Hub USB-C 7 em 1,Acessórios,CLI-022,Curitiba,loja física,2,198.90,Concluido
+PED-1493,2025-11-28,Cadeira Ergonômica Mesh,Móveis,CLI-021,Porto Alegre,site,2,1358.90, Concluido 
+PED-1494,2025-05-14,Mochila Urban Impermeável,Utilidades,CLI-057,Curitiba,marketplace,3,192.90, Concluido 
+PED-1495,2025-12-06,Caixa de Som Bluetooth,Eletrônicos,CLI-049,São Paulo,marketplace,2,238.99,CANCELADO
+PED-1496,2025-04-21,Webcam Full HD 1080p,Acessórios,CLI-062,Brasília,site,1,209.90, cancelado 
+PED-1497,2025-05-18,"Monitor Ultrawide 29""",Eletrônicos,CLI-139,Salvador,loja física,2,1244.00, cancelado 
+PED-1498,2025-09-21,Teclado Mecânico Compacto,Acessórios,CLI-149,Salvador,marketplace,1,326.90,Concluido
+PED-1499,2025-12-12,Kit Limpeza Eletrônicos,Utilidades,CLI-178,Brasília,site,4,58.99,cancelado
+PED-1500,2025-01-20,Hub USB-C 7 em 1,Acessórios,CLI-317,Campinas,site,2,246.00,Concluido
+PED-1501,2025-11-01,Garrafa Térmica Inox 750ml,Utilidades,CLI-004,Fortaleza,aplicativo,3,117.00,Concluido
+PED-1502,2025-08-03,"Monitor Ultrawide 29""",Eletrônicos,CLI-237,Rio de Janeiro,site,1,1485.90,concluido
+PED-1503,2025-11-29,Garrafa Térmica Inox 750ml,Utilidades,CLI-061,São Paulo,marketplace,1,95.90,Cancelado
+PED-1504,2025-04-20,Cadeira Ergonômica Mesh,Móveis,CLI-015,Curitiba,loja física,1,809.99,concluido
+PED-1505,2025-12-17,Assistente de Voz Mini,Casa Inteligente,CLI-104,São Paulo,loja física,3,345.99, Concluido 
+PED-1506,2025-02-27,Headset Wireless Pro,Eletrônicos,CLI-084,São Paulo,marketplace,1,436.99, cancelado 
+PED-1507,2025-04-29,Caixa de Som Bluetooth,Eletrônicos,CLI-027,Curitiba,site,1,265.90,Concluido
+PED-1508,2025-12-22,Mouse Ergonômico sem Fio,Acessórios,CLI-116,São Paulo,loja física,1,176.00,cancelado
+PED-1509,2025-10-18,Suporte para Notebook Alumínio,Utilidades,CLI-278,São Paulo,site,4,158.99,CONCLUIDO
+PED-1510,2025-07-13,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-014,Fortaleza,marketplace,2,1169.00, cancelado 
+PED-1511,2025-11-07,Suporte Articulado para Monitor,Móveis,CLI-064,Porto Alegre,site,2,265.00,cancelado
+PED-1512,2025-08-25,Caixa de Som Bluetooth,Eletrônicos,CLI-005,Belo Horizonte,marketplace,2,230.90,CONCLUIDO
+PED-1513,2025-11-26,Suporte para Notebook Alumínio,Utilidades,CLI-011,São Paulo,aplicativo,5,103.90,concluido
+PED-1514,2025-12-31,Hub USB-C 7 em 1,Acessórios,CLI-190,Rio de Janeiro,aplicativo,2,241.00,concluido
+PED-1515,2025-02-01,Mochila Urban Impermeável,Utilidades,CLI-268,Rio de Janeiro,marketplace,4,217.99,concluido
+PED-1516,2025-02-20,Mesa para Home Office 140cm,Móveis,CLI-225,Fortaleza,site,1,994.00,concluido
+PED-1517,2025-06-07,Caixa de Som Bluetooth,Eletrônicos,CLI-045,São Paulo,marketplace,2,192.99, Concluido 
+PED-1518,2025-08-18,Mouse Ergonômico sem Fio,Acessórios,CLI-118,Recife,marketplace,2,158.90,Concluido
+PED-1519,2025-11-14,Organizador de Cabos Mesa,Utilidades,CLI-023,Belo Horizonte,site,2,88.00,concluido
+PED-1520,2025-07-23,Assistente de Voz Mini,Casa Inteligente,CLI-200,Rio de Janeiro,aplicativo,3,280.00,Concluido
+PED-1521,2025-11-29,Mouse Ergonômico sem Fio,Acessórios,CLI-123,Fortaleza,loja física,4,157.90,CONCLUIDO
+PED-1522,2025-05-03,Assistente de Voz Mini,Casa Inteligente,CLI-161,São Paulo,site,3,290.00, Concluido 
+PED-1523,2025-02-23,Cadeira Ergonômica Mesh,Móveis,CLI-131,Fortaleza,marketplace,1,1124.99,concluido
+PED-1524,2025-11-29,SSD NVMe 1TB,Eletrônicos,CLI-318,Recife,aplicativo,1,436.99,cancelado
+PED-1525,2025-07-27,Mochila Urban Impermeável,Utilidades,CLI-005,Belo Horizonte,marketplace,1,260.90,concluido
+PED-1526,2025-10-01,Mouse Ergonômico sem Fio,Acessórios,CLI-286,São Paulo,aplicativo,1,204.90,CONCLUIDO
+PED-1527,2025-11-09,Estante Modular 4 Prateleiras,Móveis,CLI-239,Belo Horizonte,site,1,448.00,Concluido
+PED-1528,2025-07-21,Webcam Full HD 1080p,Acessórios,CLI-290,Porto Alegre,site,3,267.90,cancelado
+PED-1529,2025-01-03,Mesa para Home Office 140cm,Móveis,CLI-007,Rio de Janeiro,marketplace,2,635.90,CANCELADO
+PED-1530,2025-11-29,Mochila Urban Impermeável,Utilidades,CLI-220,Campinas,aplicativo,2,182.90,Concluido
+PED-1531,2025-01-19,Luminária Smart Wi-Fi,Casa Inteligente,CLI-017,São Paulo,marketplace,4,204.00, Concluido 
+PED-1532,2025-11-19,Teclado Mecânico Compacto,Acessórios,CLI-210,Curitiba,site,1,250.90,CONCLUIDO
+PED-1533,data-invalida,Suporte para Notebook Alumínio,Utilidades,CLI-057,Curitiba,site,2,145.99,Concluido
+PED-1534,2025-12-07,"Monitor Ultrawide 29""",Eletrônicos,CLI-219,Porto Alegre,site,3,1583.99,Concluido
+PED-1535,2025-11-22,Cadeira Ergonômica Mesh,Móveis,CLI-137,São Paulo,site,1,821.90,CANCELADO
+PED-1536,2025-05-30,Fechadura Digital Biométrica,Casa Inteligente,CLI-019,Belo Horizonte,marketplace,1,703.99,Concluido
+PED-1537,2025-12-09,Teclado Mecânico Compacto,Acessórios,CLI-261,Fortaleza,marketplace,2,376.90,Concluido
+PED-1538,2025-06-05,Garrafa Térmica Inox 750ml,Utilidades,CLI-113,Rio de Janeiro,site,4,127.90,concluido
+PED-1539,2025-02-13,Mochila Urban Impermeável,Utilidades,CLI-020,Curitiba,aplicativo,1,213.90,concluido
+PED-1540,2025-09-10,Headset Wireless Pro,Eletrônicos,CLI-185,Brasília,marketplace,3,512.90, cancelado 
+PED-1541,2025-02-22,"Monitor Ultrawide 29""",Eletrônicos,CLI-002,Rio de Janeiro,site,3,1598.90, Concluido 
+PED-1542,2025-06-20,Cadeira Ergonômica Mesh,Móveis,CLI-063,São Paulo,aplicativo,3,1211.00,cancelado
+PED-1543,2025-03-29,Cadeira Ergonômica Mesh,Móveis,CLI-049,Porto Alegre,marketplace,2,1209.00,Concluido
+PED-1544,2025-05-11,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-029,Brasília,site,3,1442.99,CONCLUIDO
+PED-1545,2025-01-10,Kit Limpeza Eletrônicos,Utilidades,CLI-005,Porto Alegre,site,2,48.99,concluido
+PED-1546,2025-10-19,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-162,Brasília,loja física,2,1284.99,CANCELADO
+PED-1547,2025-12-25,Mochila Urban Impermeável,Utilidades,CLI-181,São Paulo,loja física,1,170.90,Concluido
+PED-1548,2025-01-18,Tomada Inteligente,Casa Inteligente,CLI-046,Curitiba,site,1,116.00,concluido
+PED-1549,2025-12-22,Mesa para Home Office 140cm,Móveis,CLI-122,São Paulo,marketplace,1,983.90,Concluido
+PED-1550,2025-06-14,SSD NVMe 1TB,Eletrônicos,CLI-289,Recife,marketplace,1,476.99,cancelado
+PED-1551,2025-12-17,Câmera Interna Full HD,Casa Inteligente,CLI-039,Brasília,aplicativo,5,242.00,Concluido
+PED-1552,2025-11-01,Estante Modular 4 Prateleiras,Móveis,CLI-001,Belo Horizonte,marketplace,2,423.99,concluido
+PED-1553,2025-02-07,Headset Wireless Pro,Eletrônicos,CLI-312,Rio de Janeiro,site,1,351.00,CONCLUIDO
+PED-1554,2025-09-19,Câmera Interna Full HD,Casa Inteligente,CLI-173,São Paulo,aplicativo,2,249.00,Concluido
+PED-1555,2025-11-02,Mochila Urban Impermeável,Utilidades,CLI-059,São Paulo,aplicativo,2,171.00, Concluido 
+PED-1556,2025-02-13,Kit Limpeza Eletrônicos,Utilidades,CLI-083,Porto Alegre,marketplace,1,48.76,cancelado
+PED-1557,2025-05-19,Garrafa Térmica Inox 750ml,Utilidades,CLI-246,São Paulo,marketplace,3,137.90, Concluido 
+PED-1558,2025-06-26,Tomada Inteligente,Casa Inteligente,CLI-257,Porto Alegre,loja física,1,89.00,Concluido
+PED-1559,2025-12-23,Assistente de Voz Mini,Casa Inteligente,CLI-132,São Paulo,marketplace,1,274.90, Concluido 
+PED-1560,2025-07-31,Tomada Inteligente,Casa Inteligente,CLI-021,Brasília,marketplace,3,81.99,Cancelado
+PED-1561,2025-10-22,Caixa de Som Bluetooth,Eletrônicos,CLI-062,São Paulo,site,1,299.99, Concluido 
+PED-1562,2025-08-15,Carregador GaN 65W,Acessórios,CLI-168,Belo Horizonte,aplicativo,1,169.99,concluido
+PED-1563,2025-08-26,Teclado Mecânico Compacto,Acessórios,CLI-172,Porto Alegre,site,5,370.90, Concluido 
+PED-1564,2025-11-09,Mouse Ergonômico sem Fio,Acessórios,CLI-054,Recife,loja física,3,170.99,Concluido
+PED-1565,2025-03-07,Suporte para Notebook Alumínio,Utilidades,CLI-139,Curitiba,marketplace,4,101.90,cancelado
+PED-1566,2025-12-21,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-029,São Paulo,aplicativo,2,1122.00, Concluido 
+PED-1567,2025-10-22,SSD NVMe 1TB,Eletrônicos,CLI-015,Curitiba,site,1,545.90,Concluido
+PED-1568,2025-11-05,"Monitor Ultrawide 29""",Eletrônicos,CLI-179,Belo Horizonte,aplicativo,1,1310.99,Concluido
+PED-1569,2025-07-14,Suporte para Notebook Alumínio,Utilidades,CLI-054,São Paulo,site,1,116.00,Cancelado
+PED-1570,2025-07-12,Cadeira Ergonômica Mesh,Móveis,CLI-070,Curitiba,marketplace,1,1006.99, Concluido 
+PED-1571,2025-07-13,Cadeira Ergonômica Mesh,Móveis,CLI-248,São Paulo,loja física,1,1190.99,cancelado
+PED-1572,2025-01-13,Suporte para Notebook Alumínio,Utilidades,CLI-068,São Paulo,site,4,98.00,concluido
+PED-1573,2025-08-12,Organizador de Cabos Mesa,Utilidades,CLI-303,Belo Horizonte,loja física,2,74.99, cancelado 
+PED-1574,2025-02-17,Mochila Urban Impermeável,Utilidades,CLI-218,Rio de Janeiro,site,3,212.99,Concluido
+PED-1575,2025-06-07,Estante Modular 4 Prateleiras,Móveis,CLI-166,Curitiba,site,1,422.00, Concluido 
+PED-1576,2025-03-28,Luminária Smart Wi-Fi,Casa Inteligente,CLI-022,São Paulo,loja física,1,160.99, Concluido 
+PED-1577,2025-12-18,Tomada Inteligente,Casa Inteligente,CLI-170,Rio de Janeiro,site,3,82.90,concluido
+PED-1578,2025-10-30,Mochila Urban Impermeável,Utilidades,CLI-073,Brasília,aplicativo,4,228.90,CONCLUIDO
+PED-1579,2025-12-24,Suporte Articulado para Monitor,Móveis,CLI-301,Campinas,loja física,3,211.00,Concluido
+PED-1580,2025-04-07,Headset Wireless Pro,Eletrônicos,CLI-292,São Paulo,aplicativo,1,469.90,Concluido
+PED-1581,2025-06-24,Estante Modular 4 Prateleiras,Móveis,CLI-039,Recife,aplicativo,1,553.99,CONCLUIDO
+PED-1582,2025-10-31,Estante Modular 4 Prateleiras,Móveis,CLI-267,Brasília,loja física,1,469.90,concluido
+PED-1583,2025-12-03,Headset Wireless Pro,Eletrônicos,CLI-079,Recife,site,1,451.90, Concluido 
+PED-1584,2025-08-27,Luminária Smart Wi-Fi,Casa Inteligente,CLI-056,Salvador,marketplace,2,183.00,concluido
+PED-1585,2025-02-08,Kit Limpeza Eletrônicos,Utilidades,CLI-002,Recife,site,1,53.90,Concluido
+PED-1586,2025-01-22,Cadeira Ergonômica Mesh,Móveis,CLI-294,Brasília,marketplace,1,959.90,CANCELADO
+PED-1587,2025-04-26,Organizador de Cabos Mesa,Utilidades,CLI-006,Curitiba,site,3,90.90,concluido
+PED-1588,2025-07-17,"Monitor Ultrawide 29""",Eletrônicos,CLI-227,Fortaleza,site,1,1211.99,CONCLUIDO
+PED-1589,2025-04-27,Assistente de Voz Mini,Casa Inteligente,CLI-303,Rio de Janeiro,loja física,2,307.99,Concluido
+PED-1590,2025-01-16,Organizador de Cabos Mesa,Utilidades,CLI-026,Campinas,loja física,5,62.99, Concluido 
+PED-1591,2025-12-15,Suporte Articulado para Monitor,Móveis,CLI-085,Curitiba,marketplace,1,275.99,Concluido
+PED-1592,2025-12-21,SSD NVMe 1TB,Eletrônicos,CLI-172,Porto Alegre,aplicativo,3,380.90,CONCLUIDO
+PED-1593,2025-01-30,Headset Wireless Pro,Eletrônicos,CLI-019,Porto Alegre,site,1,408.99,CONCLUIDO
+PED-1594,2025-09-08,Fechadura Digital Biométrica,Casa Inteligente,CLI-302,Brasília,site,5,711.00,cancelado
+PED-1595,2025-02-13,Cadeira Ergonômica Mesh,Móveis,CLI-142,Rio de Janeiro,site,2,1096.00,Concluido
+PED-1596,2025-11-12,"Monitor Ultrawide 29""",Eletrônicos,CLI-015,Rio de Janeiro,marketplace,3,1440.00, Concluido 
+PED-1597,2025-04-20,Suporte para Notebook Alumínio,Utilidades,CLI-025,Belo Horizonte,marketplace,1,153.00, cancelado 
+PED-1598,2025-03-14,Câmera Interna Full HD,Casa Inteligente,CLI-078,Belo Horizonte,loja física,2,265.00,Concluido
+PED-1599,2025-06-16,"Monitor Ultrawide 29""",Eletrônicos,CLI-211,São Paulo,marketplace,1,1420.90,Cancelado
+PED-1600,2025-06-12,Organizador de Cabos Mesa,Utilidades,CLI-150,Fortaleza,loja física,1,51.00,Concluido
+PED-1601,2025-09-27,Kit Limpeza Eletrônicos,Utilidades,CLI-145,Fortaleza,aplicativo,2,62.00, Concluido 
+PED-1602,2025-03-07,Câmera Interna Full HD,Casa Inteligente,CLI-309,Campinas,loja física,5,242.90,concluido
+PED-1603,2025-10-10,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-037,São Paulo,marketplace,2,1466.99,cancelado
+PED-1604,2025-03-31,Mesa para Home Office 140cm,Móveis,CLI-059,São Paulo,site,2,886.99,Concluido
+PED-1605,2025-04-29,Garrafa Térmica Inox 750ml,Utilidades,CLI-147,Salvador,loja física,1,92.99, cancelado 
+PED-1606,2025-05-27,Mochila Urban Impermeável,Utilidades,CLI-033,Belo Horizonte,site,4,228.90, Concluido 
+PED-1607,2025-04-13,Mochila Urban Impermeável,Utilidades,CLI-022,Brasília,marketplace,1,241.90,cancelado
+PED-1608,2025-01-24,Assistente de Voz Mini,Casa Inteligente,CLI-041,Belo Horizonte,marketplace,1,357.90, Concluido 
+PED-1609,2025-07-24,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-040,São Paulo,aplicativo,2,1473.99,cancelado
+PED-1610,2025-09-07,Fechadura Digital Biométrica,Casa Inteligente,CLI-130,Belo Horizonte,marketplace,4,555.99, cancelado 
+PED-1611,2025-12-22,"Monitor Ultrawide 29""",Eletrônicos,CLI-002,Curitiba,aplicativo,1,1524.00, Concluido 
+PED-1612,2025-10-14,Cadeira Ergonômica Mesh,Móveis,CLI-269,Curitiba,marketplace,1,889.00,Concluido
+PED-1613,2025-03-16,Teclado Mecânico Compacto,Acessórios,CLI-262,São Paulo,aplicativo,5,346.99,CONCLUIDO
+PED-1614,2025-12-23,SSD NVMe 1TB,Eletrônicos,CLI-125,Curitiba,marketplace,2,490.99, Concluido 
+PED-1615,2025-04-20,Tomada Inteligente,Casa Inteligente,CLI-010,Salvador,site,1,111.00,concluido
+PED-1616,2025-01-04,Kit Limpeza Eletrônicos,Utilidades,CLI-128,Rio de Janeiro,site,2,62.00,Concluido
+PED-1617,2025-07-23,Garrafa Térmica Inox 750ml,Utilidades,CLI-006,São Paulo,loja física,2,139.99,concluido
+PED-1618,2025-08-19,Assistente de Voz Mini,Casa Inteligente,CLI-085,Rio de Janeiro,loja física,2,336.90,concluido
+PED-1619,2025-01-14,Headset Wireless Pro,Eletrônicos,CLI-035,Rio de Janeiro,site,1,426.00,concluido
+PED-1620,2025-12-15,Hub USB-C 7 em 1,Acessórios,CLI-009,Recife,marketplace,2,247.99,Concluido
+PED-1621,2025-09-24,Hub USB-C 7 em 1,Acessórios,CLI-001,Rio de Janeiro,site,2,172.00,CANCELADO
+PED-1622,2025-09-30,Mouse Ergonômico sem Fio,Acessórios,CLI-107,Porto Alegre,aplicativo,3,162.00,concluido
+PED-1623,2025-05-11,Webcam Full HD 1080p,Acessórios,CLI-195,Recife,loja física,1,271.90,Concluido
+PED-1624,2025-08-20,Headset Wireless Pro,Eletrônicos,CLI-130,Salvador,site,2,491.90, Concluido 
+PED-1625,2025-11-09,Garrafa Térmica Inox 750ml,Utilidades,CLI-002,Salvador,aplicativo,3,114.90,concluido
+PED-1626,2025-09-16,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-182,São Paulo,marketplace,2,1118.90,Concluido
+PED-1627,2025-02-01,Carregador GaN 65W,Acessórios,CLI-319,Salvador,marketplace,1,186.90,Cancelado
+PED-1628,2025-03-21,SSD NVMe 1TB,Eletrônicos,CLI-176,Belo Horizonte,site,2,509.90,concluido
+PED-1629,2025-08-28,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-047,Fortaleza,site,2,1113.00,CANCELADO
+PED-1630,2025-03-04,Teclado Mecânico Compacto,Acessórios,CLI-027,Recife,site,2,273.99,CONCLUIDO
+PED-1631,2025-12-18,Assistente de Voz Mini,Casa Inteligente,CLI-287,Campinas,site,2,300.90, Concluido 
+PED-1632,2025-04-11,"Monitor Ultrawide 29""",Eletrônicos,CLI-070,São Paulo,site,3,1304.90,Concluido
+PED-1633,2025-11-06,Teclado Mecânico Compacto,Acessórios,CLI-283,Salvador,site,1,400.90,Concluido
+PED-1634,2025-01-08,Fechadura Digital Biométrica,Casa Inteligente,CLI-157,Brasília,marketplace,3,613.90,CONCLUIDO
+PED-1635,2025-08-29,Suporte Articulado para Monitor,Móveis,CLI-314,Brasília,aplicativo,2,273.99,CONCLUIDO
+PED-1636,2025-12-21,Webcam Full HD 1080p,Acessórios,CLI-010,Brasília,marketplace,4,211.99,Concluido
+PED-1637,2025-01-08,Headset Wireless Pro,Eletrônicos,CLI-111,Porto Alegre,marketplace,1,383.00,concluido
+PED-1638,2025-03-25,Caixa de Som Bluetooth,Eletrônicos,CLI-055,Recife,loja física,1,275.90,concluido
+PED-1639,2025-03-05,Caixa de Som Bluetooth,Eletrônicos,CLI-053,Curitiba,site,1,329.99,CONCLUIDO
+PED-1640,2025-01-23,"Monitor Ultrawide 29""",Eletrônicos,CLI-015,Recife,aplicativo,1,1287.90, Concluido 
+PED-1641,2025-10-11,Organizador de Cabos Mesa,Utilidades,CLI-036,Salvador,site,3,92.00,concluido
+PED-1642,2025-11-06,"Monitor Ultrawide 29""",Eletrônicos,CLI-033,São Paulo,aplicativo,4,1576.00,concluido
+PED-1643,2025-02-23,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-021,São Paulo,aplicativo,1,1315.90,cancelado
+PED-1644,2025-09-18,Mochila Urban Impermeável,Utilidades,CLI-088,Salvador,site,5,218.99,concluido
+PED-1645,2025-12-02,Hub USB-C 7 em 1,Acessórios,CLI-067,Brasília,site,4,182.90,Concluido
+PED-1646,2025-03-11,Hub USB-C 7 em 1,Acessórios,CLI-133,Porto Alegre,marketplace,3,212.90,CONCLUIDO
+PED-1647,2025-12-16,Assistente de Voz Mini,Casa Inteligente,CLI-036,São Paulo,marketplace,5,286.90,Concluido
+PED-1648,2025-08-31,Mochila Urban Impermeável,Utilidades,CLI-104,São Paulo,marketplace,3,184.00,CONCLUIDO
+PED-1649,2025-11-16,Assistente de Voz Mini,Casa Inteligente,CLI-045,São Paulo,marketplace,1,256.00,CONCLUIDO
+PED-1650,2025-03-11,"Monitor Ultrawide 29""",Eletrônicos,CLI-187,Recife,site,1,1435.99,concluido
+PED-1651,2025-08-06,SSD NVMe 1TB,Eletrônicos,CLI-021,Rio de Janeiro,site,1,540.99,Concluido
+PED-1652,2025-11-07,Câmera Interna Full HD,Casa Inteligente,CLI-270,Salvador,site,2,264.99, Concluido 
+PED-1653,2025-05-27,Headset Wireless Pro,Eletrônicos,CLI-106,Belo Horizonte,marketplace,1,402.90,CONCLUIDO
+PED-1654,2025-11-22,Luminária Smart Wi-Fi,Casa Inteligente,CLI-058,Curitiba,loja física,1,210.00, Concluido 
+PED-1655,2025-07-22,Suporte Articulado para Monitor,Móveis,CLI-028,Fortaleza,marketplace,1,210.99, Concluido 
+PED-1656,2025-03-12,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-122,São Paulo,site,1,1279.90,Concluido
+PED-1657,2025-08-30,Mouse Ergonômico sem Fio,Acessórios,CLI-020,Curitiba,site,2,200.00,CANCELADO
+PED-1658,2025-10-23,Organizador de Cabos Mesa,Utilidades,CLI-127,São Paulo,site,3,60.00,concluido
+PED-1659,2025-01-13,Organizador de Cabos Mesa,Utilidades,CLI-009,Brasília,marketplace,1,58.99,Concluido
+PED-1660,2025-09-25,Estante Modular 4 Prateleiras,Móveis,CLI-241,São Paulo,marketplace,2,373.00,Concluido
+PED-1661,2025-02-27,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-022,São Paulo,aplicativo,1,1124.99,Cancelado
+PED-1662,2025-08-18,Mochila Urban Impermeável,Utilidades,CLI-099,Rio de Janeiro,loja física,1,248.99, cancelado 
+PED-1663,2025-05-10,Carregador GaN 65W,Acessórios,CLI-194,Porto Alegre,aplicativo,1,166.99, Concluido 
+PED-1664,2025-04-11,Assistente de Voz Mini,Casa Inteligente,CLI-106,Salvador,loja física,3,370.90, Concluido 
+PED-1665,2025-10-07,Câmera Interna Full HD,Casa Inteligente,CLI-046,São Paulo,marketplace,3,272.99, cancelado 
+PED-1666,2025-10-02,Mouse Ergonômico sem Fio,Acessórios,CLI-043,Curitiba,marketplace,4,137.00,concluido
+PED-1667,2025-02-28,SSD NVMe 1TB,Eletrônicos,CLI-139,São Paulo,aplicativo,2,539.99,CONCLUIDO
+PED-1668,2025-08-07,Carregador GaN 65W,Acessórios,CLI-013,Curitiba,site,4,162.99,Concluido
+PED-1669,2025-01-12,Luminária Smart Wi-Fi,Casa Inteligente,CLI-285,Salvador,marketplace,1,203.99,cancelado
+PED-1670,2025-05-29,Luminária Smart Wi-Fi,Casa Inteligente,CLI-109,São Paulo,aplicativo,5,130.99,Cancelado
+PED-1671,2025-01-13,Mouse Ergonômico sem Fio,Acessórios,CLI-111,Belo Horizonte,aplicativo,3,212.99,cancelado
+PED-1672,2025-11-17,Suporte para Notebook Alumínio,Utilidades,CLI-137,Rio de Janeiro,aplicativo,5,102.99,Concluido
+PED-1673,2025-09-29,SSD NVMe 1TB,Eletrônicos,CLI-145,Curitiba,aplicativo,3,449.99,CANCELADO
+PED-1674,2025-12-04,Câmera Interna Full HD,Casa Inteligente,CLI-001,São Paulo,site,2,239.00,concluido
+PED-1675,2025-06-06,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-088,Curitiba,aplicativo,2,1385.00,Cancelado
+PED-1676,2025-09-14,Luminária Smart Wi-Fi,Casa Inteligente,CLI-196,Salvador,aplicativo,1,170.90,CONCLUIDO
+PED-1677,2025-11-20,Carregador GaN 65W,Acessórios,CLI-015,Curitiba,loja física,1,181.99,Concluido
+PED-1678,2025-08-10,Mochila Urban Impermeável,Utilidades,CLI-058,Belo Horizonte,aplicativo,1,208.99,Concluido
+PED-1679,2025-08-25,Mesa para Home Office 140cm,Móveis,CLI-022,Recife,marketplace,1,880.90, Concluido 
+PED-1680,2025-05-08,Tomada Inteligente,Casa Inteligente,CLI-134,Brasília,marketplace,1,85.99,Concluido
+PED-1681,2025-07-21,Webcam Full HD 1080p,Acessórios,CLI-092,Salvador,marketplace,3,267.99,CONCLUIDO
+PED-1682,2025-01-01,Mochila Urban Impermeável,Utilidades,CLI-117,Curitiba,site,3,253.99, Concluido 
+PED-1683,2025-02-17,Fechadura Digital Biométrica,Casa Inteligente,CLI-026,Curitiba,marketplace,2,789.99,concluido
+PED-1684,2025-04-24,Tomada Inteligente,Casa Inteligente,CLI-127,Porto Alegre,site,2,84.90,concluido
+PED-1685,2025-09-17,Cadeira Ergonômica Mesh,Móveis,CLI-219,Recife,site,1,959.90,Cancelado
+PED-1686,2025-06-10,Mochila Urban Impermeável,Utilidades,CLI-117,Recife,site,2,187.00,CONCLUIDO
+PED-1687,2025-08-18,Fechadura Digital Biométrica,Casa Inteligente,CLI-124,São Paulo,aplicativo,1,675.00,CONCLUIDO
+PED-1688,2025-04-28,Carregador GaN 65W,Acessórios,CLI-191,São Paulo,marketplace,5,183.99, Concluido 
+PED-1689,2025-01-07,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-005,Rio de Janeiro,marketplace,2,1469.90,CONCLUIDO
+PED-1690,2025-06-04,Caixa de Som Bluetooth,Eletrônicos,CLI-119,Salvador,site,1,239.00,CANCELADO
+PED-1691,2025-12-30,Webcam Full HD 1080p,Acessórios,CLI-002,São Paulo,marketplace,2,217.99, cancelado 
+PED-1692,2025-06-23,Teclado Mecânico Compacto,Acessórios,CLI-015,São Paulo,loja física,2,255.99, Concluido 
+PED-1693,2025-09-14,Suporte para Notebook Alumínio,Utilidades,CLI-119,Fortaleza,aplicativo,2,132.00,concluido
+PED-1694,2025-09-14,Luminária Smart Wi-Fi,Casa Inteligente,CLI-252,São Paulo,loja física,3,167.00,CANCELADO
+PED-1695,2025-12-21,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-156,Belo Horizonte,site,1,1148.00,Concluido
+PED-1696,2025-06-08,Hub USB-C 7 em 1,Acessórios,CLI-134,Rio de Janeiro,site,4,180.90,concluido
+PED-1697,2025-05-24,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-057,São Paulo,aplicativo,3,1224.90,Concluido
+PED-1698,2025-12-30,Teclado Mecânico Compacto,Acessórios,CLI-250,Fortaleza,aplicativo,1,375.90,Cancelado
+PED-1699,2025-11-18,Mesa para Home Office 140cm,Móveis,CLI-149,Salvador,marketplace,1,853.90, Concluido 
+PED-1700,2025-03-27,Estante Modular 4 Prateleiras,Móveis,CLI-057,Brasília,site,1,482.00,concluido
+PED-1701,2025-01-30,Garrafa Térmica Inox 750ml,Utilidades,CLI-006,Porto Alegre,site,2,109.99,cancelado
+PED-1702,2025-09-12,SSD NVMe 1TB,Eletrônicos,CLI-204,Rio de Janeiro,loja física,2,457.90,concluido
+PED-1703,2025-10-19,Garrafa Térmica Inox 750ml,Utilidades,CLI-087,São Paulo,aplicativo,3,86.90,CANCELADO
+PED-1704,2025-03-07,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-076,Recife,site,1,1294.99,Cancelado
+PED-1705,2025-08-17,Kit Limpeza Eletrônicos,Utilidades,CLI-111,São Paulo,loja física,1,72.00,CONCLUIDO
+PED-1706,2025-03-22,Organizador de Cabos Mesa,Utilidades,CLI-007,São Paulo,marketplace,2,77.00, cancelado 
+PED-1707,2025-02-19,Tomada Inteligente,Casa Inteligente,CLI-247,Rio de Janeiro,aplicativo,1,116.99,CONCLUIDO
+PED-1708,2025-12-19,Câmera Interna Full HD,Casa Inteligente,CLI-221,Curitiba,site,2,244.99, Concluido 
+PED-1709,2025-09-14,SSD NVMe 1TB,Eletrônicos,CLI-038,Recife,site,2,403.99, Concluido 
+PED-1710,2025-07-19,Teclado Mecânico Compacto,Acessórios,CLI-002,Recife,aplicativo,3,367.00,CANCELADO
+PED-1711,2025-12-06,Luminária Smart Wi-Fi,Casa Inteligente,CLI-153,Rio de Janeiro,aplicativo,2,200.99,concluido
+PED-1712,2025-08-15,Carregador GaN 65W,Acessórios,CLI-022,Fortaleza,marketplace,3,199.99, Concluido 
+PED-1713,2025-11-02,Carregador GaN 65W,Acessórios,CLI-023,São Paulo,aplicativo,2,167.99,cancelado
+PED-1714,2025-09-30,Teclado Mecânico Compacto,Acessórios,CLI-245,Recife,marketplace,5,389.90,Concluido
+PED-1715,2025-11-26,Estante Modular 4 Prateleiras,Móveis,CLI-279,Belo Horizonte,aplicativo,1,569.90,CONCLUIDO
+PED-1716,2025-04-17,Kit Limpeza Eletrônicos,Utilidades,CLI-056,Belo Horizonte,marketplace,3,43.57,CONCLUIDO
+PED-1717,2025-05-30,Carregador GaN 65W,Acessórios,CLI-055,São Paulo,aplicativo,3,218.90,CONCLUIDO
+PED-1718,2025-07-02,Carregador GaN 65W,Acessórios,CLI-063,São Paulo,loja física,5,190.00, Concluido 
+PED-1719,2025-10-18,Mouse Ergonômico sem Fio,Acessórios,CLI-194,Salvador,marketplace,3,202.90,CANCELADO
+PED-1720,2025-02-08,Estante Modular 4 Prateleiras,Móveis,CLI-211,São Paulo,site,2,396.99,CONCLUIDO
+PED-1721,2025-06-08,Caixa de Som Bluetooth,Eletrônicos,CLI-182,São Paulo,site,2,327.90,CANCELADO
+PED-1722,2025-05-29,Mochila Urban Impermeável,Utilidades,CLI-016,São Paulo,marketplace,2,264.99,CANCELADO
+PED-1723,2025-12-03,Kit Limpeza Eletrônicos,Utilidades,CLI-030,Rio de Janeiro,aplicativo,2,57.90,Concluido
+PED-1724,2025-09-18,Fechadura Digital Biométrica,Casa Inteligente,CLI-051,Recife,aplicativo,5,634.99,cancelado
+PED-1725,2025-11-27,Headset Wireless Pro,Eletrônicos,CLI-064,Curitiba,marketplace,1,430.00,CANCELADO
+PED-1726,2025-09-27,Cadeira Ergonômica Mesh,Móveis,CLI-102,São Paulo,marketplace,1,860.90,CONCLUIDO
+PED-1727,2025-05-08,Kit Limpeza Eletrônicos,Utilidades,CLI-045,Belo Horizonte,marketplace,1,60.99,CONCLUIDO
+PED-1728,2025-12-11,SSD NVMe 1TB,Eletrônicos,CLI-146,São Paulo,marketplace,2,392.00, Concluido 
+PED-1729,2025-01-22,Organizador de Cabos Mesa,Utilidades,CLI-119,São Paulo,marketplace,1,91.00,CONCLUIDO
+PED-1730,2025-04-09,Câmera Interna Full HD,Casa Inteligente,CLI-163,Belo Horizonte,marketplace,2,236.90,cancelado
+PED-1731,2025-06-13,Mouse Ergonômico sem Fio,Acessórios,CLI-038,Salvador,loja física,4,212.99,CONCLUIDO
+PED-1732,2025-12-17,Teclado Mecânico Compacto,Acessórios,CLI-086,Rio de Janeiro,site,5,346.00,concluido
+PED-1733,2025-03-16,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-015,Rio de Janeiro,site,2,1431.90, Concluido 
+PED-1734,2025-11-27,Assistente de Voz Mini,Casa Inteligente,CLI-040,Salvador,aplicativo,1,374.00, Concluido 
+PED-1735,2025-04-16,Kit Limpeza Eletrônicos,Utilidades,CLI-083,Salvador,loja física,1,57.99, Concluido 
+PED-1736,2025-02-23,SSD NVMe 1TB,Eletrônicos,CLI-001,São Paulo,loja física,3,428.90,concluido
+PED-1737,2025-08-13,Assistente de Voz Mini,Casa Inteligente,CLI-016,Rio de Janeiro,site,1,357.90,Concluido
+PED-1738,data-invalida,Tomada Inteligente,Casa Inteligente,CLI-085,São Paulo,site,1,113.00,CONCLUIDO
+PED-1739,2025-03-12,SSD NVMe 1TB,Eletrônicos,CLI-319,São Paulo,marketplace,1,497.99,Concluido
+PED-1740,2025-10-18,Carregador GaN 65W,Acessórios,CLI-294,São Paulo,aplicativo,2,164.99,Concluido
+PED-1741,2025-03-03,SSD NVMe 1TB,Eletrônicos,CLI-316,Porto Alegre,aplicativo,1,547.99,Concluido
+PED-1742,2025-01-10,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-066,Belo Horizonte,aplicativo,1,1167.00,cancelado
+PED-1743,2025-01-30,Mouse Ergonômico sem Fio,Acessórios,CLI-019,São Paulo,marketplace,3,174.90,Concluido
+PED-1744,2025-06-18,SSD NVMe 1TB,Eletrônicos,CLI-127,São Paulo,marketplace,2,502.00,Concluido
+PED-1745,2025-01-15,"Monitor Ultrawide 29""",Eletrônicos,CLI-030,Belo Horizonte,site,2,1397.00,CONCLUIDO
+PED-1746,2025-08-24,Mesa para Home Office 140cm,Móveis,CLI-103,Recife,aplicativo,1,664.00, Concluido 
+PED-1747,2025-10-26,"Monitor Ultrawide 29""",Eletrônicos,CLI-013,Belo Horizonte,marketplace,2,1521.90,concluido
+PED-1748,2025-04-02,Mochila Urban Impermeável,Utilidades,CLI-311,São Paulo,site,2,222.00,concluido
+PED-1749,2025-01-11,Suporte para Notebook Alumínio,Utilidades,CLI-024,Fortaleza,site,1,102.00, cancelado 
+PED-1750,2025-11-16,Mochila Urban Impermeável,Utilidades,CLI-257,Rio de Janeiro,site,3,234.90, Concluido 
+PED-1751,2025-06-21,Fechadura Digital Biométrica,Casa Inteligente,CLI-089,Porto Alegre,aplicativo,1,660.00, Concluido 
+PED-1752,data-invalida,Suporte para Notebook Alumínio,Utilidades,CLI-013,São Paulo,site,2,108.90,concluido
+PED-1753,2025-08-13,Caixa de Som Bluetooth,Eletrônicos,CLI-317,Brasília,aplicativo,2,271.00, cancelado 
+PED-1754,2025-03-15,Garrafa Térmica Inox 750ml,Utilidades,CLI-065,São Paulo,site,2,108.90, Concluido 
+PED-1755,2025-12-04,Fechadura Digital Biométrica,Casa Inteligente,CLI-123,Belo Horizonte,marketplace,2,558.99,CONCLUIDO
+PED-1756,2025-06-24,Headset Wireless Pro,Eletrônicos,CLI-143,Porto Alegre,aplicativo,4,357.90,Concluido
+PED-1757,2025-07-04,Fechadura Digital Biométrica,Casa Inteligente,CLI-031,Campinas,marketplace,1,728.90,CONCLUIDO
+PED-1758,2025-10-24,"Monitor Ultrawide 29""",Eletrônicos,CLI-018,São Paulo,loja física,1,1267.00, Concluido 
+PED-1759,2025-04-10,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-191,Campinas,marketplace,2,1099.00, cancelado 
+PED-1760,2025-02-04,Teclado Mecânico Compacto,Acessórios,CLI-072,São Paulo,marketplace,4,337.99,CONCLUIDO
+PED-1761,2025-03-16,Caixa de Som Bluetooth,Eletrônicos,CLI-027,Belo Horizonte,aplicativo,2,295.99,Cancelado
+PED-1762,2025-06-18,Kit Limpeza Eletrônicos,Utilidades,CLI-214,Rio de Janeiro,marketplace,4,65.99,CONCLUIDO
+PED-1763,2025-01-30,Caixa de Som Bluetooth,Eletrônicos,CLI-132,Porto Alegre,marketplace,1,249.90,CONCLUIDO
+PED-1764,2025-12-03,SSD NVMe 1TB,Eletrônicos,CLI-281,Belo Horizonte,site,1,400.00,Concluido
+PED-1765,2025-03-01,Webcam Full HD 1080p,Acessórios,CLI-025,São Paulo,aplicativo,1,246.90,concluido
+PED-1766,2025-07-13,Fechadura Digital Biométrica,Casa Inteligente,CLI-289,Curitiba,site,3,816.90,CONCLUIDO
+PED-1767,2025-01-05,Suporte Articulado para Monitor,Móveis,CLI-039,Brasília,site,1,231.00,CONCLUIDO
+PED-1768,2025-08-20,Cadeira Ergonômica Mesh,Móveis,CLI-278,Rio de Janeiro,site,3,1213.00,Concluido
+PED-1769,2025-04-11,Luminária Smart Wi-Fi,Casa Inteligente,CLI-268,Belo Horizonte,aplicativo,2,182.99, Concluido 
+PED-1770,2025-01-10,Organizador de Cabos Mesa,Utilidades,CLI-010,Curitiba,loja física,2,65.00, Concluido 
+PED-1771,2025-09-26,Headset Wireless Pro,Eletrônicos,CLI-145,Rio de Janeiro,marketplace,1,369.00,CONCLUIDO
+PED-1772,2025-04-09,Organizador de Cabos Mesa,Utilidades,CLI-078,São Paulo,site,2,55.00,Cancelado
+PED-1773,data-invalida,Hub USB-C 7 em 1,Acessórios,CLI-015,Salvador,loja física,2,158.00,Concluido
+PED-1774,2025-01-24,Tomada Inteligente,Casa Inteligente,CLI-079,Salvador,site,4,71.90,concluido
+PED-1775,2025-09-29,Garrafa Térmica Inox 750ml,Utilidades,CLI-018,Belo Horizonte,loja física,4,98.99,CANCELADO
+PED-1776,2025-06-24,Luminária Smart Wi-Fi,Casa Inteligente,CLI-191,Curitiba,site,3,140.00,CONCLUIDO
+PED-1777,2025-02-14,Mouse Ergonômico sem Fio,Acessórios,CLI-111,São Paulo,site,1,145.90, Concluido 
+PED-1778,2025-08-28,Suporte Articulado para Monitor,Móveis,CLI-076,Porto Alegre,loja física,3,260.00,CONCLUIDO
+PED-1779,2025-12-14,Mesa para Home Office 140cm,Móveis,CLI-242,Belo Horizonte,aplicativo,1,942.90, Concluido 
+PED-1780,2025-09-12,Hub USB-C 7 em 1,Acessórios,CLI-002,Belo Horizonte,loja física,4,196.00,CONCLUIDO
+PED-1781,2025-04-28,Assistente de Voz Mini,Casa Inteligente,CLI-040,São Paulo,site,3,312.90,Concluido
+PED-1782,2025-11-14,Organizador de Cabos Mesa,Utilidades,CLI-237,Curitiba,aplicativo,1,77.00,CANCELADO
+PED-1783,2025-11-21,Tomada Inteligente,Casa Inteligente,CLI-225,Salvador,site,3,70.90,concluido
+PED-1784,2025-04-28,Mouse Ergonômico sem Fio,Acessórios,CLI-160,São Paulo,site,3,174.00, Concluido 
+PED-1785,2025-08-13,Mesa para Home Office 140cm,Móveis,CLI-072,Recife,site,2,889.99, Concluido 
+PED-1786,2025-05-22,Mochila Urban Impermeável,Utilidades,CLI-194,São Paulo,aplicativo,1,189.00,concluido
+PED-1787,2025-01-31,SSD NVMe 1TB,Eletrônicos,CLI-034,São Paulo,aplicativo,2,388.99, Concluido 
+PED-1788,2025-02-15,Teclado Mecânico Compacto,Acessórios,CLI-116,Curitiba,marketplace,5,417.00,Cancelado
+PED-1789,2025-11-08,Headset Wireless Pro,Eletrônicos,CLI-012,Brasília,aplicativo,2,355.00, Concluido 
+PED-1790,2025-12-05,Carregador GaN 65W,Acessórios,CLI-198,Fortaleza,aplicativo,3,173.99, cancelado 
+PED-1791,2025-11-21,Cadeira Ergonômica Mesh,Móveis,CLI-089,Belo Horizonte,loja física,2,1232.90,CANCELADO
+PED-1792,2025-08-23,Teclado Mecânico Compacto,Acessórios,CLI-014,Belo Horizonte,site,2,284.90,concluido
+PED-1793,2025-09-02,Organizador de Cabos Mesa,Utilidades,CLI-179,Belo Horizonte,loja física,1,76.00, Concluido 
+PED-1794,2025-03-07,Caixa de Som Bluetooth,Eletrônicos,CLI-163,Recife,marketplace,4,205.99,Concluido
+PED-1795,2025-11-02,Câmera Interna Full HD,Casa Inteligente,CLI-084,Belo Horizonte,loja física,4,275.99,concluido
+PED-1796,2025-11-15,Headset Wireless Pro,Eletrônicos,CLI-249,Belo Horizonte,site,2,448.99,concluido
+PED-1797,2025-12-06,Estante Modular 4 Prateleiras,Móveis,CLI-304,São Paulo,marketplace,2,396.00, Concluido 
+PED-1798,2025-01-26,Câmera Interna Full HD,Casa Inteligente,CLI-082,Brasília,site,3,250.90, Concluido 
+PED-1799,2025-02-02,Caixa de Som Bluetooth,Eletrônicos,CLI-188,Porto Alegre,loja física,3,308.90,Concluido
+PED-1800,2025-01-31,Luminária Smart Wi-Fi,Casa Inteligente,CLI-295,Brasília,aplicativo,4,177.00,concluido
+PED-0220,2025-08-16,Carregador GaN 65W,Acessórios,CLI-044,São Paulo,aplicativo,3,195.99,Concluido
+PED-1513,2025-11-26,Suporte para Notebook Alumínio,Utilidades,CLI-011,São Paulo,aplicativo,5,103.90,concluido
+PED-0871,2025-03-07,Tomada Inteligente,Casa Inteligente,CLI-057,Rio de Janeiro,marketplace,3,106.99,Concluido
+PED-1231,2025-07-08,Teclado Mecânico Compacto,Acessórios,CLI-030,Curitiba,aplicativo,5,268.99,concluido
+PED-1658,2025-10-23,Organizador de Cabos Mesa,Utilidades,CLI-127,São Paulo,site,3,60.00,concluido
+PED-0153,2025-03-04,Câmera Interna Full HD,Casa Inteligente,CLI-069,Porto Alegre,site,5,273.90,CONCLUIDO
+PED-1668,2025-08-07,Carregador GaN 65W,Acessórios,CLI-013,Curitiba,site,4,162.99,Concluido
+PED-0032,2025-11-25,Suporte para Notebook Alumínio,Utilidades,CLI-042,Brasília,marketplace,5,91.00,concluido
+PED-0648,2025-05-04,Tomada Inteligente,Casa Inteligente,CLI-051,Belo Horizonte,site,2,72.90,CONCLUIDO
+PED-1758,2025-10-24,"Monitor Ultrawide 29""",Eletrônicos,CLI-018,São Paulo,loja física,1,1267.00, Concluido 
+PED-0469,2025-11-29,Caixa de Som Bluetooth,Eletrônicos,CLI-052,Belo Horizonte,site,1,226.90,concluido
+PED-0096,2025-09-01,Caixa de Som Bluetooth,Eletrônicos,CLI-007,Belo Horizonte,marketplace,2,195.99, Concluido 
+PED-0302,2025-05-04,"Monitor Ultrawide 29""",Eletrônicos,CLI-066,Curitiba,site,3,1450.00,concluido
+PED-0207,2025-10-21,Suporte Articulado para Monitor,Móveis,CLI-097,Curitiba,site,1,217.90,concluido
+PED-0755,2025-09-15,Luminária Smart Wi-Fi,Casa Inteligente,CLI-017,Belo Horizonte,site,5,224.99,concluido
+PED-0146,2025-02-21,Estante Modular 4 Prateleiras,Móveis,CLI-203,Rio de Janeiro,site,1,552.99,cancelado
+PED-0773,2025-07-06,Estante Modular 4 Prateleiras,Móveis,CLI-111,Rio de Janeiro,loja física,2,404.90,concluido
+PED-0976,2025-12-27,Estante Modular 4 Prateleiras,Móveis,CLI-029,São Paulo,aplicativo,1,424.99,CONCLUIDO
+PED-1474,2025-12-28,Suporte para Notebook Alumínio,Utilidades,CLI-028,Rio de Janeiro,site,2,114.99,Concluido
+PED-0747,2025-06-14,Estante Modular 4 Prateleiras,Móveis,CLI-164,São Paulo,site,1,524.99,Cancelado
+PED-1564,2025-11-09,Mouse Ergonômico sem Fio,Acessórios,CLI-054,Recife,loja física,3,170.99,Concluido
+PED-1654,2025-11-22,Luminária Smart Wi-Fi,Casa Inteligente,CLI-058,Curitiba,loja física,1,210.00, Concluido 
+PED-1463,2025-12-10,Cadeira Ergonômica Mesh,Móveis,CLI-111,São Paulo,site,3,1289.00, Concluido 
+PED-1127,2025-01-18,Mesa para Home Office 140cm,Móveis,CLI-053,Fortaleza,site,2,628.00, cancelado 
+PED-0795,2025-11-22,Mouse Ergonômico sem Fio,Acessórios,CLI-136,São Paulo,site,1,184.00,Concluido
+PED-1431,2025-01-05,Suporte para Notebook Alumínio,Utilidades,CLI-150,São Paulo,loja física,5,150.99,CONCLUIDO
+PED-0596,2025-02-23,"Tablet 10.4"" Wi-Fi",Eletrônicos,CLI-109,São Paulo,site,1,1300.90,Concluido
+PED-0828,2025-02-13,Organizador de Cabos Mesa,Utilidades,CLI-009,Recife,marketplace,2,63.99,Cancelado
+PED-1461,2025-11-29,Cadeira Ergonômica Mesh,Móveis,CLI-285,Fortaleza,aplicativo,1,1178.99,CONCLUIDO
+PED-1627,2025-02-01,Carregador GaN 65W,Acessórios,CLI-319,Salvador,marketplace,1,186.90,Cancelado
+PED-0502,2025-12-01,Assistente de Voz Mini,Casa Inteligente,CLI-004,São Paulo,aplicativo,1,333.90, Concluido 
+PED-0474,2025-12-29,Câmera Interna Full HD,Casa Inteligente,CLI-196,Porto Alegre,aplicativo,3,260.00,Cancelado
+PED-1368,2025-08-08,Luminária Smart Wi-Fi,Casa Inteligente,CLI-129,Salvador,aplicativo,1,155.00, Concluido 
+PED-1778,2025-08-28,Suporte Articulado para Monitor,Móveis,CLI-076,Porto Alegre,loja física,3,260.00,CONCLUIDO
+PED-1259,2025-05-17,Mesa para Home Office 140cm,Móveis,CLI-047,Campinas,loja física,1,690.00,concluido
